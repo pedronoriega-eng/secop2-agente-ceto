@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Póster Institucional — Agente SECOP II CETO</title>
+    <!-- Fuentes e Iconos -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- VARIABLES DE DISEÑO INSTITUCIONAL CETO --- */
+        :root {
+            --ceto-green: #00A859;
+            --ceto-green-dark: #047857;
+            --ceto-navy: #0B132B;
+            --ceto-navy-dark: #070A14;
+            --ceto-sky: #0284C7;
+            --gold: #D97706;
+            --bg-gradient: linear-gradient(135deg, #f1f5f9 0%, #cbd5e1 100%);
+            --white: #ffffff;
+            --text-dark: #0F172A;
+            --text-gray: #475569;
+            
+            /* Colores de Diagnóstico */
+            --diag-ideal: #ecfdf5; 
+            --diag-ideal-border: #047857;
+            --diag-problem: #fff7ed; 
+            --diag-problem-border: #c2410c;
+            --diag-alert: #fef2f2; 
+            --diag-alert-border: #b91c1c;
+            --diag-neutral: #f8fafc;
+            --diag-neutral-border: #475569;
+            --diag-cause: #eff6ff;
+            --diag-cause-border: #1d4ed8;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .poster-container {
+            width: 1050px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.18);
+            overflow: hidden;
+            border-top: 15px solid var(--ceto-green);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* --- HEADER --- */
+        header {
+            padding: 25px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 3px solid #e2e8f0;
+            background: #ffffff;
+        }
+
+        .logo-box {
+            width: 160px;
+            height: 110px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-box img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .title-box {
+            flex: 1;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .uni-name {
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--ceto-green-dark);
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            margin-bottom: 4px;
+        }
+
+        .uni-sub {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-gray);
+            margin-bottom: 8px;
+        }
+
+        .main-title {
+            font-size: 19px;
+            font-weight: 800;
+            color: var(--ceto-navy);
+            line-height: 1.25;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .sub-title {
+            font-size: 12.5px;
+            color: var(--ceto-sky);
+            font-weight: 600;
+            background-color: #f0f9ff;
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 20px;
+            border: 1px solid #bae6fd;
+        }
+
+        /* --- CUERPO --- */
+        .poster-body {
+            padding: 30px 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        /* --- ESTILOS DE SECCIONES --- */
+        .section-card {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+            position: relative;
+            padding: 28px 22px 22px 22px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+
+        .section-badge {
+            position: absolute;
+            top: -14px;
+            left: 22px;
+            background: var(--ceto-navy);
+            color: white;
+            padding: 7px 18px;
+            border-radius: 20px;
+            font-size: 12.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.18);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-left: 4px solid var(--ceto-green);
+        }
+
+        /* --- I. PLANTEAMIENTO --- */
+        .problem-intro {
+            font-size: 12px;
+            line-height: 1.55;
+            text-align: justify;
+            margin-bottom: 18px;
+            columns: 3;
+            column-gap: 25px;
+            color: #334155;
+        }
+        
+        .problem-intro p { margin-bottom: 8px; margin-top: 0; }
+        .problem-intro strong { color: var(--ceto-navy); }
+
+        .diagnosis-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .diag-box {
+            padding: 13px;
+            border-radius: 8px;
+            font-size: 11px;
+            line-height: 1.45;
+            border-left: 5px solid #ccc;
+            text-align: justify;
+        }
+
+        .diag-header {
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            display: block;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            padding-bottom: 4px;
+            font-size: 11.5px;
+        }
+        
+        .char-title { font-weight: 700; }
+
+        .box-ideal { background: var(--diag-ideal); border-left-color: var(--diag-ideal-border); grid-column: span 3; }
+        .box-ideal .diag-header, .box-ideal .char-title { color: var(--diag-ideal-border); }
+
+        .box-real { background: var(--diag-problem); border-left-color: var(--diag-problem-border); }
+        .box-real .diag-header, .box-real .char-title { color: #c2410c; }
+
+        .box-symptoms { background: var(--diag-neutral); border-left-color: var(--diag-neutral-border); }
+        .box-symptoms .diag-header, .box-symptoms .char-title { color: #334155; }
+
+        .box-causes { background: var(--diag-cause); border-left-color: var(--diag-cause-border); }
+        .box-causes .diag-header, .box-causes .char-title { color: #1d4ed8; }
+
+        .box-conseq { background: var(--diag-alert); border-left-color: var(--diag-alert-border); grid-column: span 3; }
+        .box-conseq .diag-header, .box-conseq .char-title { color: var(--diag-alert-border); }
+
+
+        /* --- II. OBJETIVOS (MATRIZ DE ALINEACIÓN) --- */
+        .obj-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .general-obj-box {
+            background: #ecfdf5;
+            border: 2px dashed var(--ceto-green);
+            padding: 16px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 12.5px;
+            color: var(--ceto-navy);
+            line-height: 1.5;
+        }
+
+        /* Tabla de Alineación */
+        .alignment-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .align-header {
+            background: var(--ceto-navy);
+            color: white;
+            text-align: center;
+            font-weight: 700;
+            font-size: 12px;
+            padding: 9px;
+            border-radius: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 3px solid var(--ceto-green);
+        }
+
+        .align-cell-q, .align-cell-o {
+            background: #f8fafc;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 11.5px;
+            text-align: justify;
+            line-height: 1.45;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .align-cell-q { border-left: 4px solid #0284c7; }
+        .align-cell-o { border-left: 4px solid var(--ceto-green); background: #f0fdf4; }
+
+        .align-cell-q i { color: #0284c7; margin-top: 3px; }
+        .align-cell-o i { color: var(--ceto-green); margin-top: 3px; }
+
+
+        /* --- III. JUSTIFICACIÓN --- */
+        .just-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .just-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-bottom: 4px solid var(--ceto-green);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: justify;
+        }
+
+        .just-card h4 {
+            margin: 0 0 8px 0;
+            font-size: 12.5px;
+            color: var(--ceto-navy);
+            text-transform: uppercase;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .just-card p {
+            margin: 0;
+            font-size: 11px;
+            color: #475569;
+            line-height: 1.45;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--ceto-navy);
+            color: white;
+            padding: 14px 40px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+            border-top: 4px solid var(--ceto-green);
+        }
+
+        @media print {
+            body { padding: 0; background: none; }
+            .poster-container { width: 100%; box-shadow: none; border: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="poster-container">
+        
+        <!-- HEADER INSTITUCIONAL CETO -->
+        <header>
+            <div class="logo-box">
+                <img src="logo_oficial_tecnologica_del_oriente.png" alt="Logo Tecnológica del Oriente">
+            </div>
+            <div class="title-box">
+                <div class="uni-name">Corporación Escuela Tecnológica del Oriente (CETO)</div>
+                <div class="uni-sub">Dirección de Planeación & Desarrollo Tecnológico | NIT 804006527-3 | RUP #3330</div>
+                
+                <div class="main-title">
+                    Sistema Autónomo de Ciber-Inteligencia Licitatoria SECOP II y Evaluación Estratégica RUP
+                </div>
+                
+                <div class="sub-title">"Implementación de la Metodología MAPE-K con Infraestructura Nube 24/7, Alertas por Evento y Consolidado Diario 7:00 AM Bogotá"</div>
+            </div>
+            <div class="logo-box">
+                <img src="logo_escuela_tecnologica_del_oriente.png" alt="Sello CETO">
+            </div>
+        </header>
+
+        <div class="poster-body">
+
+            <!-- SECCIÓN 1: EL PROBLEMA Y DIAGNÓSTICO -->
+            <div class="section-card">
+                <div class="section-badge"><i class="fas fa-exclamation-triangle"></i> I. Planteamiento y Diagnóstico Operativo</div>
+                
+                <div class="problem-intro">
+                    <p><strong>Nivel Macro (Nacional):</strong> El portal SECOP II publica diariamente más de 300 procesos contractuales. La revisión manual tradicional genera ceguera operativa y pérdida de oportunidades licitatorias de cuantías elevadas (&ge; $100M COP).</p>
+                    <p><strong>Nivel Meso (Santander / IES):** La evaluación de idoneidad RUP y licencias institucionales (SST e Higiene Industrial como Persona Jurídica, Educación, TIC) requiere un filtrado estricto para descartar obras civiles, salud hospitalaria y contratación directa.</p>
+                    <p><strong>Nivel Micro (Institucional):</strong> En la CETO se requería un agente autonómico 24/7 en Nube que descarte el 100% de falsos positivos, garantice 0% errores en fechas de cierre y despache el consolidado diario a las 7:00 AM Bogotá.</p>
+                </div>
+
+                <div class="diagnosis-grid">
+                    <!-- 1. DEBER SER -->
+                    <div class="diag-box box-ideal">
+                        <span class="diag-header"><i class="fas fa-check-circle"></i> 1. El Deber Ser (Modelo Ideal)</span>
+                        <span class="char-title">Monitoreo Nube 24/7:</span> Escaneo ininterrumpido en la nube (GitHub Actions) sin requerir encendido de computadores físicos.<br><br>
+                        <span class="char-title">Integridad Matricial 100%:</span> Fechas reales de cierre YYYY-MM-DD (0% 'Ver SECOP II'), fecha/hora de habilitación y objetos 100% completos.<br><br>
+                        <span class="char-title">Despacho Programado & Eventos:</span> Consolidado diario a las 7:00 AM Bogotá y alertas instantáneas solo al detectar convocatorias nuevas.
+                    </div>
+
+                    <!-- 2. SER -->
+                    <div class="diag-box box-real">
+                        <span class="diag-header"><i class="fas fa-times-circle"></i> 2. El Ser (Problemática Operativa)</span>
+                        <span class="char-title">Dependencia Física:</span> Fallos de envío si el computador local estaba apagado o la red Wi-Fi en suspensión reconectaba.<br><br>
+                        <span class="char-title">Saturación de Bandeja:</span> Envío repetitivo de correos hora a hora con los mismos procesos sin novedad.<br><br>
+                        <span class="char-title">Riesgo de Omisión:</span> Falta de trazabilidad explícita del programa académico o Licencia SST que respalda la idoneidad.
+                    </div>
+
+                    <!-- 3. SÍNTOMAS -->
+                    <div class="diag-box box-symptoms">
+                        <span class="diag-header"><i class="fas fa-thermometer-half"></i> 3. Síntomas</span>
+                        <span class="char-title">Ceguera Licitatoria:</span> Pérdida de pliegos prioritarios de cuantías superiores a $100M COP.<br><br>
+                        <span class="char-title">Carga Operativa:</span> Horas de revisión manual en SECOP II filtrando modalidades no suscribibles.<br><br>
+                        <span class="char-title">Dudas de Idoneidad:</span> Incertidumbre sobre qué programa de la CETO respalda cada oferta.
+                    </div>
+
+                    <!-- 4. CAUSAS -->
+                    <div class="diag-box box-causes">
+                        <span class="diag-header"><i class="fas fa-search"></i> 4. Causas</span>
+                        <span class="char-title">Falta de Servidor Cloud:</span> Inexistencia de flujo de trabajo serverless en la Nube.<br><br>
+                        <span class="char-title">Sin Desduplicación Hash:</span> Ausencia de bitácora SHA-256 inmutable para rastrear procesos ya notificados.<br><br>
+                        <span class="char-title">Filtros No Optimizados:</span> Inexistencia de exclusiones estrictas de ingeniería civil y salud hospitalaria.
+                    </div>
+
+                    <!-- 5. CONSECUENCIAS -->
+                    <div class="diag-box box-conseq">
+                        <span class="diag-header"><i class="fas fa-exclamation-triangle"></i> 5. Consecuencias (Prognosis)</span>
+                        <span class="char-title">Desaprovechamiento RUP:</span> Inacción frente al presupuesto disponible en entes estatales (Mintrabajo, Mineducación, ICBF).<br><br>
+                        <span class="char-title">Riesgo de Vencimiento:</span> Imposibilidad de estructurar propuestas en convenios o consorcios a tiempo.<br><br>
+                        <span class="char-title">Saturación Ejecutiva:</span> Envío desordenado de información a Rectoría y Planeación.
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN 2: OBJETIVOS Y SISTEMATIZACIÓN -->
+            <div class="section-card">
+                <div class="section-badge"><i class="fas fa-bullseye"></i> II. Sistematización y Objetivos</div>
+                <div class="obj-container">
+                    
+                    <!-- Objetivo General -->
+                    <div class="general-obj-box">
+                        <div style="font-weight: 800; margin-bottom: 6px; letter-spacing: 0.5px;">OBJETIVO GENERAL</div>
+                        Desplegar e implementar un Agente Autónomo de Ciber-Inteligencia Licitatoria SECOP II basado en la metodología MAPE-K e infraestructura Nube 24/7, que evalúe la capacidad RUP e idoneidad misional de la CETO, garantizando 0% falsos positivos, alertas por novedades en tiempo real y el envío del Consolidado Diario a las 7:00 AM Hora Bogotá Colombia.
+                    </div>
+
+                    <!-- Matriz de Alineación -->
+                    <div class="alignment-grid">
+                        <div class="align-header">Preguntas Orientadoras</div>
+                        <div class="align-header">Objetivos Específicos</div>
+
+                        <!-- Fila 1 -->
+                        <div class="align-cell-q">
+                            <i class="fas fa-question-circle"></i>
+                            <div>¿Cómo auditar e ingestar en tiempo real las convocatorias de SECOP II garantizando el cumplimiento estricto del Perfil RUP y Licencia SST de la CETO?</div>
+                        </div>
+                        <div class="align-cell-o">
+                            <i class="fas fa-dot-circle"></i>
+                            <div><strong>1. MONITOREAR Y ANALIZAR</strong> la API SODA SECOP II mediante el motor de reglas RUP y 14 Reglas Inviolables (0% obras civiles, salud hospitalaria ni contratación directa).</div>
+                        </div>
+
+                        <!-- Fila 2 -->
+                        <div class="align-cell-q">
+                            <i class="fas fa-question-circle"></i>
+                            <div>¿De qué forma estructurar la matriz ejecutiva para desglosar la idoneidad misional, la fecha/hora de habilitación y la categorización de entes estatales?</div>
+                        </div>
+                        <div class="align-cell-o">
+                            <i class="fas fa-dot-circle"></i>
+                            <div><strong>2. PLANIFICAR Y MAQUETAR</strong> el boletín matricial responsive de 8 columnas con la categorización en 7 entes estatales, fecha/hora de habilitación y programa de soporte CETO.</div>
+                        </div>
+
+                        <!-- Fila 3 -->
+                        <div class="align-cell-q">
+                            <i class="fas fa-question-circle"></i>
+                            <div>¿Cómo garantizar la ejecución autónoma 24/7 en Nube sin computador encendido, el envío a las 7:00 AM Bogotá y la trazabilidad inmutable?</div>
+                        </div>
+                        <div class="align-cell-o">
+                            <i class="fas fa-dot-circle"></i>
+                            <div><strong>3. EJECUTAR Y REGISTRAR</strong> en Nube (GitHub Actions 24/7) el despacho del Consolidado Diario a las 7:00 AM Bogotá, alertas por evento y trazabilidad SHA-256 en audit_logs.json.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN 3: JUSTIFICACIÓN -->
+            <div class="section-card">
+                <div class="section-badge"><i class="fas fa-layer-group"></i> III. Justificación Institucional</div>
+                <div class="just-container">
+                    <div class="just-card">
+                        <h4><i class="fas fa-microchip"></i> Teórica (MAPE-K)</h4>
+                        <p>Aplica la Computación Autonómica (Autonomic Computing) en la gestión licitatoria de IES, pasando de scripts lineales a un lazo de control adaptativo autorregulado.</p>
+                    </div>
+                    <div class="just-card">
+                        <h4><i class="fas fa-briefcase"></i> Práctica (CETO)</h4>
+                        <p>Elimina el 100% de la carga manual. Entregando a Rectoría y Planeación a las 7:00 AM Bogotá una matriz perfecta con la idoneidad académica y cuantías COP.</p>
+                    </div>
+                    <div class="just-card">
+                        <h4><i class="fas fa-cloud-upload-alt"></i> Metodológica (Cloud 24/7)</h4>
+                        <p>Despliega un modelo serverless resiliente en Nube con GitHub Actions, reintentos SMTP automáticos y trazabilidad auditada con hashes SHA-256.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FOOTER INSTITUCIONAL CETO -->
+        <footer>
+            <div><i class="fas fa-university"></i> Corporación Escuela Tecnológica del Oriente (CETO)</div>
+            <div><i class="fas fa-map-marker-alt"></i> Bucaramanga, Santander, Colombia</div>
+            <div><i class="fas fa-robot"></i> Agente SECOP II v3.9.0 | Lazo MAPE-K & Nube 24/7</div>
+        </footer>
+
+    </div>
+
+</body>
+</html>

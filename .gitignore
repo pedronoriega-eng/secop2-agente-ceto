@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Heavy cache binary files (>100MB)
+*.pkl
+secop_2026_cache.pkl
+Oportunidades_Priorizadas_IES_Colombia_final.xlsx
+
+# Secret environment files & private keys (JAMÁS subir a GitHub)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+!sincronizar_secretos_github.py
+*credentials*.json
+
+# Archivos adjuntos descargados de SECOP II (caché local de pliegos)
+pliegos_descargados/
+
+# Execution logs
+mapek_execution.log

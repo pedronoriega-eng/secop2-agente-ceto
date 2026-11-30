@@ -1,0 +1,65 @@
+{
+  "project_name": "SECOPP II — Agente Autónomo de Ciber-Inteligencia y Evaluación Licitatoria (CETO)",
+  "version": "4.7.2",
+  "last_updated": "2026-10-09T09:16:00-05:00",
+  "target_institution": {
+    "name": "Corporación Escuela Tecnológica del Oriente",
+    "location": "Bucaramanga, Santander, Colombia",
+    "nit": "804006527-3",
+    "rup_no": "3330",
+    "rup_financial_metrics": {
+      "patrimonio_neto_cop": 2455010124.0,
+      "indice_liquidez": 0.66,
+      "capital_de_trabajo_cop": -855270178.0,
+      "indice_endeudamiento": 0.50,
+      "max_contrato_sola_cop": 2000000000.0,
+      "capacidad_k_contratacion_cop": 4560000000.0
+    },
+    "core_academic_areas": [
+      "Licenciatura en Educación Infantil (Capacitación docente, formación de agentes educativos, primera infancia, pedagogía, bilingüismo)",
+      "Administración de Empresas (Bienestar laboral municipal, clima organizacional, talento humano, gestión pública)",
+      "Derecho (Asesoría jurídica, normatividad pública, estructuración legal y políticas públicas)",
+      "Ingeniería de Software (Desarrollo de software, plataformas virtuales LMS, soluciones informáticas y TIC)",
+      "Licencia Vigente Persona Jurídica SST e Higiene Industrial (SG-SST, higiene industrial, matriz de riesgos y salud ocupacional)",
+      "Especialización en Gerencia de Proyectos (Formulación, estructuración y evaluación de proyectos de inversión)"
+    ],
+    "limitations": [
+      "NO posee Facultad de Salud clínica directa (Atención hospitalaria, urgencias, EBS/APS sólo aplican en CONVENIO)",
+      "NO posee programas de Ingeniería Civil, Obras, Vías, Acueductos ni Saneamiento Básico",
+      "NO realiza intermediación fiduciaria, administración financiera de recursos públicos ni contratos de empleo a persona natural"
+    ]
+  },
+  "mapek_autonomous_agent": {
+    "script_path": "agent_secop_mapek.py",
+    "loop_frequency_minutes": 60,
+    "os_orchestrator": "GitHub Actions (Cloud 24/7 Exclusivo 0% Local) - Multi-Trigger Mesh + Webhook API Dispatch (7 AM Bogotá)",
+    "cron_batch_path": "run_agent_cron.bat",
+    "powershell_schedule_script": "schedule_task.ps1",
+    "smtp_channel": {
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "recipients": [
+        "planeacion@tecnologicadeloriente.edu.co",
+        "rectoria@tecnologicadeloriente.edu.co",
+        "pedro.noriega@gmail.com"
+      ]
+    },
+    "bulletin_layout": {
+      "dashboard_kpi_cards": 4,
+      "entity_summary_table": "7 Categorías Institucionales (Mintrabajo, Mineducación, ICBF, Cajas de Compensación, Alcaldías, Gobernaciones, Otros)",
+      "detailed_matrix_columns": 7,
+      "date_format": "YYYY-MM-DD Estricto (0% Ver SECOP II)",
+      "object_text": "100% Completo Sin Truncar"
+    },
+    "audit_log_path": "audit_logs.json",
+    "keyword_title_audit_path": "auditoria_palabras_clave_titulo.json"
+  },
+  "key_documentation": {
+    "institutional_profile": "PERFIL_INSTITUCIONAL_CETO.md",
+    "project_memory": "MEMORIA_PROYECTO_SECOP_2026.md",
+    "architecture_word_docx": "Arquitectura_y_Manual_Tecnico_Agente_SECOP2_CETO.docx",
+    "architecture_diagram_png": "arquitectura_agente_secop2_ceto.png",
+    "official_excel": "Convocatorias SECOP_2026.xlsx",
+    "official_pdf": "Convocatorias SECOP_2026.pdf"
+  }
+}

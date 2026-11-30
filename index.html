@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SECOPP II — Sistema de Inteligencia para Oportunidades de Contratación Pública para Instituciones de Educación Superior en Colombia. Detecta, filtra, evalúa y prioriza oportunidades del SECOP II.">
+  <meta name="keywords" content="SECOP II, contratación pública, IES, Colombia, licitaciones, inteligencia de contratación, oportunidades">
+  <meta name="author" content="SECOPP II Intelligence System">
+  <title>SECOPP II — Inteligencia de Contratación Pública para IES Colombia</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- html2pdf.js for PDF export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+</head>
+<body>
+  <div class="app">
+
+    <!-- ═══ Sidebar ═══ -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar__brand">
+        <div class="sidebar__logo">S2</div>
+        <div>
+          <div class="sidebar__title">SECOPP II</div>
+          <div class="sidebar__subtitle">Inteligencia IES</div>
+        </div>
+      </div>
+
+      <nav class="sidebar__nav">
+        <div class="sidebar__section">
+          <div class="sidebar__section-title">Principal</div>
+          <a class="sidebar__link active" data-view="dashboard" href="#">
+            <span class="sidebar__link-icon">📊</span>
+            Dashboard
+          </a>
+          <a class="sidebar__link" data-view="search" href="#">
+            <span class="sidebar__link-icon">🔍</span>
+            Búsqueda
+            <span class="sidebar__link-badge" id="sidebar-badge-results">0</span>
+          </a>
+          <a class="sidebar__link" data-view="ranking" href="#">
+            <span class="sidebar__link-icon">🏆</span>
+            Ranking TOP
+          </a>
+        </div>
+
+        <div class="sidebar__section">
+          <div class="sidebar__section-title">Búsqueda Rápida</div>
+          <a class="sidebar__link" href="#" onclick="document.querySelector('[data-preset=mintrabajo_vigentes]')?.click(); return false;">
+            <span class="sidebar__link-icon">🏛️</span>
+            MinTrabajo
+          </a>
+          <a class="sidebar__link" href="#" onclick="document.querySelector('[data-preset=icbf_vigentes]')?.click(); return false;">
+            <span class="sidebar__link-icon">👶</span>
+            ICBF
+          </a>
+          <a class="sidebar__link" href="#" onclick="document.querySelector('[data-preset=todos_competitivos]')?.click(); return false;">
+            <span class="sidebar__link-icon">🏆</span>
+            Competitivos
+          </a>
+          <a class="sidebar__link" href="#" onclick="document.querySelector('[data-preset=educacion_formacion]')?.click(); return false;">
+            <span class="sidebar__link-icon">🎓</span>
+            Educación
+          </a>
+        </div>
+
+        <div class="sidebar__section">
+          <div class="sidebar__section-title">Herramientas</div>
+          <a class="sidebar__link" href="#" id="btn-export-csv">
+            <span class="sidebar__link-icon">📁</span>
+            Exportar CSV
+          </a>
+        </div>
+      </nav>
+
+      <div class="sidebar__footer">
+        <div class="sidebar__status">
+          <span class="sidebar__status-dot"></span>
+          API SECOP II conectada
+        </div>
+      </div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- ═══ Main Content ═══ -->
+    <main class="main">
+
+      <!-- Header -->
+      <header class="header">
+        <div class="header__left">
+          <button class="header__toggle" id="sidebar-toggle">☰</button>
+          <div class="header__search">
+            <span class="header__search-icon">🔍</span>
+            <input type="text" class="header__search-input" id="global-search"
+                   placeholder="Buscar por palabra clave (formación, consultoría, interventoría...)">
+          </div>
+        </div>
+        <div class="header__right">
+          <span class="header__date" id="header-date"></span>
+          <button class="btn btn-primary btn-sm" id="btn-search" style="display:none;">
+            Buscar
+          </button>
+          <button class="btn btn-secondary btn-sm" id="btn-update">
+            🔄 Actualizar
+          </button>
+        </div>
+      </header>
+
+      <!-- ═══ Dashboard View ═══ -->
+      <div class="view active" id="view-dashboard">
+        <div class="content">
+          <div class="content__header">
+            <div>
+              <h1 class="content__title">Dashboard de Inteligencia</h1>
+              <p class="content__subtitle">Sistema de detección y priorización de oportunidades de contratación pública para IES</p>
+            </div>
+          </div>
+
+          <!-- KPIs -->
+          <div class="kpi-grid">
+            <div class="card-glass kpi-card kpi-card--indigo">
+              <div class="kpi-card__header">
+                <span class="kpi-card__label">Procesos Analizados</span>
+                <span class="kpi-card__icon">📋</span>
+              </div>
+              <div class="kpi-card__value" id="kpi-total">—</div>
+              <div class="kpi-card__trend">Total de procesos evaluados</div>
+            </div>
+
+            <div class="card-glass kpi-card kpi-card--emerald">
+              <div class="kpi-card__header">
+                <span class="kpi-card__label">Prioritarias</span>
+                <span class="kpi-card__icon">🟢</span>
+              </div>
+              <div class="kpi-card__value" id="kpi-priority">—</div>
+              <div class="kpi-card__trend">IO-IES ≥ 80</div>
+            </div>
+
+            <div class="card-glass kpi-card kpi-card--teal">
+              <div class="kpi-card__header">
+                <span class="kpi-card__label">Viables</span>
+                <span class="kpi-card__icon">🔵</span>
+              </div>
+              <div class="kpi-card__value" id="kpi-viable">—</div>
+              <div class="kpi-card__trend">IO-IES 65–79</div>
+            </div>
+
+            <div class="card-glass kpi-card kpi-card--amber">
+              <div class="kpi-card__header">
+                <span class="kpi-card__label">Cierre Próximo</span>
+                <span class="kpi-card__icon">⏰</span>
+              </div>
+              <div class="kpi-card__value" id="kpi-closing">—</div>
+              <div class="kpi-card__trend">Cierre en ≤ 7 días</div>
+            </div>
+
+            <div class="card-glass kpi-card kpi-card--rose">
+              <div class="kpi-card__header">
+                <span class="kpi-card__label">Presupuesto Promedio</span>
+                <span class="kpi-card__icon">💰</span>
+              </div>
+              <div class="kpi-card__value" id="kpi-budget">—</div>
+              <div class="kpi-card__trend">Promedio de procesos analizados</div>
+            </div>
+          </div>
+
+          <!-- Quick Start -->
+          <div class="card-glass--static" style="text-align: center; padding: var(--sp-12);">
+            <div style="font-size: 3rem; margin-bottom: var(--sp-4);">🎯</div>
+            <h2 style="font-size: var(--fs-xl); font-weight: var(--fw-semibold); margin-bottom: var(--sp-3);">
+              Bienvenido al Sistema de Inteligencia SECOPP II
+            </h2>
+            <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto var(--sp-6);">
+              Selecciona un preset de búsqueda o usa la barra superior para detectar oportunidades de contratación pública relevantes para tu IES.
+            </p>
+            <div style="display: flex; gap: var(--sp-3); justify-content: center; flex-wrap: wrap;">
+              <button class="btn btn-primary btn-lg preset-trigger" data-preset="mintrabajo_vigentes">
+                🏛️ MinTrabajo — Vigentes
+              </button>
+              <button class="btn btn-secondary btn-lg preset-trigger" data-preset="icbf_vigentes">
+                👶 ICBF — Vigentes
+              </button>
+              <button class="btn btn-secondary btn-lg preset-trigger" data-preset="todos_competitivos">
+                🏆 Todos — Competitivos
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ Search View ═══ -->
+      <div class="view" id="view-search">
+        <div class="content">
+          <div class="content__header">
+            <div>
+              <h1 class="content__title">Búsqueda de Oportunidades</h1>
+              <p class="content__subtitle">LOOP: Definir → Descubrir → Filtrar → Verificar → Evaluar → Barreras → Estrategia → Priorizar → Calidad</p>
+            </div>
+            <div class="content__actions">
+              <button class="btn btn-primary" id="btn-search-main" onclick="document.getElementById('btn-search').click()">
+                🔍 Buscar Oportunidades
+              </button>
+              <button class="btn btn-secondary" id="btn-export-csv-2" onclick="document.getElementById('btn-export-csv').click()">
+                📁 Exportar CSV
+              </button>
+            </div>
+          </div>
+
+          <!-- Loop Progress -->
+          <div id="loop-progress" class="loop-progress">
+            <div class="loop-step">○ Definir</div>
+            <div class="loop-step__separator"></div>
+            <div class="loop-step">○ Descubrir</div>
+            <div class="loop-step__separator"></div>
+            <div class="loop-step">○ Filtrar</div>
+            <div class="loop-step__separator"></div>
+            <div class="loop-step">○ Verificar</div>
+            <div class="loop-step__separator"></div>
+            <div class="loop-step">○ Evaluar</div>
+            <div class="loop-step__separator"></div>
+            <div class="loop-step">○ Barreras</div>
+            <div class="loop-step__separator"></div>
+            <div class="loop-step">○ Estrategia</div>
+            <div class="loop-step__separator"></div>
+            <div class="loop-step">○ Priorizar</div>
+            <div class="loop-step__separator"></div>
+            <div class="loop-step">○ Calidad</div>
+          </div>
+          <div id="loop-message" style="font-size: var(--fs-sm); color: var(--text-tertiary); margin-bottom: var(--sp-4);"></div>
+
+          <!-- Presets -->
+          <div class="search-panel">
+            <div class="search-panel__presets" id="presets-container">
+              <!-- Presets rendered by JS -->
+            </div>
+
+            <!-- Search Form -->
+            <div class="card-glass--static" style="margin-bottom: var(--sp-6);">
+              <div style="font-size: var(--fs-md); font-weight: var(--fw-semibold); margin-bottom: var(--sp-4);">⚙️ Parámetros de Búsqueda</div>
+              <div class="search-panel__form">
+                <div class="form-group">
+                  <label class="form-label">Entidades</label>
+                  <div id="search-entities" style="display: flex; flex-direction: column; gap: var(--sp-2);">
+                    <label class="form-checkbox">
+                      <input type="checkbox" value="mintrabajo" checked> Ministerio del Trabajo
+                    </label>
+                    <label class="form-checkbox">
+                      <input type="checkbox" value="icbf_central" checked> ICBF — Central
+                    </label>
+                    <label class="form-checkbox">
+                      <input type="checkbox" value="icbf_regionales" checked> ICBF — Regionales
+                    </label>
+                    <label class="form-checkbox">
+                      <input type="checkbox" value="mineducacion"> MinEducación
+                    </label>
+                    <label class="form-checkbox">
+                      <input type="checkbox" value="minciencias"> MinCiencias
+                    </label>
+                    <label class="form-checkbox">
+                      <input type="checkbox" value="sena"> SENA
+                    </label>
+                    <label class="form-checkbox">
+                      <input type="checkbox" value="dps"> DPS
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Modalidad</label>
+                  <select class="form-select" id="search-modality">
+                    <option value="">Todas las modalidades</option>
+                    <option value="Licitación pública">Licitación pública</option>
+                    <option value="Concurso de méritos">Concurso de méritos</option>
+                    <option value="Selección abreviada">Selección abreviada</option>
+                    <option value="Contratación directa">Contratación directa</option>
+                    <option value="Contratación régimen especial">Régimen especial</option>
+                    <option value="Mínima cuantía">Mínima cuantía</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Palabra clave</label>
+                  <input type="text" class="form-input" id="search-keyword"
+                         placeholder="Ej: formación, consultoría, interventoría...">
+                </div>
+
+                <div class="form-group" style="justify-content: flex-end;">
+                  <button class="btn btn-primary" onclick="document.getElementById('btn-search').click()">
+                    🔍 Ejecutar Búsqueda
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Results -->
+          <div class="results-section">
+            <div class="results-header">
+              <div id="results-count" class="results-count">Ejecuta una búsqueda para ver resultados</div>
+            </div>
+            <div id="results-container">
+              <div class="empty-state">
+                <div class="empty-state__icon">🔍</div>
+                <div class="empty-state__title">Selecciona un preset o ejecuta una búsqueda</div>
+                <div class="empty-state__text">Usa los presets rápidos o configura parámetros personalizados para buscar oportunidades de contratación pública.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══ Ranking View ═══ -->
+      <div class="view" id="view-ranking">
+        <div class="content">
+          <div class="content__header">
+            <div>
+              <h1 class="content__title">🏆 TOP de Oportunidades</h1>
+              <p class="content__subtitle">Ranking estratégico basado en el Índice de Oportunidad para IES (IO-IES)</p>
+            </div>
+            <div class="content__actions">
+              <button class="btn btn-secondary" onclick="document.getElementById('btn-export-csv').click()">
+                📁 Exportar Ranking CSV
+              </button>
+            </div>
+          </div>
+
+          <div id="ranking-container">
+            <div class="empty-state">
+              <div class="empty-state__icon">🏆</div>
+              <div class="empty-state__title">Sin resultados aún</div>
+              <div class="empty-state__text">Ejecuta una búsqueda para generar el ranking de oportunidades.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- ═══ Detail Panel (Slide-out) ═══ -->
+    <div class="detail-panel__backdrop" id="detail-backdrop" onclick="window.closeDetail()"></div>
+    <div class="detail-panel" id="detail-panel">
+      <div class="detail-panel__header">
+        <span style="font-weight: var(--fw-semibold);">Detalle de Oportunidad</span>
+        <button class="detail-panel__close" onclick="window.closeDetail()">✕</button>
+      </div>
+      <div class="detail-panel__content" id="detail-content">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <!-- ═══ Loading Overlay ═══ -->
+    <div class="loading-overlay" id="loading-overlay" style="display: none;">
+      <div class="spinner spinner--lg"></div>
+      <div class="loading-overlay__text">Ejecutando ciclo de inteligencia SECOPP II...</div>
+    </div>
+
+    <!-- ═══ Toast Container ═══ -->
+    <div class="toast-container" id="toast-container"></div>
+
+  </div>
+
+  <!-- Application Script -->
+  <script type="module" src="js/app.js"></script>
+
+  <!-- Dashboard preset triggers -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.preset-trigger').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const presetId = btn.dataset.preset;
+          const presetBtn = document.querySelector(`[data-preset="${presetId}"]`);
+          if (presetBtn && presetBtn !== btn) presetBtn.click();
+        });
+      });
+    });
+  </script>
+</body>
+</html>

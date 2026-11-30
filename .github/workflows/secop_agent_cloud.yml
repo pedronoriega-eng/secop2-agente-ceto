@@ -1,0 +1,66 @@
+name: SECOP II CETO Autonomous Agent (Cloud 24/7)
+
+on:
+  schedule:
+    # 1. Barrido general cada hora al minuto 7 (24/7 Nube)
+    - cron: '7 * * * *'
+    # 2. Disparo del Consolidado Diario a las 7:00 AM Bogotá (12:03 UTC)
+    - cron: '3 12 * * *'
+
+  repository_dispatch:
+    types: [trigger_secop_agent]
+  workflow_dispatch: # Permite disparo manual desde la interfaz web de GitHub
+
+# Control de concurrencia: impide ejecuciones duplicadas en paralelo y choques en git push
+concurrency:
+  group: secop2-ceto-agent-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-secop-agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Dependencies
+        run: |
+          pip install requests pdfplumber beautifulsoup4
+
+      - name: "Run SECOP II Agent (Auto Mode - 7 AM Daily Consolidated / Hourly Novedades)"
+        env:
+          PYTHONUNBUFFERED: "1"
+          PYTHONIOENCODING: "utf-8"
+          SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+        run: |
+          python agent_secop_mapek.py
+
+      - name: Commit & Push Audit Log and Bulletin Updates
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add audit_logs.json boletin_licitatorio_ceto_latest.html auditoria_palabras_clave_titulo.json || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto-update audit log & bulletin [skip ci]"
+            git pull --rebase origin master || true
+            git push origin master
+          fi

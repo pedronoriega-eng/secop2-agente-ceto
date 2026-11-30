@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Póster Doctoral UPEL - Final</title>
+    <!-- Fuentes e Iconos -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- VARIABLES DE DISEÑO --- */
+        :root {
+            --upel-blue: #003399;
+            --upel-blue-dark: #002266;
+            --accent: #0073e6;
+            --gold: #DAA520;
+            --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #dbe4f0 100%);
+            --white: #ffffff;
+            --text-dark: #2c3e50;
+            --text-gray: #455a64;
+            
+            /* Colores de Diagnóstico */
+            --diag-ideal: #e8f5e9; 
+            --diag-ideal-border: #2e7d32;
+            --diag-problem: #fff3e0; 
+            --diag-problem-border: #ef6c00;
+            --diag-alert: #ffebee; 
+            --diag-alert-border: #c62828;
+            --diag-neutral: #f5f5f5;
+            --diag-neutral-border: #546e7a;
+            --diag-cause: #e8eaf6;
+            --diag-cause-border: #3949ab;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg-gradient);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .poster-container {
+            width: 1000px;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            overflow: hidden;
+            border-top: 15px solid var(--upel-blue);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* --- HEADER --- */
+        header {
+            padding: 25px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .logo-box {
+            width: 140px;
+            height: 110px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-box img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .title-box {
+            flex: 1;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .uni-name {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-gray);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 5px;
+        }
+
+        .main-title {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--upel-blue);
+            line-height: 1.2;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .sub-title {
+            font-size: 14px;
+            color: var(--accent);
+            font-weight: 600;
+            background-color: #f0f7ff;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+        }
+
+        /* --- CUERPO --- */
+        .poster-body {
+            padding: 30px 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        /* --- ESTILOS DE SECCIONES --- */
+        .section-card {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid #e0e0e0;
+            position: relative;
+            padding: 25px 20px 20px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+
+        .section-badge {
+            position: absolute;
+            top: -12px;
+            left: 20px;
+            background: var(--upel-blue);
+            color: white;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* --- I. PLANTEAMIENTO --- */
+        .problem-intro {
+            font-size: 12.5px;
+            line-height: 1.5;
+            text-align: justify;
+            margin-bottom: 15px;
+            columns: 2;
+            column-gap: 30px;
+            color: #444;
+        }
+        
+        .problem-intro p { margin-bottom: 8px; margin-top: 0; }
+        .problem-intro strong { color: var(--upel-blue); }
+
+        .diagnosis-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .diag-box {
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 11.5px;
+            line-height: 1.4;
+            border-left: 4px solid #ccc;
+            text-align: justify;
+        }
+
+        .diag-header {
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            display: block;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            padding-bottom: 4px;
+        }
+        
+        .char-title { font-weight: 700; }
+
+        .box-ideal { background: var(--diag-ideal); border-left-color: var(--diag-ideal-border); grid-column: span 3; }
+        .box-ideal .diag-header, .box-ideal .char-title { color: var(--diag-ideal-border); }
+
+        .box-real { background: var(--diag-problem); border-left-color: var(--diag-problem-border); }
+        .box-real .diag-header, .box-real .char-title { color: #d84315; }
+
+        .box-symptoms { background: var(--diag-neutral); border-left-color: var(--diag-neutral-border); }
+        .box-symptoms .diag-header, .box-symptoms .char-title { color: #37474f; }
+
+        .box-causes { background: var(--diag-cause); border-left-color: var(--diag-cause-border); }
+        .box-causes .diag-header, .box-causes .char-title { color: #283593; }
+
+        .box-conseq { background: var(--diag-alert); border-left-color: var(--diag-alert-border); grid-column: span 3; }
+        .box-conseq .diag-header, .box-conseq .char-title { color: var(--diag-alert-border); }
+
+
+        /* --- II. OBJETIVOS (MATRIZ DE ALINEACIÓN) --- */
+        .obj-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .general-obj-box {
+            background: #e3f2fd;
+            border: 1px dashed var(--upel-blue);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--upel-blue-dark);
+            line-height: 1.5;
+        }
+
+        /* Tabla de Alineación */
+        .alignment-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+            gap: 15px;
+        }
+
+        .align-header {
+            background: var(--upel-blue);
+            color: white;
+            text-align: center;
+            font-weight: 700;
+            font-size: 13px;
+            padding: 8px;
+            border-radius: 5px;
+            text-transform: uppercase;
+        }
+
+        .align-cell-q, .align-cell-o {
+            background: #f9f9f9;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            text-align: justify;
+            line-height: 1.4;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .align-cell-q { border-left: 3px solid #ccc; }
+        .align-cell-o { border-left: 3px solid var(--gold); background: #fffdf5; }
+
+        .align-cell-q i { color: #888; margin-top: 3px; }
+        .align-cell-o i { color: var(--gold); margin-top: 3px; }
+
+
+        /* --- III. JUSTIFICACIÓN --- */
+        .just-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .just-card {
+            background: #fff;
+            border: 1px solid #eee;
+            border-bottom: 3px solid var(--upel-blue);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: justify;
+        }
+
+        .just-card h4 {
+            margin: 0 0 8px 0;
+            font-size: 13px;
+            color: var(--upel-blue);
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        .just-card p {
+            margin: 0;
+            font-size: 11.5px;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--upel-blue);
+            color: white;
+            padding: 12px 40px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 11px;
+        }
+
+        @media print {
+            body { padding: 0; background: none; }
+            .poster-container { width: 100%; box-shadow: none; border: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="poster-container">
+        
+        <!-- HEADER -->
+        <header>
+            <div class="logo-box">
+                <!-- ASEGÚRATE: Imagen 'logo_upel.png' en la misma carpeta -->
+                <img src="logo_upel.png" alt="Logo UPEL">
+            </div>
+            <div class="title-box">
+                <div class="uni-name">Universidad Pedagógica Experimental Libertador</div>
+                <div class="uni-name">Instituto Pedagógico Rural Gervasio Rubio</div>
+                
+                <!-- AQUÍ ESTÁ EL OBJETO DE ESTUDIO COMO TÍTULO PRINCIPAL -->
+                <div class="main-title">
+                    Configuración epistémica y praxeológica del diseño curricular en Seguridad y Salud en el Trabajo frente a la disrupción de la Industria 4.0
+                </div>
+                
+                <div class="sub-title">"Configuración epistémica y praxeológica del diseño curricular en seguridad y salud en el trabajo en el contexto de la Corporación Escuela Tecnológica del Oriente, en Santander Colombia: una ruta teórica ante la disrupción de la industria 4.0"</div>
+            </div>
+            <div class="logo-box" style="opacity: 0;"></div>
+        </header>
+
+        <div class="poster-body">
+
+            <!-- SECCIÓN 1: EL PROBLEMA -->
+            <div class="section-card">
+                <div class="section-badge"><i class="fas fa-exclamation-triangle"></i> I. Planteamiento y Diagnóstico</div>
+                
+                <div class="problem-intro">
+                    <p><strong>Nivel Macro:</strong> La Industria 4.0 transforma la ontología del trabajo. Existe una brecha entre riesgos algorítmicos emergentes y una educación superior lineal, generando una desconexión epistémica.</p>
+                    <p><strong>Nivel Meso (Santander):</strong> El tejido empresarial se moderniza (IoT, Big Data), pero la oferta académica en SST sigue anclada en la higiene tradicional, creando una disonancia praxeológica evidente en el mercado.</p>
+                    <p><strong>Nivel Micro (Institucional):</strong> En la Corporación Escuela Tecnológica del Oriente, no existe una ruta teórica para la actualización curricular, resultando en una praxis docente desconectada y obsolescencia veloz.</p>
+                </div>
+
+                <div class="diagnosis-grid">
+                    <!-- 1. DEBER SER -->
+                    <div class="diag-box box-ideal">
+                        <span class="diag-header"><i class="fas fa-check-circle"></i> 1. El Deber Ser</span>
+                        <span class="char-title">Sincronicidad Epistémica:</span> Arquitectura curricular flexible que integre en tiempo real saberes emergentes (IoT, Big Data).<br><br>
+                        <span class="char-title">Praxeología Predictiva:</span> Transición hacia una praxis que utilice analítica de datos para modelar y gestionar escenarios de riesgo.<br><br>
+                        <span class="char-title">Transdisciplinariedad:</span> Convergencia didáctica entre ingeniería y salud en entornos de simulación para validar competencias.
+                    </div>
+
+                    <!-- 2. SER -->
+                    <div class="diag-box box-real">
+                        <span class="diag-header"><i class="fas fa-times-circle"></i> 2. El Ser</span>
+                        <span class="char-title">Anclaje Normativo:</span> Epistemología centrada en el cumplimiento legal y riesgos tangibles, sin riesgos algorítmicos.<br><br>
+                        <span class="char-title">Praxis Desconectada:</span> Transposición didáctica manual que ignora la interconexión con sistemas digitalizados (SCADA).<br><br>
+                        <span class="char-title">Rigidez Estructural:</span> Procesos burocráticos que generan asincronía crónica frente a la velocidad de la innovación.
+                    </div>
+
+                    <!-- 3. SÍNTOMAS -->
+                    <div class="diag-box box-symptoms">
+                        <span class="diag-header"><i class="fas fa-thermometer-half"></i> 3. Síntomas</span>
+                        <span class="char-title">Disonancia Práctica:</span> Carencia de lenguaje técnico para interactuar en entornos automatizados.<br><br>
+                        <span class="char-title">Obsolescencia Percibida:</span> Demanda de reentrenamiento inmediato de egresados en software de gestión.<br><br>
+                        <span class="char-title">Nula Producción 4.0:</span> Saturación en riesgos tradicionales y ausencia de investigación sobre tecnoestrés.
+                    </div>
+
+                    <!-- 4. CAUSAS -->
+                    <div class="diag-box box-causes">
+                        <span class="diag-header"><i class="fas fa-search"></i> 4. Causas</span>
+                        <span class="char-title">Brecha Docente:</span> Cuerpo profesoral con experticia analógica, limitando la enseñanza digital.<br><br>
+                        <span class="char-title">Ausencia de Ruta:</span> Inexistencia de mecanismo formal de vigilancia tecnológica curricular.<br><br>
+                        <span class="char-title">Visión Fragmentada:</span> Concepción que aísla la tecnología como asignatura instrumental.
+                    </div>
+
+                    <!-- 5. CONSECUENCIAS -->
+                    <div class="diag-box box-conseq">
+                        <span class="diag-header"><i class="fas fa-exclamation-triangle"></i> 5. Consecuencias (Prognosis)</span>
+                        <span class="char-title">Desplazamiento Profesional:</span> Reemplazo del prevencionista por ingeniería de datos o IA.<br><br>
+                        <span class="char-title">Ceguera Patológica:</span> Incapacidad técnica para identificar riesgos invisibles (neurosis algorítmica).<br><br>
+                        <span class="char-title">Fractura de Pertinencia:</span> Graduación de profesionales con competencias inoperantes para la Industria 4.0.
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN 2: OBJETIVOS Y SISTEMATIZACIÓN -->
+            <div class="section-card">
+                <div class="section-badge"><i class="fas fa-bullseye"></i> II. Sistematización y Objetivos</div>
+                <div class="obj-container">
+                    
+                    <!-- Objetivo General -->
+                    <div class="general-obj-box">
+                        <div style="font-weight: 800; margin-bottom: 5px;">OBJETIVO GENERAL</div>
+                        Generar una configuración epistémica y praxeológica del diseño curricular en SST, que fundamente una ruta teórica para la formación profesional ante la disrupción de la Industria 4.0, en el contexto de la Corporación Escuela Tecnológica del Oriente, en Santander Colombia.
+                    </div>
+
+                    <!-- Matriz de Alineación -->
+                    <div class="alignment-grid">
+                        <div class="align-header">Preguntas Orientadoras</div>
+                        <div class="align-header">Objetivos Específicos</div>
+
+                        <!-- Fila 1 -->
+                        <div class="align-cell-q">
+                            <i class="fas fa-question-circle"></i>
+                            <div>¿Cuáles son los significados epistémicos que docentes, estudiantes y egresados otorgan a la formación actual en SST y su vínculo con la tecnología?</div>
+                        </div>
+                        <div class="align-cell-o">
+                            <i class="fas fa-dot-circle"></i>
+                            <div><strong>1. INTERPRETAR</strong> desde la perspectiva de docentes, estudiantes y egresados, los significados epistémicos sobre la formación actual y su vinculación con los desafíos tecnológicos emergentes.</div>
+                        </div>
+
+                        <!-- Fila 2 -->
+                        <div class="align-cell-q">
+                            <i class="fas fa-question-circle"></i>
+                            <div>¿Cómo se manifiestan las tensiones entre la praxis pedagógica vigente y la realidad operativa tecnológica del sector productivo?</div>
+                        </div>
+                        <div class="align-cell-o">
+                            <i class="fas fa-dot-circle"></i>
+                            <div><strong>2. REFLEXIONAR</strong> sobre las experiencias pedagógicas y la praxis profesional, analizando las tensiones entre el currículo prescrito y la realidad operativa de la Industria 4.0 regional.</div>
+                        </div>
+
+                        <!-- Fila 3 -->
+                        <div class="align-cell-q">
+                            <i class="fas fa-question-circle"></i>
+                            <div>¿Qué elementos estructurales, teóricos y metodológicos deben configurar una ruta de diseño curricular pertinente?</div>
+                        </div>
+                        <div class="align-cell-o">
+                            <i class="fas fa-dot-circle"></i>
+                            <div><strong>3. ESTABLECER</strong> los elementos estructurales de la ruta teórica de diseño curricular, derivada de la nueva configuración epistémica y praxeológica.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN 3: JUSTIFICACIÓN -->
+            <div class="section-card">
+                <div class="section-badge"><i class="fas fa-layer-group"></i> III. Justificación</div>
+                <div class="just-container">
+                    <div class="just-card">
+                        <h4><i class="fas fa-book"></i> Teórico</h4>
+                        <p>Llena vacío epistémico. Transita del paradigma mecanicista al sistémico-predictivo en la pedagogía de la ingeniería.</p>
+                    </div>
+                    <div class="just-card">
+                        <h4><i class="fas fa-cogs"></i> Práctico</h4>
+                        <p>Soluciona disonancia institucional. Alinea competencias con el sector real de Santander, mejorando empleabilidad.</p>
+                    </div>
+                    <div class="just-card">
+                        <h4><i class="fas fa-project-diagram"></i> Metodológico</h4>
+                        <p>Aporta arquitectura de investigación replicable para resignificar currículos en contextos de incertidumbre tecnológica.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer>
+            <div><i class="fas fa-user-graduate"></i> Doctorado en Ciencias de la Educación</div>
+            <div><i class="fas fa-map-marker-alt"></i> Bucaramanga, Colombia</div>
+            <div><i class="fas fa-search"></i> Línea: Currículo</div>
+        </footer>
+
+    </div>
+
+</body>
+</html>

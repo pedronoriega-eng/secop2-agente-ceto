@@ -1,0 +1,19 @@
+{
+  "total_consultadas": 919571,
+  "sola_count": 6115,
+  "convenio_count": 119162,
+  "condicionado_count": 412,
+  "no_aplica_count": 793882,
+  "sheet_names": [
+    "Resumen de Inteligencia IES",
+    "Convocatorias Aplicables IES",
+    "Matriz Completa Evaluada SECOP II"
+  ],
+  "breakdown": {
+    "NO APLICA": 793882,
+    "SÍ - CON ALIANZA": 118826,
+    "SÍ - PARTICIPACIÓN DIRECTA": 6115,
+    "CONDICIONADO": 412,
+    "SÍ - CON ALIANZA / CONSORCIO": 336
+  }
+}
