@@ -1,7 +1,7 @@
 # MEMORIA TÉCNICA Y DE NEGOCIO — PROYECTO SECOP II 2026
 **Institución Beneficiaria:** Corporación Escuela Tecnológica del Oriente (Bucaramanga, Santander, Colombia)  
-**Última Actualización:** 09 de Octubre de 2026  
-**Versión:** 4.7.2 (Purga Total PAE / Mantenimiento Locativo / Aviación + Sugerencia Automática de Aliados Estratégicos para Convenios)
+**Última Actualización:** 30 de Noviembre de 2026  
+**Versión:** 5.0.0 (Reactivación Cloud Ilimitada en Repositorio Público + Cifrado LibSodium de Secretos + Auditoría de Indicadores Híbridos CETO)
 
 
 
@@ -61,6 +61,40 @@ La Diapositiva 2 del PDF de presentación debe integrar en **un solo diseño hor
 
 ---
 
+## 2.1 Estado de Aprobaciones y Límites de Alcance (Corte 30 de Noviembre de 2026)
+
+Para garantizar total transparencia técnica y continuidad entre sesiones, a continuación se consigna el estado explícito de lo que fue aprobado, implementado, o descartado tras la sesión diagnóstica del 30 de noviembre de 2026:
+
+### A. Decisiones y Componentes Aprobados (En Producción 24/7):
+1. **Paso a Repositorio Público en GitHub:**
+   - **Repositorio:** `https://github.com/pedronoriega-eng/secop2-agente-ceto`
+   - **Motivo técnico:** Los repositorios privados consumían la cuota de 2.000 minutos mensuales de GitHub Actions, lo que causó el apagón del servicio entre el 19 y el 30 de noviembre. Al ser público, GitHub Actions otorga minutos de ejecución gratuitos e ilimitados de por vida para Linux runners.
+2. **Blindaje Criptográfico y Saneamiento Total de Secretos:**
+   - Se purgó del código cualquier contraseña o dato sensible en texto plano.
+   - Se reinicializó el árbol Git en una rama huérfana limpia `master`, eliminando el historial anterior que contenía credenciales antiguas.
+   - Las 6 credenciales del sistema (`SMTP_SERVER`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SECOP_USER`, `SECOP_PASS`) se gestionan exclusivamente mediante secretos cifrados en GitHub Actions usando la API de GitHub con LibSodium (`SealedBox`).
+   - El archivo `.env` local permanece estrictamente protegido en `.gitignore` y jamás se sincroniza con el repositorio.
+3. **Optimización del Workflow en la Nube (`secop_agent_cloud.yml`):**
+   - Se redujo el tiempo de ejecución de ~5 minutos a solo 77 segundos al eliminar la descarga en frío de Chromium y dependencias pesadas no utilizadas en modo autónomo.
+   - Se agregó control de concurrencia (`concurrency`) y sincronización limpia (`git pull --rebase origin master`) previa al push para evitar conflictos entre runners.
+   - Programación activa: barrido horario de novedades al minuto 7 (`7 * * * *`) y consolidado diario a las 7:00 AM hora Bogotá (`3 12 * * *`).
+4. **Ingesta Oficial mediante API SODA de Colombia Compra Eficiente:**
+   - La ingesta se realiza directamente a través de `datos.gov.co/resource/p6dx-8zbt.json`, asegurando el 100% de los metadatos contractuales (objeto íntegro sin truncar, presupuesto oficial, modalidad, fechas de cierre exactas y datos de la entidad) sin exponer el agente a bloqueos de IP ni retos anti-bot.
+5. **Arquitectura de Evaluación de Indicadores Híbrida (Capa 1 y Capa 2):**
+   - **Capa 2 (Automática en Nube):** Cálculo dinámico de exigencias normativas basadas en la cuantía oficial (CT ≥ 10% presupuesto, Liquidez ≥ 1.20, Endeudamiento ≤ 70%) para evaluar el cumplimiento frente al RUP de CETO ($Liq = 0.66$, $End = 50\%$, $CT = -\$855.2\text{M COP}$).
+   - **Capa 1 (Lectura Local de Pliegos Reales):** Módulo `secop_document_extractor.py` habilitado. Si el usuario descarga pliegos oficiales (PDF o DOCX) desde su navegador y los deposita en `pliegos_descargados/<ID_PROCESO>/`, el sistema extrae automáticamente los indicadores reales firmados por la entidad.
+
+### B. Opciones Evaluadas y No Aprobadas / Descartadas:
+1. **Despliegue Interactivo de Pantalla con reCAPTCHA a las 8:00 AM:**
+   - **Propuesta:** Abrir una ventana interactiva en la pantalla del computador a las 8:00 AM para que el usuario marcara manualmente "No soy un robot" en SECOP II y luego el agente descargara los pliegos directamente desde el portal web `community.secop.gov.co`.
+   - **Dictamen y Decisión:** Descartado formalmente por instrucción del usuario (*"ok entiendo, entonces no. deja todo como viene funcionado y que se envien las notificaciones automaticas al rector y a planeacion en los horarios ya establecidos"*) y por directiva técnica inviolable: GitHub Actions corre en servidores Linux remotos desatendidos sin pantalla física, y las políticas de seguridad impiden la automatización, evasión o coordinación de mecanismos anti-bot (GoogleReCaptcha).
+2. **Scraping Web Headless Directo en Portal VORTAL:**
+   - Descartado porque la pasarela WAF de SECOP II bloquea sistemáticamente navegadores headless redirigiendo a reCAPTCHA, impidiendo la descarga desatendida.
+3. **Tareas Programadas Locales en Windows:**
+   - Descartadas y eliminadas del Programador de Tareas local para evitar duplicación de correos y asegurar que el sistema funcione 24/7 sin depender de que la PC personal esté encendida.
+
+---
+
 ## 3. Reglas Inviolables del Agente Autónomo (MAPE-K)
 
 ### Regla 9 (INVIOLABLE): Fechas de Cierre Reales YYYY-MM-DD (0% "Ver SECOP II")
@@ -111,26 +145,36 @@ entonces el proceso **se evalúa obligatoriamente en detalle** contra los requis
 
 ---
 
-## 4. Estado de los Entregables y Convocatorias ACTIVAS
+## 4. Estado de los Entregables y Convocatorias ACTIVAS (Corte 30 de Noviembre de 2026)
 
-- **Total Registros 2026 Analizados:** 218,760
+- **Total Registros Históricos 2026 Analizados:** 218,760
 - **Excluidos por Modalidad No Suscribible:** 218,317
-- **Válidos en Modalidades Suscribibles:** 443
-- **Convocatorias ACTIVAS Vigentes (En Plazo de Oferta):** 9
-- **Catálogo de Entregables Generados y Sincronizados en GitHub:**
-  - `agent_secop_mapek.py`: Agente autonómico de ciber-inteligencia licitatoria en lazo MAPE-K v4.6.0.
-  - `.github/workflows/secop_agent_cloud.yml`: Workflow 24/7 en Nube con permisos de escritura.
-  - `Arquitectura_y_Manual_Tecnico_Agente_SECOP2_CETO.docx`: Manual técnico completo en Word con diagramas integrados.
-  - `poster_agente_secop2_ceto.html`: Póster Institucional CETO en HTML.
-  - `MEMORIA_PROYECTO_SECOP_2026.md`: Memoria técnica, reglas de negocio e historial inmutable.
-  - `Convocatorias SECOP_2026.xlsx`: Entregable Excel oficial.
-  - `Convocatorias SECOP_2026.pdf`: Entregable PDF oficial.
-  - `audit_logs.json`: Bitácora inmutable de auditoría.
-  - `auditoria_palabras_clave_titulo.json`: Auditoría inmutable por palabras clave de título.
+- **Convocatorias Escaneadas en Ejecución Reciente:** 1,039
+- **Convocatorias ACTIVAS Vigentes Elegibles para CETO:** 45
+- **Estado de Despacho:** Consolidado diario de 45 convocatorias despachado con éxito vía SMTP (`OK_DESPACHADO_SMTP_REAL`) a Rectoría, Planeación y Pedro Noriega.
+- **Estado de GitHub Actions:** Run #1049 ejecutado con éxito total (`success`) en 77 segundos (commit `8e65142`).
+- **Catálogo de Entregables Sincronizados:**
+  - `agent_secop_mapek.py`: Agente autónomo licitatorio MAPE-K v5.0.0.
+  - `.github/workflows/secop_agent_cloud.yml`: Workflow 24/7 en Nube con concurrencia y rebase automático.
+  - `secop_document_extractor.py`: Extractor local de pliegos PDF/DOCX mediante pdfplumber y regex.
+  - `sincronizar_secretos_github.py`: Sincronizador de secretos cifrados vía PyNaCl / LibSodium.
+  - `PROJECT_CONTEXT.json`: Matriz de estado y configuración contextual del proyecto.
+  - `MEMORIA_PROYECTO_SECOP_2026.md`: Memoria histórica inmutable y reglas de negocio.
+  - `audit_logs.json`: Bitácora inmutable de auditoría (449 ejecuciones históricas, 212 procesos rastreados).
+  - `auditoria_palabras_clave_titulo.json`: Auditoría por palabras clave en títulos de procesos.
 
 ---
 
 ## 5. Registro de Versiones
+
+### Versión v5.0.0 (Reactivación Cloud Ilimitada en Repositorio Público + Cifrado LibSodium de Secretos + Auditoría de Indicadores Híbridos CETO) - 30 de Noviembre de 2026
+- **Diagnóstico Forense de la Interrupción (19-30 Nov):** Se identificó que la detención de alertas provino del agotamiento del límite mensual de 2.000 minutos de GitHub Actions en repositorio privado, debido a la malla de crons sin concurrencia.
+- **Migración a Repositorio Público:** Repositorio transformado a público en `https://github.com/pedronoriega-eng/secop2-agente-ceto`, desbloqueando ejecución ilimitada y gratuita 24/7.
+- **Saneamiento y Purga de Credenciales:** Limpieza integral del código fuente (eliminado fallback de contraseña en texto plano en `agent_secop_mapek.py`), reconstrucción del árbol Git en rama huérfana limpia `master` e incorporación de `.env` en `.gitignore`.
+- **Cifrado Asimétrico LibSodium (`sincronizar_secretos_github.py`):** Carga automatizada y cifrada de las 6 credenciales operativas en GitHub Actions Secrets mediante PyNaCl (`SealedBox`).
+- **Optimización de GitHub Actions:** Eliminación de descarga de Chromium en frío, configuración de concurrencia y rebase previo a push. Reducción de tiempo por ejecución de ~5 min a 77 s (Run #1049 en verde).
+- **Consolidado Despachado:** Envío exitoso del reporte con 45 convocatorias vigentes a `rectoria@tecnologicadeloriente.edu.co`, `planeacion@tecnologicadeloriente.edu.co` y `pedro.noriega@gmail.com`.
+- **Definición de Alcance de Pliegos:** Descarte de interacción manual con reCAPTCHA en pantalla. Mantenimiento de ingesta oficial 100% SODA en nube + módulo local opcional `secop_document_extractor.py` para pliegos descargados manualmente.
 
 ### Versión v4.7.2 (Purga Total PAE / Mantenimiento Locativo / Aviación + Sugerencia Automática de Aliados Estratégicos para Convenios) - 09 de Octubre de 2026
 - **Exclusión Absoluta de Alimentación Escolar (PAE):** Inclusión de filtros infranqueables para suministro de alimentos, raciones industrializadas/servidas y logística del Programa de Alimentación Escolar (PAE), catalogados como no misionales para la IES.

@@ -1,7 +1,13 @@
 {
   "project_name": "SECOPP II — Agente Autónomo de Ciber-Inteligencia y Evaluación Licitatoria (CETO)",
-  "version": "4.7.2",
-  "last_updated": "2026-10-09T09:16:00-05:00",
+  "version": "5.0.0",
+  "last_updated": "2026-11-30T14:30:00-05:00",
+  "repository": {
+    "url": "https://github.com/pedronoriega-eng/secop2-agente-ceto",
+    "visibility": "public",
+    "branch": "master",
+    "compute_quota": "Ilimitada y gratuita (GitHub Actions en repositorios públicos)"
+  },
   "target_institution": {
     "name": "Corporación Escuela Tecnológica del Oriente",
     "location": "Bucaramanga, Santander, Colombia",
@@ -32,9 +38,12 @@
   "mapek_autonomous_agent": {
     "script_path": "agent_secop_mapek.py",
     "loop_frequency_minutes": 60,
-    "os_orchestrator": "GitHub Actions (Cloud 24/7 Exclusivo 0% Local) - Multi-Trigger Mesh + Webhook API Dispatch (7 AM Bogotá)",
-    "cron_batch_path": "run_agent_cron.bat",
-    "powershell_schedule_script": "schedule_task.ps1",
+    "os_orchestrator": "GitHub Actions (Cloud 24/7 Exclusivo 0% Local)",
+    "workflow_path": ".github/workflows/secop_agent_cloud.yml",
+    "schedules": {
+      "novedades_horarias": "Al minuto 7 de cada hora (7 * * * *)",
+      "consolidado_diario": "A las 7:00 AM hora Bogotá / 12:03 UTC (3 12 * * *)"
+    },
     "smtp_channel": {
       "smtp_server": "smtp.gmail.com",
       "smtp_port": 587,
@@ -47,12 +56,29 @@
     "bulletin_layout": {
       "dashboard_kpi_cards": 4,
       "entity_summary_table": "7 Categorías Institucionales (Mintrabajo, Mineducación, ICBF, Cajas de Compensación, Alcaldías, Gobernaciones, Otros)",
-      "detailed_matrix_columns": 7,
+      "detailed_matrix_columns": 8,
       "date_format": "YYYY-MM-DD Estricto (0% Ver SECOP II)",
       "object_text": "100% Completo Sin Truncar"
     },
     "audit_log_path": "audit_logs.json",
     "keyword_title_audit_path": "auditoria_palabras_clave_titulo.json"
+  },
+  "project_decisions_and_approvals": {
+    "approved_and_active": [
+      "Repositorio público en GitHub para cómputo ilimitado sin costo mensual en GitHub Actions.",
+      "6 Secretos de entorno blindados con cifrado LibSodium en GitHub Actions (SMTP_SERVER, SMTP_PORT, SMTP_USER, SMTP_PASS, SECOP_USER, SECOP_PASS).",
+      "Código saneado: 0 contraseñas o datos sensibles en el repositorio o en commits de Git.",
+      "Operación 100% autónoma en la nube (GitHub Actions 24/7) sin requerir PC local encendida.",
+      "Ingesta oficial mediante API SODA de Colombia Compra Eficiente (datos.gov.co) para 100% de metadatos contractuales, cuantía, objeto íntegro y cronograma.",
+      "Capa 2: Cálculo normativo dinámico de indicadores habilitantes RUP según cuantía oficial cuando no hay PDF descargado.",
+      "Capa 1: Módulo local secop_document_extractor.py listo para procesar pliegos PDF/DOCX depositados manualmente por el usuario en pliegos_descargados/<ID>/.",
+      "Consolidado diario a las 7:00 AM Bogotá y alertas horarias de novedad a Rectoría y Planeación."
+    ],
+    "rejected_and_discarded": [
+      "Interrupción interactiva en pantalla a las 8:00 AM para marcar manualmente reCAPTCHA (descartado por decisión del usuario y directrices de seguridad).",
+      "Bypass automatizado o scraping headless contra community.secop.gov.co protegido por GoogleReCaptcha (descartado por bloqueo WAF y cumplimiento de políticas).",
+      "Tareas locales programadas en Windows (desactivadas para evitar duplicación y dependencia de hardware encendido)."
+    ]
   },
   "key_documentation": {
     "institutional_profile": "PERFIL_INSTITUCIONAL_CETO.md",
