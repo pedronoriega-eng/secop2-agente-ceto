@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-08 23:27:27",
-  "total_con_palabra_clave": 64,
+  "generado": "2026-12-09 02:29:22",
+  "total_con_palabra_clave": 61,
   "notificables": 24,
   "procesos": [
     {
@@ -339,49 +339,6 @@
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
-    },
-    {
-      "referencia": "SA-056-2026",
-      "entidad": "CUNDINAMARCA-ALCALDIA MUNICIPIO MOSQUERA",
-      "titulo": "Suministro; instalación e implementación de ambientes de aprendizaje que incorporan recursos didácticos tecnológicos; procesos de capacitación y transferencia de conocimiento para docentes con certifi",
-      "objeto": "Suministro, instalación e implementación de ambientes de aprendizaje que incorporan\nrecursos didácticos tecnológicos, procesos de capacitación y transferencia de conocimiento\npara docentes con certificación internacional, mobiliario escolar y adecuación gráfica del\naula para básica y secundaria en las instituciones educativas del municipio de Mosquera.",
-      "modalidad": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
-      "presupuesto": "889769346",
-      "cierre": "2026-12-08",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro'"
-    },
-    {
-      "referencia": "SAMC-VALLE-ELCERRITO-006-2026 (Manifestación de interés (Menor Cuantía))",
-      "entidad": "MUNICIPIO DE EL CERRITO.",
-      "titulo": "PRESTACIÓN DE SERVICIOS DE CAPACITACIÓN INTEGRAL A LOS SERVIDORES PÚBLICOS DE LA ADMINISTRACIÓN MUNICIPAL DE EL CERRITO; CON EL FIN DE DESARROLLAR LAS COMPETENCIAS NECESARIAS PARA EL ÓPTIMO DESEMPEÑO",
-      "objeto": "PRESTACIÓN DE SERVICIOS DE CAPACITACIÓN INTEGRAL A LOS SERVIDORES PÚBLICOS DE LA ADMINISTRACIÓN MUNICIPAL DE EL CERRITO, CON EL FIN DE DESARROLLAR LAS COMPETENCIAS NECESARIAS PARA EL ÓPTIMO DESEMPEÑO DE SUS FUNCIONES, EN EL CUMPLIMIENTO DEL PLAN INSTITUCIONAL DE CAPACITACIÓN - PIC Y DEL PLAN DE BIENESTAR E INCENTIVOS DEL MUNICIPIO",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "93000000",
-      "cierre": "2026-12-08",
-      "palabras_clave": [
-        "capacitacion",
-        "pic"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'servidores'"
-    },
-    {
-      "referencia": "EM-ATL-CCS-033-2026",
-      "entidad": "SENA REGIONAL ATLANTICO",
-      "titulo": "ADQUISICIÓN DE MATERIALES DE FORMACIÓN 2027",
-      "objeto": "Contratar la adquisición de materiales de formación requeridos para el desarrollo de los programas de formación del Centro de Comercio y Servicios del SENA Regional Atlántico durante la vigencia 2027.",
-      "modalidad": "Solicitud de información a los Proveedores",
-      "presupuesto": "0",
-      "cierre": "2026-12-08",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
     },
     {
       "referencia": "SAMC 178-2026 (Manifestación de interés (Menor Cuantía))",
