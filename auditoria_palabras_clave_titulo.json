@@ -1,22 +1,8 @@
 {
-  "generado": "2026-12-09 16:24:15",
-  "total_con_palabra_clave": 61,
+  "generado": "2026-12-10 02:51:04",
+  "total_con_palabra_clave": 66,
   "notificables": 24,
   "procesos": [
-    {
-      "referencia": "GOB-AMA-SI-0082-2026",
-      "entidad": "GOBERNACION DEL AMAZONAS",
-      "titulo": "CONTRATACIÓN DE BIENES Y SERVICIOS PARA EL APOYO LOGÍSTICO",
-      "objeto": "CONTRATACIÓN DE BIENES Y SERVICIOS PARA EL APOYO LOGÍSTICO DE LOS PROCESOS DE CAPACITACIÓN, ENTRENAMIENTO, REENTRENAMIENTO Y EVALUACIÓN AL PERSONAL QUE DESARROLLA ACCIONES DE SALUD PÚBLICA EN EL ÁMBITO INSTITUCIONAL Y COMUNITARIO DEL PROGRAMA AMPLIADO DE INMUNIZACIONES EN EL DEPARTAMENTO DE AMAZONAS, SEGÚN LINEAMIENTOS NACIONALES",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "307993270",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
     {
       "referencia": "FDLRUU-LP-011-2026 (Presentación de oferta)",
       "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
@@ -46,20 +32,6 @@
       "motivo_descarte": null
     },
     {
-      "referencia": "FDLFLP-004-2026 (167956)",
-      "entidad": "ALCALDIA LOCAL DE FONTIBON",
-      "titulo": "DESARROLLO ECONOMICO",
-      "objeto": "PRESTAR LOS SERVICIOS PARA APOYAR Y FORTALECER LAS CAPACIDADES DE EMPRENDIMIENTOS, MIPYMES Y ACTORES DE LA ECONOMÍA INFORMAL DE FONTIBÓN, MEDIANTE CAPACITACIÓN, ASISTENCIA TÉCNICA, CAPITALIZACIÓN EN ESPECIE, PROMOCIÓN COMERCIAL, ACCIONES PARA EL APROVECHAMIENTO  RESPONSABLE DEL ESPACIO PÚBLICO Y EL DESARROLLO DE ACCIONES PUNTUALES DE FORTALECIMIENTO DE HABILIDADES PARA LA EMPLEABILIDAD",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1180000000",
-      "cierre": "2026-12-10",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
       "referencia": "FDLRUU-LP-010-2026 (Presentación de oferta)",
       "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
       "titulo": "PRESTAR SERVICIOS PARA EL DISEÑO; EJECUCIÓN Y EVALUACIÓN DE PROCESOS DE FORMACIÓN Y DESARROLLO DE COMPETENCIAS DIGITALES CON EL PROPÓSITO DE FORTALECER HABILIDADES TECNOLÓGICAS Y FOMENTAR LA INCLUSIÓN",
@@ -67,6 +39,20 @@
       "modalidad": "Licitación pública",
       "presupuesto": "1399301000",
       "cierre": "2026-12-10",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "NOTIFICABLE",
+      "motivo_descarte": null
+    },
+    {
+      "referencia": "FDLUSA-SAMC-016-2026 (Manifestación de interés (Menor Cuantía))",
+      "entidad": "ALCALDIA LOCAL DE USAQUEN",
+      "titulo": "Prestar los servicios para el fortalecimiento de emprendimientos y microempresas turísticas y rurales de la localidad de Usaquén; mediante formación certificada; asistencia técnica; entrega de incenti",
+      "objeto": "Prestar los servicios para el fortalecimiento de emprendimientos y microempresas turísticas y rurales de la localidad de Usaquén, mediante formación certificada, asistencia técnica, entrega de incentivos en especie y una feria comercial de cierre",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "presupuesto": "434785047",
+      "cierre": "2026-12-11",
       "palabras_clave": [
         "formacion"
       ],
@@ -116,12 +102,12 @@
       "motivo_descarte": null
     },
     {
-      "referencia": "FDLUSA-SAMC-016-2026",
-      "entidad": "ALCALDIA LOCAL DE USAQUEN",
-      "titulo": "Prestar los servicios para el fortalecimiento de emprendimientos y microempresas turísticas y rurales de la localidad de Usaquén; mediante formación certificada; asistencia técnica; entrega de incenti",
-      "objeto": "Prestar los servicios para el fortalecimiento de emprendimientos y microempresas turísticas y rurales de la localidad de Usaquén, mediante formación certificada, asistencia técnica, entrega de incentivos en especie y una feria comercial de cierre",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "434785047",
+      "referencia": "FDLRUU-LP-009-2026  (Presentación de oferta)",
+      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "titulo": "CONTRATAR SERVICIOS PARA DESARROLLAR E IMPLEMENTAR ESTRATEGIAS DE CUIDADO DIRIGIDAS A PERSONAS CUIDADORAS Y ACCIONES DE SENSIBILIZACIÓN; FORMACIÓN Y PARTICIPACIÓN COMUNITARIA ORIENTADAS A LA PREVENCIÓ",
+      "objeto": "CONTRATAR SERVICIOS PARA DESARROLLAR E IMPLEMENTAR ESTRATEGIAS DE CUIDADO DIRIGIDAS A PERSONAS CUIDADORAS Y ACCIONES DE SENSIBILIZACIÓN, FORMACIÓN Y PARTICIPACIÓN COMUNITARIA ORIENTADAS A LA PREVENCIÓN DEL FEMINICIDIO Y LAS VIOLENCIAS CONTRA LAS MUJERES, EN LA LOCALIDAD DE RAFAEL URIBE URIBE",
+      "modalidad": "Licitación pública",
+      "presupuesto": "2498987090",
       "cierre": "2026-12-11",
       "palabras_clave": [
         "formacion"
@@ -173,21 +159,7 @@
       "motivo_descarte": null
     },
     {
-      "referencia": "FDLRUU-LP-009-2026  (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-      "titulo": "CONTRATAR SERVICIOS PARA DESARROLLAR E IMPLEMENTAR ESTRATEGIAS DE CUIDADO DIRIGIDAS A PERSONAS CUIDADORAS Y ACCIONES DE SENSIBILIZACIÓN; FORMACIÓN Y PARTICIPACIÓN COMUNITARIA ORIENTADAS A LA PREVENCIÓ",
-      "objeto": "CONTRATAR SERVICIOS PARA DESARROLLAR E IMPLEMENTAR ESTRATEGIAS DE CUIDADO DIRIGIDAS A PERSONAS CUIDADORAS Y ACCIONES DE SENSIBILIZACIÓN, FORMACIÓN Y PARTICIPACIÓN COMUNITARIA ORIENTADAS A LA PREVENCIÓN DEL FEMINICIDIO Y LAS VIOLENCIAS CONTRA LAS MUJERES, EN LA LOCALIDAD DE RAFAEL URIBE URIBE",
-      "modalidad": "Licitación pública",
-      "presupuesto": "2498987090",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLRUU-LP-008-2026",
+      "referencia": "FDLRUU-LP-008-2026 (Presentación de oferta)",
       "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
       "titulo": "CONTRATAR EL DESARROLLO DE ACCIONES DE PROMOCIÓN; PREVENCIÓN; FORMACIÓN Y FORTALECIMIENTO DE CAPACIDADES ORIENTADAS A LA PROMOCIÓN DE LA SALUD SEXUAL Y REPRODUCTIVA CONSCIENTE Y A LA PREVENCIÓN DE LAS",
       "objeto": "CONTRATAR EL DESARROLLO DE ACCIONES DE PROMOCIÓN, PREVENCIÓN, FORMACIÓN Y FORTALECIMIENTO DE CAPACIDADES ORIENTADAS A LA PROMOCIÓN DE LA SALUD SEXUAL Y REPRODUCTIVA CONSCIENTE Y A LA PREVENCIÓN DE LAS VIOLENCIAS EN EL CONTEXTO FAMILIAR Y/O VIOLENCIA SEXUAL, DIRIGIDAS A LA POBLACIÓN DE LA LOCALIDAD DE RAFAEL URIBE URIBE, EN EL MARCO DE LOS PROYECTOS DE INVERSIÓN 2557  RAFAEL URIBE URIBE SALUDABLE Y CON BIENESTAR  Y 2268  RAFAEL URIBE URIBE CUIDA LA VIDA",
@@ -224,6 +196,20 @@
       "cierre": "2026-12-14",
       "palabras_clave": [
         "formacion"
+      ],
+      "resultado": "NOTIFICABLE",
+      "motivo_descarte": null
+    },
+    {
+      "referencia": "FDLFLP-004-2026 (167956) (Presentación de oferta)",
+      "entidad": "ALCALDIA LOCAL DE FONTIBON",
+      "titulo": "DESARROLLO ECONOMICO (Presentación de oferta)",
+      "objeto": "PRESTAR LOS SERVICIOS PARA APOYAR Y FORTALECER LAS CAPACIDADES DE EMPRENDIMIENTOS, MIPYMES Y ACTORES DE LA ECONOMÍA INFORMAL DE FONTIBÓN, MEDIANTE CAPACITACIÓN, ASISTENCIA TÉCNICA, CAPITALIZACIÓN EN ESPECIE, PROMOCIÓN COMERCIAL, ACCIONES PARA EL APROVECHAMIENTO  RESPONSABLE DEL ESPACIO PÚBLICO Y EL DESARROLLO DE ACCIONES PUNTUALES DE FORTALECIMIENTO DE HABILIDADES PARA LA EMPLEABILIDAD",
+      "modalidad": "Licitación pública",
+      "presupuesto": "1180000000",
+      "cierre": "2026-12-15",
+      "palabras_clave": [
+        "capacitacion"
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
@@ -285,12 +271,12 @@
       "motivo_descarte": null
     },
     {
-      "referencia": "FDLSC-SAMC-009-2026(168970).",
-      "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
-      "titulo": "TURISMO LOCAL.",
-      "objeto": "PRESTAR LOS SERVICIOS DE APOYO TÉCNICO Y OPERATIVO PARA LA EJECUCION DE SAN CRISTÓBAL UN DESTINO CON ALTURA 2026, ORIENTADOS AL FORTALECIMIENTO DE LA CADENA DE VALOR DEL TURISMO, MEDIANTE EL DESARROLLO ARTICULADO EN FORMACIÓN DE SEGUNDA LENGUA; LA CAPITALIZACIÓN EMPRESARIAL DE UNIDADES PRODUCTIVAS; EL FORTALECIMIENTO DE LA OFERTA GASTRONÓMICA; Y EL DISEÑO, ESTRUCTURACIÓN Y DESARROLLO DE RUTAS TURÍSTICAS, CON ENFOQUE DE GÉNERO, DIFERENCIAL, POBLACIONAL Y TERRITORIAL.",
+      "referencia": "FDLCH-SAMC-014-2026",
+      "entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "titulo": "FORMACIÓN EN HABILIDADES DE PARTICIPACIÓN CIUDADANA",
+      "objeto": "PRESTAR LOS SERVICIOS PARA EL FORTALECIMIENTO A ORGANIZACIONES E INSTANCIAS DE PARTICIPACIÓN Y LA ESTRATEGIA PARA LA FORMACIÓN EN HABILIDADES DE PARTICIPACIÓN CIUDADANA DE LA LOCALIDAD DE CHAPINERO, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2310 CHAPINERO PARTICIPA Y CONSTRUYE COMUNIDAD",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "418592045",
+      "presupuesto": "288162000",
       "cierre": "2026-12-16",
       "palabras_clave": [
         "formacion"
@@ -299,12 +285,12 @@
       "motivo_descarte": null
     },
     {
-      "referencia": "FDLCH-SAMC-014-2026",
-      "entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
-      "titulo": "FORMACIÓN EN HABILIDADES DE PARTICIPACIÓN CIUDADANA",
-      "objeto": "PRESTAR LOS SERVICIOS PARA EL FORTALECIMIENTO A ORGANIZACIONES E INSTANCIAS DE PARTICIPACIÓN Y LA ESTRATEGIA PARA LA FORMACIÓN EN HABILIDADES DE PARTICIPACIÓN CIUDADANA DE LA LOCALIDAD DE CHAPINERO, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2310 CHAPINERO PARTICIPA Y CONSTRUYE COMUNIDAD",
+      "referencia": "FDLSC-SAMC-009-2026(168970).",
+      "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "titulo": "TURISMO LOCAL.",
+      "objeto": "PRESTAR LOS SERVICIOS DE APOYO TÉCNICO Y OPERATIVO PARA LA EJECUCION DE SAN CRISTÓBAL UN DESTINO CON ALTURA 2026, ORIENTADOS AL FORTALECIMIENTO DE LA CADENA DE VALOR DEL TURISMO, MEDIANTE EL DESARROLLO ARTICULADO EN FORMACIÓN DE SEGUNDA LENGUA; LA CAPITALIZACIÓN EMPRESARIAL DE UNIDADES PRODUCTIVAS; EL FORTALECIMIENTO DE LA OFERTA GASTRONÓMICA; Y EL DISEÑO, ESTRUCTURACIÓN Y DESARROLLO DE RUTAS TURÍSTICAS, CON ENFOQUE DE GÉNERO, DIFERENCIAL, POBLACIONAL Y TERRITORIAL.",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "288162000",
+      "presupuesto": "418592045",
       "cierre": "2026-12-16",
       "palabras_clave": [
         "formacion"
@@ -341,191 +327,137 @@
       "motivo_descarte": null
     },
     {
-      "referencia": "SAMC 178-2026 (Manifestación de interés (Menor Cuantía))",
-      "entidad": "MUNICIPIO DE ANAPOIMA/",
-      "titulo": "PRESTACION DE SERVICIOS DE APOYO PARA EL DESARROLLO DE LA ACTIVIDAD DE CAPACITACION; RECREACIÓN Y ESPARCIMIENTO PARA LOS SERVIDORES PUBLICOS VINCULADOS A LA ADMINISTRACION MUNICIPAL; EN DESARROLLO DEL",
-      "objeto": "PRESTACION DE SERVICIOS DE APOYO PARA EL DESARROLLO DE LA ACTIVIDAD DE CAPACITACION, RECREACIÓN Y ESPARCIMIENTO PARA LOS SERVIDORES PUBLICOS VINCULADOS A LA ADMINISTRACION MUNICIPAL, EN DESARROLLO DEL PLAN INSTITUCIONAL DE ESTIMULOS (BIENESTAR SOCIAL E INCENTIVOS)",
+      "referencia": "FDLK-SAMC-008-2026",
+      "entidad": "ALCALDIA LOCAL DE KENNEDY",
+      "titulo": "PROCESOS DE FORMACION Y CAPACITACION",
+      "objeto": "REALIZAR LOS PROCESOS DE FORMACIÓN, CERTIFICACIÓN Y DESARROLLO PRODUCTIVO DE LA POBLACIÓN RESIDENTE EN LA LOCALIDAD DE KENNEDY, EN EL MARCO DE LOS PROYECTOS DE INVERSIÓN 2556  KENNEDY MUJERES SIN BARRERAS  Y 2492  KENNEDY DESTINO DE OPORTUNIDADES , PARA PROMOVER EL EJERCICIO DE SUS DERECHOS, EL FORTALECIMIENTO DE SU AUTONOMÍA ECONÓMICA Y LA MEJORA DE SU PERFIL PARA LA EMPLEABILIDAD",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "249770667",
-      "cierre": "2026-12-09",
+      "presupuesto": "355606614",
+      "cierre": "2026-12-21",
       "palabras_clave": [
-        "capacitacion"
+        "capacitacion",
+        "formacion"
       ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'servidores'"
+      "resultado": "NOTIFICABLE",
+      "motivo_descarte": null
     },
     {
-      "referencia": "PMC-IMDERTY-015-2026",
-      "entidad": "INSTITUTO MUNICIPAL DEL DEPORTE Y LA RECREACION DE YUMBO",
-      "titulo": "PMC-IMDERTY-015-2026",
-      "objeto": "EJECUCIÓN DEL PLAN DE CAPACITACIONES 2026 EN EL MARCO DEL PLAN DE BIENESTAR INSTITUCIONAL DEL INSTITUTO MUNICIPAL DE DEPORTE Y RECREACIÓN DE YUMBO - IMDERTY",
+      "referencia": "EM-552-2026",
+      "entidad": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "titulo": "PRESTACIÓN DE SERVICIOS PARA EL DESARROLLO DE UNA EXPERIENCIA DE APRENDIZAJE EXPERIENCIAL E INMERSIVA; MEDIANTE LA METODOLOGÍA ESCAPE LEARNING EXPERIENCE - UN SOLO EQUIPO; ORIENTADA AL FORTALECIMI",
+      "objeto": "PRESTACIÓN DE SERVICIOS PARA EL DESARROLLO DE UNA EXPERIENCIA DE APRENDIZAJE EXPERIENCIAL E INMERSIVA, MEDIANTE LA METODOLOGÍA ESCAPE LEARNING EXPERIENCE - UN SOLO EQUIPO, ORIENTADA AL FORTALECIMIENTO DE LAS COMPETENCIAS COMPORTAMENTALES, EL TRABAJO COLABORATIVO, LA COMUNICACIÓN ASERTIVA, EL LIDERAZGO, LA CONFIANZA Y LA RESOLUCIÓN DE CONFLICTOS DE LOS COLABORADORES DE LA SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E., EN EL MARCO DEL PLAN INSTITUCIONAL DE CAPACITACIÓN (PIC).",
+      "modalidad": "No Definido",
+      "presupuesto": "0",
+      "cierre": "2026-12-10",
+      "palabras_clave": [
+        "capacitacion",
+        "pic"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $0 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "VC-MC-078 DE 2026",
+      "entidad": "Alcaldía Municipal de Villanueva Casanare",
+      "titulo": "PRESTACION DE SERVICIOS LOGISTICO PARA LA ORGANIZACION Y DESARROLLO DE UN FORO DE EDUCACION Y SEGURIDAD VIAL EN EL MUNICIPIO DE VILLANUEVA CASANARE",
+      "objeto": "PRESTACION DE SERVICIOS LOGISTICO PARA LA ORGANIZACION Y DESARROLLO DE UN FORO DE EDUCACION Y SEGURIDAD VIAL EN EL MUNICIPIO DE VILLANUEVA CASANARE",
       "modalidad": "Mínima cuantía",
-      "presupuesto": "37322594",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "capacitaciones"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Presupuesto $37,322,594 COP < $100M COP (Regla imperativa)"
-    },
-    {
-      "referencia": "SEDU-SASI-020-2026",
-      "entidad": "MUNICIPIO DE PIEDECUESTA",
-      "titulo": "KITS ESCOLARES",
-      "objeto": "DOTACIÓN DE KITS ESCOLARES PARA EL FORTALECIMIENTO DE LOS PROCESOS DE ENSEÑANZA Y APRENDIZAJE DE LOS ESTUDIANTES DE EDUCACIÓN BÁSICA PRIMARIA DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE PIEDECUESTA, SANTANDER",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "349435375",
-      "cierre": "2026-12-09",
+      "presupuesto": "29936901",
+      "cierre": "2026-12-10",
       "palabras_clave": [
         "educacion"
       ],
       "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'vial'"
     },
     {
-      "referencia": "SUBASTA INVERSA 179-2026",
-      "entidad": "MUNICIPIO DE ANAPOIMA/",
-      "titulo": "SUMINISTRO DE ELEMENTOS MATERIALES Y EQUIPOS PARA LA CAPTACIÓN Y ALMACENAMIENTO DEL RECURSO HÍDRICO EN LA ZONA URBANA Y RURAL DEL MUNICIPIO DE ANAPOIMA CUNDINAMARCA; COMO UNA ESTRATEGIA DE EDUCACIÓN A",
-      "objeto": "SUMINISTRO DE ELEMENTOS MATERIALES Y EQUIPOS PARA LA CAPTACIÓN Y ALMACENAMIENTO DEL RECURSO HÍDRICO EN LA ZONA URBANA Y RURAL DEL MUNICIPIO DE ANAPOIMA CUNDINAMARCA, COMO UNA ESTRATEGIA DE EDUCACIÓN AMBIENTAL QUE INCENTIVE EL USO EFICIENTE Y AHORRO DEL AGUA",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "120000000",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "SAMC 175-2026",
-      "entidad": "MUNICIPIO DE ANAPOIMA/",
-      "titulo": "COMPRA DE ELEMENTOS PARA DOTACIÓN DE UN ESPACIO DE TRABAJO VIRTUAL; COMO ESTRATEGIA DE ACCESO Y PERMANENCIA A LA EDUCACIÓN SUPERIOR EN EL MUNICIPIO DE ANAPOIMA",
-      "objeto": "COMPRA DE ELEMENTOS PARA DOTACIÓN DE UN ESPACIO DE TRABAJO VIRTUAL, COMO ESTRATEGIA DE ACCESO Y PERMANENCIA A LA EDUCACIÓN SUPERIOR EN EL MUNICIPIO DE ANAPOIMA",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "65605627",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'compra de'"
-    },
-    {
-      "referencia": "LP-SEG-05264-2026",
-      "entidad": "Gobernación Norte de Santander*",
-      "titulo": "PAE RACIÓN 2027 1ER SEMESTRE",
-      "objeto": "SUMINISTRO DE RACIONES PARA GARANTIZAR EL DESARROLLO DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR DE LA VIGENCIA 2027 EN LOS MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO NORTE DE SANTANDER",
-      "modalidad": "Licitación pública",
-      "presupuesto": "76282748627",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
-    },
-    {
-      "referencia": "CD-CLD-CAI-005-2026",
-      "entidad": "SENA REGIONAL CALDAS CENTRO DE AUTOMATIZACION INDUSTRIAL",
-      "titulo": "MANTENIMIENTO COMPRESORES",
-      "objeto": "CONTRATAR MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE LOS COMPRESORES KAESER SM 10T Y SX6 PERTENECIENTES A LOS AMBIENTES DE FORMACIÓN DEL CENTRO DE AUTOMATIZACION INDUSTRIAL DEL SENA REGIONAL CALDAS DE ACUERDO CON LAS ESPECIFICACIONES DETALLADAS EN LA FICHA TECNICA.",
-      "modalidad": "Contratación Directa (con ofertas)",
-      "presupuesto": "9406479",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Modalidad no suscribible: Contratación Directa (con ofertas) (Reglas 1/13)"
-    },
-    {
-      "referencia": "SASI-002-2026 (Presentación de oferta)",
-      "entidad": "INSTITUTO MUNICIPAL DE CULTURA, RECREACION Y DEPORTE DE ZIPAQUIRA",
-      "titulo": "SUMINISTRO ELEMENTOS DEPORTIVOS ESCUELAS DE FORMACIÓN (Presentación de oferta)",
-      "objeto": "CONTRATAR EL DISEÑO, PRODUCCIÓN Y SUMINISTRO DE UNIFORMES DEPORTIVOS DESTINADOS AL DESARROLLO Y FORTALECIMIENTO DE LAS ESCUELAS DE FORMACIÓN DEPORTIVAS DEL INSTITUTO MUNICIPAL DE CULTURA RECREACIÓN Y DEPORTE DE ZIPAQUIRÁ DURANTE LA VIGENCIA 2026",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "57600000",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "EM-ATL-CCS-0035-2026",
-      "entidad": "SENA REGIONAL ATLANTICO",
-      "titulo": "MATERIALES DE FORMACION GASTRONOMIA 2027",
-      "objeto": "Contratar el suministro de materiales de formación para la\nformación impartida en los programas de gastronomía, producción\nde centro y desarrollo de la estrategia cafeterías formativas del\ncentro de Comercio y Servicios en la vigencia 2027",
-      "modalidad": "Solicitud de información a los Proveedores",
-      "presupuesto": "0",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "FDLSC-SIP-055-2026",
-      "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
-      "titulo": "ELEMENTOS PYBA",
-      "objeto": "ADQUIRIR A MONTO AGOTABLE INSUMOS, ELEMENTOS Y LOGISTICA\nPARA LA CLAUSURA DE LA ESCUELA DE FORMACIÓN DE PROTECCIÓN Y\nBIENESTAR ANIMAL - PYBA EN LA GALA DE LA PROTECCIÓN",
-      "modalidad": "Solicitud de información a los Proveedores",
-      "presupuesto": "0",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquirir'"
-    },
-    {
-      "referencia": "SASI 006-2026",
-      "entidad": "ALCALDIA MUNICIPIO DE RICAURTE",
-      "titulo": "STC72- ADQUISICIÓN DE ELEMENTOS; MATERIALES E INSUMOS PARA EL APOYO; DESARROLLO Y FORTALECIMIENTO DE PROYECTOS PRODUCTIVOS DE EMPRENDIMIENTO; LAS ESCUELAS DE FORMACIÓN ARTÍSTICA Y CULTURAL Y LAS ACTIV",
-      "objeto": "STC72- ADQUISICIÓN DE ELEMENTOS, MATERIALES E INSUMOS PARA EL APOYO, DESARROLLO Y FORTALECIMIENTO DE PROYECTOS PRODUCTIVOS DE EMPRENDIMIENTO, LAS ESCUELAS DE FORMACIÓN ARTÍSTICA Y CULTURAL Y LAS ACTIVIDADES DE LA SECRETARÍA DE TURISMO, CULTURA Y EMPRENDIMIENTO DEL MUNICIPIO DE RICAURTE, CUNDINAMARCA, VIGENCIA 2026",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "261167293",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
-    },
-    {
-      "referencia": "LP-SP-046-2026",
-      "entidad": "GOBERNACIÓN DE BOLÍVAR//",
-      "titulo": "FORTALECIMIENTO PRODUCTIVO DEL SECTOR PISCÍCOLA",
-      "objeto": "PRESTACIÓN DE SERVICIOS PARA EL FORTALECIMIENTO PRODUCTIVO DEL SECTOR PISCÍCOLA, MEDIANTE LA RECUPERACIÓN Y PROMOCIÓN DE ESPECIES NATIVAS, LA FORMACIÓN TÉCNICA Y PRODUCTIVA, Y EL SUMINISTRO DE INSUMOS A ASOCIACIONES DE PESCADORES ARTESANALES DE MUNICIPIOS PRIORIZADOS DEL DEPARTAMENTO DE BOLÍVAR",
-      "modalidad": "Licitación pública",
-      "presupuesto": "4411764698",
-      "cierre": "2026-12-09",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "SC-SG-SA-MC-015 DE 2026 (Manifestación de interés (Menor Cuantía))",
-      "entidad": "Alcaldía Municipal de Sabanalarga",
-      "titulo": "ADQUISICIÓN Y ENTREGA DE ELEMENTOS PARA UNIDADES PRODUCTIVAS (EQUIPOS; MAQUINARIA; HERRAMIENTAS E INSUMOS) Y LA REALIZACIÓN DE PROCESOS DE CAPACITACIÓN EN EL MARCO DE LAS CONVOCATORIAS PÚBLICAS N°. 00",
-      "objeto": "ADQUISICIÓN Y ENTREGA DE ELEMENTOS PARA UNIDADES PRODUCTIVAS (EQUIPOS, MAQUINARIA, HERRAMIENTAS E INSUMOS) Y LA REALIZACIÓN DE PROCESOS DE CAPACITACIÓN EN EL MARCO DE LAS CONVOCATORIAS PÚBLICAS N°. 003 Y N°. 004 DE 2026, EN APLICACIÓN DE LA POLÍTICA PÚBLICA LABORAL, EMPLEO DECENTE Y EMPRENDIMIENTO DEL MUNICIPIO DE SABANALARGA, CASANARE",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "452883404",
+      "referencia": "SPCD-MC-072-2026",
+      "entidad": "GOBERNACIÓN DEPARTAMENTO DEL PUTUMAYO",
+      "titulo": "CONTRATO DE CONSULTORIA PARA LA ACTUALIZACIÓN DE DOCUMENTOS TECNICOS DE GOBERNANZA Y CAPACITACIÓN DE SUS ACTORES; PARA EL FORTALECIMIENTO DE LA GOBERNANZA DEL CODECTI PUTUMAYO",
+      "objeto": "CONTRATO DE CONSULTORIA PARA LA ACTUALIZACIÓN DE DOCUMENTOS TECNICOS DE GOBERNANZA Y CAPACITACIÓN DE SUS ACTORES, PARA EL FORTALECIMIENTO DE LA GOBERNANZA DEL CODECTI PUTUMAYO",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "50000000",
       "cierre": "2026-12-10",
       "palabras_clave": [
         "capacitacion"
       ],
       "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $50,000,000 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "MIC-SADEA-011-2026",
+      "entidad": "MUNICIPIO DE SIBATE",
+      "titulo": "MINIMA CUANTIA",
+      "objeto": "FORTALECIMIENTO DEL SISTEMA PRODUCTIVO DE FRESA MEDIANTE LA DOTACION Y CAPACITACION EN BUENAS PRACTICAS AGRICOLAS EN EL MUNICIPIO DE SIBATÉ",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "44640000",
+      "cierre": "2026-12-10",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
+    },
+    {
+      "referencia": "SMC-017-2026",
+      "entidad": "INSTITUTO DE CULTURA Y TURISMO DE MANIZALES",
+      "titulo": "ADQUISICIÓN DE TERMINALES DE COMUNICACIÓN PORTÁTILES CON TECNOLOGÍA PoC (PUSH-TO-TALK OVER CELLULAR); INCLUYENDO ACCESORIOS; LICENCIAMIENTO; SERVICIOS DE CONECTIVIDAD; CONFIGURACIÓN; SOPORTE TÉCNICO Y",
+      "objeto": "ADQUISICIÓN DE TERMINALES DE COMUNICACIÓN PORTÁTILES CON TECNOLOGÍA PoC (PUSH-TO-TALK OVER CELLULAR), INCLUYENDO ACCESORIOS, LICENCIAMIENTO, SERVICIOS DE CONECTIVIDAD, CONFIGURACIÓN, SOPORTE TÉCNICO Y CAPACITACIÓN, PARA GARANTIZAR LA CONTINUIDAD Y EL FORTALECIMIENTO DEL SISTEMA DE COMUNICACIONES DE LA PROMOTORA DE EVENTOS Y TURISMO S.A.S.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "22024300",
+      "cierre": "2026-12-10",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'conectividad'"
+    },
+    {
+      "referencia": "MC-007-2026",
+      "entidad": "IMER",
+      "titulo": "Adquisición de sillas ergonómicas para los puestos de trabajo administrativos del Instituto Municipal de Educación Física; Deporte y Recreación de Rionegro",
+      "objeto": "Adquisición de sillas ergonómicas para los puestos de trabajo administrativos del Instituto Municipal de Educación Física, Deporte y Recreación de Rionegro",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "12871833",
+      "cierre": "2026-12-10",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
     },
     {
-      "referencia": "SI 022 DE 2026",
+      "referencia": "AMS-MC-044-2026",
+      "entidad": "MUNICIPIO DE SUBACHOQUE",
+      "titulo": "FORTALECIMIENTO DE LAS ESTRATEGIAS DE INFORMACIÓN; EDUCACIÓN Y COMUNICACIÓN (IEC) EN SALUD PÚBLICA; ORIENTADAS A LA PROMOCIÓN DE LA SALUD MENTAL Y LA PREVENCIÓN DE FACTORES DE RIESGO PSICOSOCIAL EN EL",
+      "objeto": "FORTALECIMIENTO DE LAS ESTRATEGIAS DE INFORMACIÓN, EDUCACIÓN Y\nCOMUNICACIÓN (IEC) EN SALUD PÚBLICA, ORIENTADAS A LA PROMOCIÓN DE LA SALUD\nMENTAL Y LA PREVENCIÓN DE FACTORES DE RIESGO PSICOSOCIAL EN EL MUNICIPIO DE\nSUBACHOQUE, CUNDINAMARCA",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "21999932",
+      "cierre": "2026-12-10",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $21,999,932 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "IPMCIH025-2026",
+      "entidad": "INDERHUILA",
+      "titulo": "SUMINISTRO DE INSUMOS DE PAPELERÍA; ÚTILES DE OFICINA; ELEMENTOS DE ARCHIVO; TÓNERES; MOBILIARIO E IMPRESORA; REQUERIDOS PARA EL ADECUADO FUNCIONAMIENTO DE LAS DEPENDENCIAS ADMINISTRATIVAS DEL INSTITU",
+      "objeto": "SUMINISTRO DE INSUMOS DE PAPELERÍA, ÚTILES DE OFICINA, ELEMENTOS DE ARCHIVO, TÓNERES, MOBILIARIO E IMPRESORA, REQUERIDOS PARA EL ADECUADO FUNCIONAMIENTO DE LAS DEPENDENCIAS ADMINISTRATIVAS DEL INSTITUTO DEPARTAMENTAL DEL DEPORTE, LA EDUCACIÓN",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "21010680",
+      "cierre": "2026-12-10",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "SI 022 DE 2026 (Presentación de oferta)",
       "entidad": "MUNICIPIO DE LA ESTRELLA",
-      "titulo": "SUMINISTRO UNIFORMES",
+      "titulo": "SUMINISTRO UNIFORMES  (Presentación de oferta)",
       "objeto": "SUMINISTRO DE UNIFORMES DE EDUCACION FISICA PARA LA POBLACION ESTUDIANTIL OFICIAL Y LAS CHAQUETAS DE GRADO 11 DE LOS ESTUDIANTES DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE LA ESTRELA, CDI, PRIMERA INFANCIA, Y GRUPOS DE PROYECCION DE LA SECRETARIA DE EDUCACION Y CULTURA Y SUMNISTRO DE UNIFORMES DEPORTIVOS PARA LOS ADULTOS MAYORES INSCRITOS EN LOS PROGRAMAS GERONTOLOGICOS DEL MUNICIPIO DE LA ESTRELLA- VIGENCIA 2027",
       "modalidad": "Selección abreviada subasta inversa",
       "presupuesto": "2114303130",
@@ -537,18 +469,32 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
     },
     {
-      "referencia": "FDLSC-LP-009-2026",
-      "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
-      "titulo": "NODOS DIGITALES",
-      "objeto": "PRESTAR LOS SERVICIOS PARA LA IMPLEMENTACIÓN Y PUESTA EN OPERACIÓN DE CINCO (5) CENTROS DE EXPERIENCIAS TIC EN SAN CRISTÓBAL, MEDIANTE LA ADECUACIÓN DE ESPACIOS, DOTACIÓN TECNOLÓGICA Y MOBILIARIO, DESARROLLO DE PROCESOS DE FORMACIÓN Y PRESTACIÓN DE SERVICIOS TECNOLÓGICOS, ORIENTADOS A FORTALECER LAS COMPETENCIAS Y HABILIDADES DIGITALES DE LA CIUDADANÍA, PROMOVER LA APROPIACIÓN, ACCESO Y USO EFECTIVO DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES (TIC), Y CONTRIBUIR A LA INCLUSIÓN, TRA",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1175010049",
-      "cierre": "2026-12-10",
+      "referencia": "SMC-AMT-0382026",
+      "entidad": "MUNICIPIO DE TUNJA/",
+      "titulo": "SIT-082 SUMINISTRO DE REFRIGERIOS; HIDRATACIÓN Y ALIMENTACIÓN PARA PRESTAR APOYO AL PROCESO DE ATENCIÓN DE EMERGENCIAS; DESASTRES Y DESARROLLO DE CAMPAÑAS DE EDUCACIÓN EN GESTIÓN DEL RIESGO DE DESASTR",
+      "objeto": "SIT-082 SUMINISTRO DE REFRIGERIOS, HIDRATACIÓN Y ALIMENTACIÓN PARA PRESTAR APOYO AL PROCESO DE ATENCIÓN DE EMERGENCIAS, DESASTRES Y DESARROLLO DE CAMPAÑAS DE EDUCACIÓN EN GESTIÓN DEL RIESGO DE DESASTRES EN EL MUNICIPIO DE TUNJA.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "15000000",
+      "cierre": "2026-12-11",
       "palabras_clave": [
-        "formacion"
+        "educacion"
       ],
       "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "FDLRUU-LP-015-2026 (Presentación de oferta)",
+      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "titulo": "ACCIONES ENFOCADAS EN LA PROTECCIÓN Y EL BIENESTAR ANIMAL; EN EL MARCO DEL PROYECTO DE INVERSIÓN 2757; POR MEDIO DE BRIGADAS MÉDICO-VETERINARIAS; ATENCIÓN DE URGENCIAS VETERINARIAS Y PROMOCIÓN DE LA A",
+      "objeto": "REALIZAR ACCIONES ENFOCADAS EN LA PROTECCIÓN Y EL BIENESTAR ANIMAL, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2757, POR MEDIO DE BRIGADAS MÉDICO-VETERINARIAS, ATENCIÓN DE URGENCIAS VETERINARIAS Y PROMOCIÓN DE LA ADOPCIÓN DE CANINOS Y FELINOS DE LA LOCALIDAD DE RAFAEL URIBE URIBE, ASÍ COMO ACCIONES DE EDUCACIÓN Y SENSIBILIZACIÓN DIRIGIDAS A LA COMUNIDAD LOCAL SOBRE PROTECCIÓN, BIENESTAR ANIMAL Y TENENCIA RESPONSABLE",
+      "modalidad": "Licitación pública",
+      "presupuesto": "592188470",
+      "cierre": "2026-12-11",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'urgencias'"
     },
     {
       "referencia": "FDLBAUN-LP-008-2026 (168327) (Presentación de oferta)",
@@ -565,9 +511,9 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
-      "referencia": "MQ-SA-SI-035-2026",
+      "referencia": "MQ-SA-SI-035-2026 (Presentación de oferta)",
       "entidad": "ALCALDIA MUNICIPIO DE QUIBDO",
-      "titulo": "AULAS DIGITALES",
+      "titulo": "AULAS DIGITALES (Presentación de oferta)",
       "objeto": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE TECNOLOGÍA Y MOBILIARIO PARA AULAS DIGITALES EN INSTITUCIONES EDUCATIVAS OFICIALES DE QUIBDÓ, CON ADECUACIONES ELÉCTRICAS, LICENCIAS DE SOFTWARE EDUCATIVO, Y CAPACITACIÓN DOCENTE.",
       "modalidad": "Selección abreviada subasta inversa",
       "presupuesto": "736853146",
@@ -579,9 +525,9 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro'"
     },
     {
-      "referencia": "FDLT-SAMC-441-2026 (168106) (Manifestación de interés (Menor Cuantía))",
+      "referencia": "FDLT-SAMC-441-2026 (168106) (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
       "entidad": "ALCALDIA LOCAL DE TUNJUELITO",
-      "titulo": "PRESTAR SERVICIOS DE ESTERILIZACIÓN Y ATENCIÓN VETERINARIA DE URGENCIAS A POBLACIÓN CANINA Y FELINA VULNERABLE (Manifestación de interés (Menor Cuantía))",
+      "titulo": "PRESTAR SERVICIOS DE ESTERILIZACIÓN Y ATENCIÓN VETERINARIA DE URGENCIAS A POBLACIÓN CANINA Y FELINA VULNERABLE (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
       "objeto": "PRESTAR SERVICIOS DE ESTERILIZACIÓN Y ATENCIÓN VETERINARIA DE\nURGENCIAS A POBLACIÓN CANINA Y FELINA VULNERABLE, E IMPLEMENTAR ACCIONES\nINTEGRALES MEDIANTE BRIGADAS, EDUCACIÓN, ADOPCIÓN Y SUMINISTRO DE INSUMOS\nY ALIMENTO, EN EL MARCO DEL PROYECTO 2867 TUNJUELITO, UN HOGAR PARA\nNUESTROS ANIMALES",
       "modalidad": "Selección Abreviada de Menor Cuantía",
       "presupuesto": "418320400",
@@ -591,6 +537,48 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "CMC-028-2026",
+      "entidad": "MUNICIPIO DE CERETE",
+      "titulo": "LA REALIZACIÓN DE ACTIVIDADES DE PROMOCIÓN Y PREVENCIÓN PARA LA EDUCACIÓN DE NUESTRAS COMUNIDADES EN EL CONTROL LARVARIO PARA LA PREVENCIÓN DEL DENGUE Y ENFERMEDADES TRANSMITIDAS POR VECTORES; EN LAS",
+      "objeto": "LA REALIZACIÓN DE ACTIVIDADES DE PROMOCIÓN Y PREVENCIÓN PARA LA EDUCACIÓN DE NUESTRAS COMUNIDADES EN EL CONTROL LARVARIO PARA LA PREVENCIÓN DEL DENGUE Y ENFERMEDADES TRANSMITIDAS POR VECTORES, EN LAS ZONAS AFECTADAS DEL MUNICIPIO DE CERETÉ, CÓRDOBA",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "47084850",
+      "cierre": "2026-12-11",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $47,084,850 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "LP-SEG-05264-2026 (Presentación de oferta)",
+      "entidad": "Gobernación Norte de Santander*",
+      "titulo": "PAE RACIÓN 2027 1ER SEMESTRE (Presentación de oferta)",
+      "objeto": "SUMINISTRO DE RACIONES PARA GARANTIZAR EL DESARROLLO DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR DE LA VIGENCIA 2027 EN LOS MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO NORTE DE SANTANDER",
+      "modalidad": "Licitación pública",
+      "presupuesto": "76282748627",
+      "cierre": "2026-12-11",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
+    },
+    {
+      "referencia": "SASI-MP-006-2026 (Presentación de oferta)",
+      "entidad": "MUNICIPIO DE PISBA",
+      "titulo": "ADQUISICIÓN DE MATERIALES; EQUIPOS Y ELEMENTOS NECESARIOS PARA EL DESARROLLO DE ACTIVIDADES DE EDUCACIÓN AMBIENTAL; ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DISPOSICIÓN DE RESIDUOS SÓLIDOS; EN EL MUNICIPIO DE",
+      "objeto": "ADQUISICIÓN DE MATERIALES, EQUIPOS Y ELEMENTOS NECESARIOS PARA EL\nDESARROLLO DE ACTIVIDADES DE EDUCACIÓN AMBIENTAL, ADAPTACIÓN AL\nCAMBIO CLIMÁTICO Y DISPOSICIÓN DE RESIDUOS SÓLIDOS, EN EL MUNICIPIO DE\nPISBA, BOYACÁ",
+      "modalidad": "Selección abreviada subasta inversa",
+      "presupuesto": "122038900",
+      "cierre": "2026-12-11",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
     },
     {
       "referencia": "SASI-IUB-006-2026",
@@ -608,20 +596,6 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
-      "referencia": "SASI-MP-006-2026",
-      "entidad": "MUNICIPIO DE PISBA",
-      "titulo": "ADQUISICIÓN DE MATERIALES; EQUIPOS Y ELEMENTOS NECESARIOS PARA EL DESARROLLO DE ACTIVIDADES DE EDUCACIÓN AMBIENTAL; ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DISPOSICIÓN DE RESIDUOS SÓLIDOS; EN EL MUNICIPIO DE",
-      "objeto": "ADQUISICIÓN DE MATERIALES, EQUIPOS Y ELEMENTOS NECESARIOS PARA EL\nDESARROLLO DE ACTIVIDADES DE EDUCACIÓN AMBIENTAL, ADAPTACIÓN AL\nCAMBIO CLIMÁTICO Y DISPOSICIÓN DE RESIDUOS SÓLIDOS, EN EL MUNICIPIO DE\nPISBA, BOYACÁ",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "122038900",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
-    },
-    {
       "referencia": "SAMC-IUB-013-2026",
       "entidad": "INSTITUCION UNIVERSITARIA DE BARRANQUILLA-IUB",
       "titulo": "ADECUACIÓN Y DOTACIÓN DE OFICINA ATENCIÓN AL USUARIO CAMPUS BARRANQUILLA DE LA INSTITUCIÓN UNIVERSITARIA DE BARRANQUILLA IUB ANTERIORMENTE ITSA; QUE CONTRIBUYA AL ÓPTIMO DESARROLLO DE LAS FUNCIONES SU",
@@ -636,18 +610,46 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
-      "referencia": "FDLRUU-LP-015-2026",
-      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-      "titulo": "ACCIONES ENFOCADAS EN LA PROTECCIÓN Y EL BIENESTAR ANIMAL; EN EL MARCO DEL PROYECTO DE INVERSIÓN 2757; POR MEDIO DE BRIGADAS MÉDICO-VETERINARIAS; ATENCIÓN DE URGENCIAS VETERINARIAS Y PROMOCIÓN DE LA A",
-      "objeto": "REALIZAR ACCIONES ENFOCADAS EN LA PROTECCIÓN Y EL BIENESTAR ANIMAL, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2757, POR MEDIO DE BRIGADAS MÉDICO-VETERINARIAS, ATENCIÓN DE URGENCIAS VETERINARIAS Y PROMOCIÓN DE LA ADOPCIÓN DE CANINOS Y FELINOS DE LA LOCALIDAD DE RAFAEL URIBE URIBE, ASÍ COMO ACCIONES DE EDUCACIÓN Y SENSIBILIZACIÓN DIRIGIDAS A LA COMUNIDAD LOCAL SOBRE PROTECCIÓN, BIENESTAR ANIMAL Y TENENCIA RESPONSABLE",
-      "modalidad": "Licitación pública",
-      "presupuesto": "592188470",
+      "referencia": "MC - 20260017",
+      "entidad": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
+      "titulo": "ADQUIRIR ROBOTS HUMANOIDES EDUCATIVOS",
+      "objeto": "ADQUIRIR ROBOTS HUMANOIDES EDUCATIVOS Y SUS ELEMENTOS COMPLEMENTARIOS PARA FORTALECER LA FORMACIÓN PRÁCTICA EN ROBÓTICA, PROGRAMACIÓN E INTELIGENCIA ARTIFICIAL DE LA FACULTAD DE INGENIERÍA E INTELIGENCIA ARTIFICIAL DE LA INSTITUCIÓN UNIVERSITARIA DE ENVIGADO.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "32609234",
       "cierre": "2026-12-11",
       "palabras_clave": [
-        "educacion"
+        "formacion"
       ],
       "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'urgencias'"
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquirir'"
+    },
+    {
+      "referencia": "MC-CMC-CAE-0311- 2026",
+      "entidad": "SENA REGIONAL CUNDINAMARCA Grupo Administrativo CAE",
+      "titulo": "CONTRATAR; BAJO LA MODALIDAD DE MONTO AGOTABLE; LA PRESTACIÓN DE SERVICIOS DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO; INCLUIDO EL SUMINISTRO DE REPUESTOS; COMPONENTES; MATERIALES E INSUMOS; PARA LA CON",
+      "objeto": "CONTRATAR, BAJO LA MODALIDAD DE MONTO AGOTABLE, LA PRESTACIÓN DE SERVICIOS DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO, INCLUIDO EL SUMINISTRO DE REPUESTOS, COMPONENTES, MATERIALES E INSUMOS, PARA LA CONSERVACIÓN, REPARACIÓN, AJUSTE, CALIBRACIÓN Y RECUPERACIÓN FUNCIONAL DE LOS EQUIPOS DE LABORATORIO, EQUIPOS TECNOLÓGICOS, MAQUINARIA, HERRAMIENTAS, INSTRUMENTOS Y DEMÁS ACTIVOS INSTITUCIONALES DE LOS DIFERENTES AMBIENTES DE FORMACIÓN DEL CENTRO AGROECOLÓGICO Y EMPRESARIAL, DE ACUERDO CON LAS ESPECIFI",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "43000000",
+      "cierre": "2026-12-11",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'mantenimiento preventivo y correctivo'"
+    },
+    {
+      "referencia": "FDLSC-LP-009-2026 (Presentación de oferta)",
+      "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "titulo": "NODOS DIGITALES (Presentación de oferta)",
+      "objeto": "PRESTAR LOS SERVICIOS PARA LA IMPLEMENTACIÓN Y PUESTA EN OPERACIÓN DE CINCO (5) CENTROS DE EXPERIENCIAS TIC EN SAN CRISTÓBAL, MEDIANTE LA ADECUACIÓN DE ESPACIOS, DOTACIÓN TECNOLÓGICA Y MOBILIARIO, DESARROLLO DE PROCESOS DE FORMACIÓN Y PRESTACIÓN DE SERVICIOS TECNOLÓGICOS, ORIENTADOS A FORTALECER LAS COMPETENCIAS Y HABILIDADES DIGITALES DE LA CIUDADANÍA, PROMOVER LA APROPIACIÓN, ACCESO Y USO EFECTIVO DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES (TIC), Y CONTRIBUIR A LA INCLUSIÓN, TRA",
+      "modalidad": "Licitación pública",
+      "presupuesto": "1175010049",
+      "cierre": "2026-12-11",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
       "referencia": "USM-SA-SI-003-2026",
@@ -664,23 +666,23 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
     },
     {
-      "referencia": "IND-SAMC-2026-0024",
-      "entidad": "INDEPORTES TOLIMA",
-      "titulo": "CONTRATAR LA ADQUISICIÓN E INSTALACIÓN A TODO COSTO DE IMPLEMENTACIÓN DEPORTIVA Y RECREATIVA PARA EL FORTALECIMIENTO DE LA PRÁCTICA DEL DEPORTE ASOCIADO Y SOCIAL COMUNITARIO EN EL DEPARTAMENTO DEL TOL",
-      "objeto": "CONTRATAR LA ADQUISICIÓN E INSTALACIÓN A TODO COSTO DE IMPLEMENTACIÓN DEPORTIVA Y RECREATIVA PARA EL FORTALECIMIENTO DE LA PRÁCTICA DEL DEPORTE ASOCIADO Y SOCIAL COMUNITARIO EN EL DEPARTAMENTO DEL TOLIMA, EN EL MARCO DE LOS PROYECTOS  FORMACIÓN Y PREPARACIÓN DE ATLETAS DEL DEPORTE COMO PROYECTO DE VIDA EN EL DEPARTAMENTO DEL TOLIMA ;  FORTALECIMIENTO AL SERVICIO DE PROMOCIÓN DE LA ACTIVIDAD FÍSICA, LA RECREACIÓN Y EL DEPORTE COMO HERRAMIENTA DE INCLUSIÓN E INNOVACIÓN EN EL DEPARTAMENTO DEL TOLIM",
-      "modalidad": "Seleccion Abreviada Menor Cuantia Sin Manifestacion Interes",
-      "presupuesto": "1499995510",
-      "cierre": "2026-12-11",
+      "referencia": "MIC-084-2026",
+      "entidad": "MUNICIPIO DE MANIZALES",
+      "titulo": "RENOVACIÓN; SOPORTE Y MANTENIMIENTO LICENCIAS SOFTWARE DE VIRTUALIZACIÓN",
+      "objeto": "RENOVACIÓN, SOPORTE Y MANTENIMIENTO LICENCIAS SOFTWARE DE VIRTUALIZACIÓN",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "59332666",
+      "cierre": "2026-12-14",
       "palabras_clave": [
-        "formacion"
+        "virtualizacion"
       ],
       "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+      "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
     },
     {
-      "referencia": "FDLRUU-LP-013-2026",
+      "referencia": "FDLRUU-LP-013-2026  (Presentación de oferta)",
       "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-      "titulo": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA LA EJECUCIÓN DE LAS  METAS DE LOS PROYECTOS DE INVERSIÓN No. 2635 REVERDECIENDO RAFAEL  URIBE URIBE y 2700 RESTAURACIÓN ECOLÓGICA INTEGRAL EN RAFAEL URIBE",
+      "titulo": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA LA EJECUCIÓN DE LAS  METAS DE LOS PROYECTOS DE INVERSIÓN No. 2635 REVERDECIENDO RAFAEL  URIBE URIBE y 2700 RESTAURACIÓN ECOLÓGICA INTEGRAL EN RAFAEL URIBE (Pr",
       "objeto": "PRESTAR LOS SERVICIOS DE FORMACIÓN, ASISTENCIA TÉCNICA, PROMOCIÓN Y DOTACIÓN NECESARIOS PARA APOYAR MIPYMES Y/O EMPRENDIMIENTOS ORIENTADOS AL FORTALECIMIENTO DE LAS \nCAPACIDADES LOCALES PARA LA GESTIÓN Y EL DESARROLLO TURÍSTICO, MEDIANTE LA EJECUCIÓN ARTICULADA DE LAS INICIATIVAS CIUDADANAS PRIORIZADAS EN RAFAEL URIBE URIBE",
       "modalidad": "Licitación pública",
       "presupuesto": "1055775730",
@@ -704,6 +706,20 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
+    },
+    {
+      "referencia": "DC-SED-SASI-003-2026",
+      "entidad": "GOBERNACIÓN DEL CAUCA",
+      "titulo": "ADQUIRIR A TÍTULO DE COMPRAVENTA MENAJE; UTENSILIOS Y ELEMENTOS DE DOTACIÓN PARA LAS ÁREAS DE MANIPULACIÓN; PREPARACIÓN Y SERVICIO DE ALIMENTOS DE LOS RESTAURANTES ESCOLARES DE LAS INSTITUCIONES EDUCA",
+      "objeto": "ADQUIRIR A TÍTULO DE COMPRAVENTA MENAJE, UTENSILIOS Y ELEMENTOS DE DOTACIÓN PARA LAS ÁREAS DE MANIPULACIÓN, PREPARACIÓN Y SERVICIO DE ALIMENTOS DE LOS RESTAURANTES ESCOLARES DE LAS INSTITUCIONES EDUCATIVAS OFICIALES PRIORIZADAS POR LA SECRETARÍA DE EDUCACIÓN Y CULTURA DEL DEPARTAMENTO DEL CAUCA, EN EL MARCO DEL PROYECTO DENOMINADO  DOTACIÓN DE MOBILIARIO ESCOLAR Y DE COCINA A ESTABLECIMIENTOS EDUCATIVOS OFICIALES DE LOS MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO DEL CAUCA .",
+      "modalidad": "Selección abreviada subasta inversa",
+      "presupuesto": "1999520800",
+      "cierre": "2026-12-14",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'alimentos'"
     },
     {
       "referencia": "SASI-021-2026",
@@ -734,7 +750,7 @@
       "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
     },
     {
-      "referencia": "S.A.M.C 016 DE 2026",
+      "referencia": "S.A.M.C 016 DE 2026 (Manifestación de interés (Menor Cuantía))",
       "entidad": "ALCALDIA MUNICIPIO DE JARDÍN",
       "titulo": "Suministro; transporte; instalación; puesta en funcionamiento y capacitación para la operación de sistemas sépticos individuales para el tratamiento de aguas residuales domésticas en la zona rural del",
       "objeto": "Suministro, transporte, instalación, puesta en funcionamiento y capacitación para la operación de sistemas sépticos individuales para el tratamiento de aguas residuales domésticas en la zona rural del Municipio de Jardín, en el marco del Convenio Interadministrativo No. 040-COV2610-7 suscrito con CORANTIOQUIA",
@@ -755,6 +771,34 @@
       "modalidad": "Licitación pública",
       "presupuesto": "1269405372",
       "cierre": "2026-12-15",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
+    },
+    {
+      "referencia": "SASI-003-2026",
+      "entidad": "INSTITUTO MUNICIPAL DE DEPORTE, RECREACIÓN, CULTURA Y TURISMO, IMDER",
+      "titulo": "CONTRATO DE SUMIINISTRO",
+      "objeto": "SUMINISTRO DE ALIMENTOS, REFRIGERIOS E HIDRATACIÓN PARA PARTICIPANTES DE REUNIONES, CAPACITACIONES, EVENTOS DEPORTIVOS Y CULTURALES, COMITÉS INSTITUCIONALES Y COMUNITARIOS EJECUTADOS POR EL INSTITUTO MUNICIPAL DE DEPORTE, RECREACIÓN, CULTURA Y TURISMO - IMDER DE SANTA ROSA DEL SUR",
+      "modalidad": "Selección abreviada subasta inversa",
+      "presupuesto": "124246136",
+      "cierre": "2026-12-16",
+      "palabras_clave": [
+        "capacitaciones"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'alimentos'"
+    },
+    {
+      "referencia": "015-SAMC-26",
+      "entidad": "INSTITUTO DEPARTAMENTAL DE CULTURA, DEPORTE Y TURISMO DEL CAQUETA",
+      "titulo": "SELECCION ABREVIADA MENOR CUANTIA",
+      "objeto": "CONTRATAR LA PRESTACION DE SERVICIOS LOGISTICOS PARA LA FORMACION Y DOTACION  DE UNA ESCULA DE FORMACION MUSICAL DEL DEPARTAMENTO DEL CAQUETÁ Y ADQUISICION DE STAND PARA LOS EVENTOS DE BIBLIOTECAS DEL DEPARTAMENTO.",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "presupuesto": "210600000",
+      "cierre": "2026-12-16",
       "palabras_clave": [
         "formacion"
       ],
@@ -804,6 +848,20 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'urgencias'"
     },
     {
+      "referencia": "FDLFSASI-005-2026",
+      "entidad": "ALCALDIA LOCAL DE FONTIBON",
+      "titulo": "015-CUL CONTRATAR; A MONTO AGOTABLE; EL SUMINISTRO DE INSTRUMENTOS MUSICALES; EQUIPOS TECNOLÓGICOS; ELEMENTOS PEDAGÓGICOS; ARTÍSTICOS; DE SONIDO; ILUMINACIÓN; VESTUARIO Y DEMÁS BIENES DE CARACTERÍSTIC",
+      "objeto": "015-CUL CONTRATAR, A MONTO AGOTABLE, EL SUMINISTRO DE INSTRUMENTOS MUSICALES, EQUIPOS TECNOLÓGICOS, ELEMENTOS PEDAGÓGICOS, ARTÍSTICOS, DE SONIDO, ILUMINACIÓN, VESTUARIO Y DEMÁS BIENES DE CARACTERÍSTICAS TÉCNICAS UNIFORMES Y DE COMÚN UTILIZACIÓN REQUERIDOS PARA EL FORTALECIMIENTO DE LAS ESCUELAS DE FORMACIÓN MUSICAL, CASAS CULTURALES COMUNITARIAS Y DEL EQUIPAMIENTO CULTURAL DE LA LOCALIDAD CORRESPONDIENTE A LA CASA DE LA CULTURA DE FONTIBÓN CACIQUE HYNTIBA, EN EL MARCO DE LOS PROYECTOS DE INVERSI",
+      "modalidad": "Selección abreviada subasta inversa",
+      "presupuesto": "385000000",
+      "cierre": "2026-12-17",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
       "referencia": "SASI-010-2026",
       "entidad": "ALCALDIA MUNICIPAL TAUSA",
       "titulo": "DOTACION ESCUELAS",
@@ -816,6 +874,20 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
+    },
+    {
+      "referencia": "DC-SA-SIE-027-2026",
+      "entidad": "GOBERNACION DEL CAQUETA**",
+      "titulo": "ADQUIRIR MATERIAL IMPRESO Y ELEMENTOS DE APOYO PARA EL FORTALECIMIENTO DE LAS CAPACIDADES Y ACCIONES DE INFORMACIÓN; PROMOCIÓN; PREVENCIÓN; EDUCACIÓN; SENSIBILIZACIÓN Y COMUNICACIÓN DE LOS EVENTOS DE",
+      "objeto": "ADQUIRIR MATERIAL IMPRESO Y ELEMENTOS DE APOYO PARA EL FORTALECIMIENTO DE LAS CAPACIDADES Y ACCIONES DE INFORMACIÓN, PROMOCIÓN, PREVENCIÓN, EDUCACIÓN, SENSIBILIZACIÓN Y COMUNICACIÓN DE LOS EVENTOS DE INTERES Y VIGILANCIA DE LA DIRECCION DE SALUD PUBLICA",
+      "modalidad": "Selección abreviada subasta inversa",
+      "presupuesto": "326127377",
+      "cierre": "2026-12-18",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquirir'"
     },
     {
       "referencia": "LP-198-2026",
