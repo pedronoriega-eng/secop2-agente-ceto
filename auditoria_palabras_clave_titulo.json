@@ -1,121 +1,8 @@
 {
-  "generado": "2026-12-11 14:53:02",
-  "total_con_palabra_clave": 54,
-  "notificables": 21,
+  "generado": "2026-12-12 05:43:59",
+  "total_con_palabra_clave": 32,
+  "notificables": 12,
   "procesos": [
-    {
-      "referencia": "FDLUSA-SAMC-016-2026 (Manifestación de interés (Menor Cuantía))",
-      "entidad": "ALCALDIA LOCAL DE USAQUEN",
-      "titulo": "Prestar los servicios para el fortalecimiento de emprendimientos y microempresas turísticas y rurales de la localidad de Usaquén; mediante formación certificada; asistencia técnica; entrega de incenti",
-      "objeto": "Prestar los servicios para el fortalecimiento de emprendimientos y microempresas turísticas y rurales de la localidad de Usaquén, mediante formación certificada, asistencia técnica, entrega de incentivos en especie y una feria comercial de cierre",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "434785047",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLBAUN-LP-007-2026 (168326) (Presentación de oferta)",
-      "entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
-      "titulo": "PRESTAR SERVICIOS PARA EL FORTALECIMIENTO DEL DESARROLLO ECONÓMI-CO LOCAL Y LA GENERACIÓN DE INGRESOS EN LA LOCALIDAD DE BARRIOS UNIDOS; MEDIANTE PROCESOS DE FORMACIÓN; ASISTENCIA TÉCNICA; ENTREGA DE",
-      "objeto": "PRESTAR SERVICIOS PARA EL FORTALECIMIENTO DEL DESARROLLO ECONÓMI-CO LOCAL Y LA GENERACIÓN DE INGRESOS EN LA LOCALIDAD DE BARRIOS UNIDOS, MEDIANTE PROCESOS DE FORMACIÓN, ASISTENCIA TÉCNICA, ENTREGA DE INCENTIVOS, GOBERNANZA, PROMOCIÓN Y ACCIONES DE FORTALECIMIEN-TO DIRIGIDAS A UNIDADES PRODUCTIVAS, PRESTADORES DE SERVICIOS TURÍSTI-COS Y PERSONAS EN BÚSQUEDA DE OPORTUNIDADES LABORALES, ARTICULAN-DO LOS SECTORES DE INNOVACIÓN, TURISMO Y EMPLEABILIDAD, CON ENFO-QUE INCLUSIVO, SOSTENIBLE Y TERRITORIA",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1282514132",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLK-LP-013-2026_2 (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL DE KENNEDY",
-      "titulo": "FDLK-LP-013-2026_2 (Presentación de oferta)",
-      "objeto": "Prestar los servicios para la \nimplementación integral de estrategias de fortalecimiento organizativo, participación \nciudadana, formación, acompañamiento técnico y gestión territorial, dirigidas a Juntas de \nAcción Comunal - JAC, organizaciones sociales, organizaciones comunitarias, instancias de \nparticipación y ciudadanía de la localidad de Kennedy, así como para el acompañamiento e \nimplementación de iniciativas priorizadas de Presupuestos Participativos, en el marco del \nProyecto 2733  Voce",
-      "modalidad": "Licitación pública",
-      "presupuesto": "3565783886",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLK-LP-008-2026 (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL DE KENNEDY",
-      "titulo": "REALIZAR LOS PROCESOS DE FORMACIÓN TEÓRICO-PRÁCTICA; EVALUACIÓN; CERTIFICACIÓN Y GESTIÓN DE LOS TRÁMITES REQUERIDOS PARA LA OBTENCIÓN DE LICENCIAS DE CONDUCCIÓN PARA EL FORTALECIMIENTO PRODUCTIVO EN L",
-      "objeto": "REALIZAR LOS PROCESOS DE FORMACIÓN TEÓRICO-PRÁCTICA, EVALUACIÓN, CERTIFICACIÓN Y GESTIÓN DE LOS TRÁMITES REQUERIDOS PARA LA OBTENCIÓN DE LICENCIAS DE CONDUCCIÓN PARA EL FORTALECIMIENTO PRODUCTIVO EN LA LOCALIDAD DE KENNEDY, EN DESARROLLO DEL PROYECTO DE INVERSIÓN 2556  KENNEDY MUJERES SIN BARRERAS  Y 2492  KENNEDY DESTINO DE OPORTUNIDADES  PARA EL EJERCICIO DE SUS DERECHOS Y EL FORTALECIMIENTO DE LA AUTONOMÍA ECONÓMICA.",
-      "modalidad": "Licitación pública",
-      "presupuesto": "2051270466",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLRUU-LP-009-2026  (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-      "titulo": "CONTRATAR SERVICIOS PARA DESARROLLAR E IMPLEMENTAR ESTRATEGIAS DE CUIDADO DIRIGIDAS A PERSONAS CUIDADORAS Y ACCIONES DE SENSIBILIZACIÓN; FORMACIÓN Y PARTICIPACIÓN COMUNITARIA ORIENTADAS A LA PREVENCIÓ",
-      "objeto": "CONTRATAR SERVICIOS PARA DESARROLLAR E IMPLEMENTAR ESTRATEGIAS DE CUIDADO DIRIGIDAS A PERSONAS CUIDADORAS Y ACCIONES DE SENSIBILIZACIÓN, FORMACIÓN Y PARTICIPACIÓN COMUNITARIA ORIENTADAS A LA PREVENCIÓN DEL FEMINICIDIO Y LAS VIOLENCIAS CONTRA LAS MUJERES, EN LA LOCALIDAD DE RAFAEL URIBE URIBE",
-      "modalidad": "Licitación pública",
-      "presupuesto": "2498987090",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLT-LP-440-2026(168091) (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL DE TUNJUELITO",
-      "titulo": "PRESTACIÓN DE SERVICIOS PARA LA PLANEACIÓN; GESTIÓN; IMPLEMENTACIÓN; OPERACIÓN; DESARROLLO Y SEGUIMIENTO DE LAS ACCIONES COMUNITARIAS EN LOS CAMPOS DEPORTIVOS Y RECREATIVOS DE LA LOCALIDAD (Presentaci",
-      "objeto": "PRESTACIÓN DE SERVICIOS PARA LA PLANEACIÓN, GESTIÓN, IMPLEMENTACIÓN, OPERACIÓN, DESARROLLO Y SEGUIMIENTO DE LAS ACCIONES COMUNITARIAS EN LOS CAMPOS DEPORTIVOS Y RECREATIVOS DE LA LOCALIDAD, MEDIANTE LA IMPLEMENTACIÓN DEL BANCO DE INICIATIVAS RECREO-DEPORTIVAS, EL BENEFICIO Y LA CAPACITACIÓN DE COLECTIVOS Y/O ORGANIZACIONES DE CARÁCTER BARRIAL, ASÍ COMO LA ENTREGA DE DOTACIONES DEPORTIVAS A LA COMUNIDAD, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2916  TUNJUELITO COMPROMETIDO CON EL DEPORTE",
-      "modalidad": "Licitación pública",
-      "presupuesto": "885398733",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLK-LP-011-2026 (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL DE KENNEDY",
-      "titulo": "Prestar servicios técnicos; operativos y metodológicos para fortalecer la educación ambiental; la participación comunitaria y la agricultura urbana agroecológica en la localidad de Kennedy; mediante l",
-      "objeto": "Prestar servicios técnicos, operativos y metodológicos para fortalecer la educación ambiental, la participación comunitaria y la agricultura urbana agroecológica en la localidad de Kennedy, mediante la implementación, consolidación y fortalecimiento de huertas urbanas agroecológicas y de los Proyectos Ciudadanos de Educación Ambiental (PROCEDAS), acciones de acompañamiento, asistencia técnica, formación y articulación comunitaria, conforme a las metas del Plan de Desarrollo Local y la normativid",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1020363318",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion",
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "SA-05-CAM-2026 (Manifestación de interés (Menor Cuantía))",
-      "entidad": "CORPORACION AUTONOMA REGIONAL DEL ALTO MAGDALENA",
-      "titulo": "MANTENIMIENTO DE SENDEROS (Manifestación de interés (Menor Cuantía))",
-      "objeto": "REALIZAR EL MANTENIMIENTO Y ADECUACIÓN DE SENDEROS DE ACCESO A INFRAESTRUCTURA DE GESTIÓN DEL RIESGO, SENDEROS DE FOMENTO DEL ECOTURISMO COMO NEGOCIO VERDE Y EDUCACIÓN AMBIENTAL Y EL RETIRO Y DISPOSICIÓN DE RESIDUOS CONTENIDOS EN BARRERAS DINÁMICAS.",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "138959257",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
     {
       "referencia": "FDLRUU-LP-008-2026 (Presentación de oferta)",
       "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
@@ -229,20 +116,6 @@
       "motivo_descarte": null
     },
     {
-      "referencia": "FDLCH-SAMC-014-2026",
-      "entidad": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
-      "titulo": "FORMACIÓN EN HABILIDADES DE PARTICIPACIÓN CIUDADANA",
-      "objeto": "PRESTAR LOS SERVICIOS PARA EL FORTALECIMIENTO A ORGANIZACIONES E INSTANCIAS DE PARTICIPACIÓN Y LA ESTRATEGIA PARA LA FORMACIÓN EN HABILIDADES DE PARTICIPACIÓN CIUDADANA DE LA LOCALIDAD DE CHAPINERO, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2310 CHAPINERO PARTICIPA Y CONSTRUYE COMUNIDAD",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "288162000",
-      "cierre": "2026-12-16",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
       "referencia": "FDLSC-SAMC-009-2026(168970).",
       "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
       "titulo": "TURISMO LOCAL.",
@@ -300,201 +173,18 @@
       "motivo_descarte": null
     },
     {
-      "referencia": "SMC-AMT-0382026",
-      "entidad": "MUNICIPIO DE TUNJA/",
-      "titulo": "SIT-082 SUMINISTRO DE REFRIGERIOS; HIDRATACIÓN Y ALIMENTACIÓN PARA PRESTAR APOYO AL PROCESO DE ATENCIÓN DE EMERGENCIAS; DESASTRES Y DESARROLLO DE CAMPAÑAS DE EDUCACIÓN EN GESTIÓN DEL RIESGO DE DESASTR",
-      "objeto": "SIT-082 SUMINISTRO DE REFRIGERIOS, HIDRATACIÓN Y ALIMENTACIÓN PARA PRESTAR APOYO AL PROCESO DE ATENCIÓN DE EMERGENCIAS, DESASTRES Y DESARROLLO DE CAMPAÑAS DE EDUCACIÓN EN GESTIÓN DEL RIESGO DE DESASTRES EN EL MUNICIPIO DE TUNJA.",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "15000000",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "FDLRUU-LP-015-2026 (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-      "titulo": "ACCIONES ENFOCADAS EN LA PROTECCIÓN Y EL BIENESTAR ANIMAL; EN EL MARCO DEL PROYECTO DE INVERSIÓN 2757; POR MEDIO DE BRIGADAS MÉDICO-VETERINARIAS; ATENCIÓN DE URGENCIAS VETERINARIAS Y PROMOCIÓN DE LA A",
-      "objeto": "REALIZAR ACCIONES ENFOCADAS EN LA PROTECCIÓN Y EL BIENESTAR ANIMAL, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2757, POR MEDIO DE BRIGADAS MÉDICO-VETERINARIAS, ATENCIÓN DE URGENCIAS VETERINARIAS Y PROMOCIÓN DE LA ADOPCIÓN DE CANINOS Y FELINOS DE LA LOCALIDAD DE RAFAEL URIBE URIBE, ASÍ COMO ACCIONES DE EDUCACIÓN Y SENSIBILIZACIÓN DIRIGIDAS A LA COMUNIDAD LOCAL SOBRE PROTECCIÓN, BIENESTAR ANIMAL Y TENENCIA RESPONSABLE",
-      "modalidad": "Licitación pública",
-      "presupuesto": "592188470",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'urgencias'"
-    },
-    {
-      "referencia": "FDLBAUN-LP-008-2026 (168327) (Presentación de oferta)",
-      "entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
-      "titulo": "PRESTACIÓN DE SERVICIOS PARA LLEVAR A CABO PROCESOS DE FORMACIÓN; FORTALECIMIENTO; DOTACION Y VINCULACION A LA CIUDADANÍA EN GENERAL; ORGANIZACIONES SOCIALES; COMUNITARIAS; JUNTAS DE ACCIÓN COMUNAL E",
-      "objeto": "PRESTACIÓN DE SERVICIOS PARA LLEVAR A CABO PROCESOS DE FORMACIÓN, FORTALECIMIENTO, DOTACION Y VINCULACION A LA CIUDADANÍA EN GENERAL, ORGANIZACIONES SOCIALES, COMUNITARIAS, JUNTAS DE ACCIÓN COMUNAL E INSTANCIAS DE PARTICIPACION DE LA LOCALIDAD DE BARRIOS UNIDOS",
-      "modalidad": "Licitación pública",
-      "presupuesto": "908727785",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
-    },
-    {
-      "referencia": "MQ-SA-SI-035-2026 (Presentación de oferta)",
-      "entidad": "ALCALDIA MUNICIPIO DE QUIBDO",
-      "titulo": "AULAS DIGITALES (Presentación de oferta)",
-      "objeto": "SUMINISTRO, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO DE TECNOLOGÍA Y MOBILIARIO PARA AULAS DIGITALES EN INSTITUCIONES EDUCATIVAS OFICIALES DE QUIBDÓ, CON ADECUACIONES ELÉCTRICAS, LICENCIAS DE SOFTWARE EDUCATIVO, Y CAPACITACIÓN DOCENTE.",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "736853146",
-      "cierre": "2026-12-11",
+      "referencia": "SOLICITUD DE INFORMACION 062 2026",
+      "entidad": "Escuela Internacional de Entrenamiento de la Policía de Colombia Brigadier General Jaime Ramírez Gómez",
+      "titulo": "SUMINISTRO DE ALIMENTACION Y REFRIGERIOS PARA LAS ACTIVIDADES ADMINISTRATIVAS; DE CAPACITACION Y LAS DIFERENTES EVENTUALIDADES QUE SURJAN EN EL TRANSCURSO DE LA VIGENCIA DE LA ESCUELA INTERNACIONAL DE",
+      "objeto": "SUMINISTRO DE ALIMENTACION Y REFRIGERIOS PARA LAS ACTIVIDADES ADMINISTRATIVAS, DE CAPACITACION Y LAS DIFERENTES EVENTUALIDADES QUE SURJAN EN EL TRANSCURSO DE LA VIGENCIA DE LA ESCUELA INTERNACIONAL DE ENTRENAMIENTO DE LA POLICIA DE COLOMBIA  BRIGADIER GENERAL JAIME RAMÍREZ GÓMEZ  (CENOP).",
+      "modalidad": "Solicitud de información a los Proveedores",
+      "presupuesto": "0",
+      "cierre": "2026-12-14",
       "palabras_clave": [
         "capacitacion"
       ],
       "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro'"
-    },
-    {
-      "referencia": "FDLT-SAMC-441-2026 (168106) (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL DE TUNJUELITO",
-      "titulo": "PRESTAR SERVICIOS DE ESTERILIZACIÓN Y ATENCIÓN VETERINARIA DE URGENCIAS A POBLACIÓN CANINA Y FELINA VULNERABLE (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
-      "objeto": "PRESTAR SERVICIOS DE ESTERILIZACIÓN Y ATENCIÓN VETERINARIA DE\nURGENCIAS A POBLACIÓN CANINA Y FELINA VULNERABLE, E IMPLEMENTAR ACCIONES\nINTEGRALES MEDIANTE BRIGADAS, EDUCACIÓN, ADOPCIÓN Y SUMINISTRO DE INSUMOS\nY ALIMENTO, EN EL MARCO DEL PROYECTO 2867 TUNJUELITO, UN HOGAR PARA\nNUESTROS ANIMALES",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "418320400",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "CMC-028-2026",
-      "entidad": "MUNICIPIO DE CERETE",
-      "titulo": "LA REALIZACIÓN DE ACTIVIDADES DE PROMOCIÓN Y PREVENCIÓN PARA LA EDUCACIÓN DE NUESTRAS COMUNIDADES EN EL CONTROL LARVARIO PARA LA PREVENCIÓN DEL DENGUE Y ENFERMEDADES TRANSMITIDAS POR VECTORES; EN LAS",
-      "objeto": "LA REALIZACIÓN DE ACTIVIDADES DE PROMOCIÓN Y PREVENCIÓN PARA LA EDUCACIÓN DE NUESTRAS COMUNIDADES EN EL CONTROL LARVARIO PARA LA PREVENCIÓN DEL DENGUE Y ENFERMEDADES TRANSMITIDAS POR VECTORES, EN LAS ZONAS AFECTADAS DEL MUNICIPIO DE CERETÉ, CÓRDOBA",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "47084850",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Presupuesto $47,084,850 COP < $100M COP (Regla imperativa)"
-    },
-    {
-      "referencia": "LP-SEG-05264-2026 (Presentación de oferta)",
-      "entidad": "Gobernación Norte de Santander*",
-      "titulo": "PAE RACIÓN 2027 1ER SEMESTRE (Presentación de oferta)",
-      "objeto": "SUMINISTRO DE RACIONES PARA GARANTIZAR EL DESARROLLO DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR DE LA VIGENCIA 2027 EN LOS MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO NORTE DE SANTANDER",
-      "modalidad": "Licitación pública",
-      "presupuesto": "76282748627",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
-    },
-    {
-      "referencia": "SASI-MP-006-2026 (Presentación de oferta)",
-      "entidad": "MUNICIPIO DE PISBA",
-      "titulo": "ADQUISICIÓN DE MATERIALES; EQUIPOS Y ELEMENTOS NECESARIOS PARA EL DESARROLLO DE ACTIVIDADES DE EDUCACIÓN AMBIENTAL; ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DISPOSICIÓN DE RESIDUOS SÓLIDOS; EN EL MUNICIPIO DE",
-      "objeto": "ADQUISICIÓN DE MATERIALES, EQUIPOS Y ELEMENTOS NECESARIOS PARA EL\nDESARROLLO DE ACTIVIDADES DE EDUCACIÓN AMBIENTAL, ADAPTACIÓN AL\nCAMBIO CLIMÁTICO Y DISPOSICIÓN DE RESIDUOS SÓLIDOS, EN EL MUNICIPIO DE\nPISBA, BOYACÁ",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "122038900",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
-    },
-    {
-      "referencia": "SASI-IUB-006-2026",
-      "entidad": "INSTITUCION UNIVERSITARIA DE BARRANQUILLA-IUB",
-      "titulo": "Selección abreviada subasta inversa",
-      "objeto": "IMPLEMENTACIÓN INTEGRAL DE LA OFERTA DE EDUCACIÓN SUPERIOR MEDIANTE EL FORTALECIMIENTO ACADÉMICO Y LA DOTACIÓN DE AMBIENTES TECNOLÓGICOS, EN EL MARCO DE LA ESTRATEGIA DE AMPLIACIÓN DE COBERTURA TERRITORIAL PIC-ET 2026",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "344906249",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion",
-        "pic"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
-    },
-    {
-      "referencia": "SAMC-IUB-013-2026",
-      "entidad": "INSTITUCION UNIVERSITARIA DE BARRANQUILLA-IUB",
-      "titulo": "ADECUACIÓN Y DOTACIÓN DE OFICINA ATENCIÓN AL USUARIO CAMPUS BARRANQUILLA DE LA INSTITUCIÓN UNIVERSITARIA DE BARRANQUILLA IUB ANTERIORMENTE ITSA; QUE CONTRIBUYA AL ÓPTIMO DESARROLLO DE LAS FUNCIONES SU",
-      "objeto": "ADECUACIÓN Y DOTACIÓN DE OFICINA ATENCIÓN AL USUARIO CAMPUS BARRANQUILLA DE LA INSTITUCIÓN UNIVERSITARIA DE BARRANQUILLA IUB ANTERIORMENTE ITSA, QUE CONTRIBUYA AL ÓPTIMO DESARROLLO DE LAS FUNCIONES SUSTANTIVAS DE LA EDUCACIÓN SUPERIOR Y AL BIENESTAR DE LA COMUNIDAD INSTITUCIONAL, PROYECTO DE PFC 2022.",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "62824384",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
-    },
-    {
-      "referencia": "MC - 20260017",
-      "entidad": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
-      "titulo": "ADQUIRIR ROBOTS HUMANOIDES EDUCATIVOS",
-      "objeto": "ADQUIRIR ROBOTS HUMANOIDES EDUCATIVOS Y SUS ELEMENTOS COMPLEMENTARIOS PARA FORTALECER LA FORMACIÓN PRÁCTICA EN ROBÓTICA, PROGRAMACIÓN E INTELIGENCIA ARTIFICIAL DE LA FACULTAD DE INGENIERÍA E INTELIGENCIA ARTIFICIAL DE LA INSTITUCIÓN UNIVERSITARIA DE ENVIGADO.",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "32609234",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquirir'"
-    },
-    {
-      "referencia": "MC-CMC-CAE-0311- 2026",
-      "entidad": "SENA REGIONAL CUNDINAMARCA Grupo Administrativo CAE",
-      "titulo": "CONTRATAR; BAJO LA MODALIDAD DE MONTO AGOTABLE; LA PRESTACIÓN DE SERVICIOS DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO; INCLUIDO EL SUMINISTRO DE REPUESTOS; COMPONENTES; MATERIALES E INSUMOS; PARA LA CON",
-      "objeto": "CONTRATAR, BAJO LA MODALIDAD DE MONTO AGOTABLE, LA PRESTACIÓN DE SERVICIOS DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO, INCLUIDO EL SUMINISTRO DE REPUESTOS, COMPONENTES, MATERIALES E INSUMOS, PARA LA CONSERVACIÓN, REPARACIÓN, AJUSTE, CALIBRACIÓN Y RECUPERACIÓN FUNCIONAL DE LOS EQUIPOS DE LABORATORIO, EQUIPOS TECNOLÓGICOS, MAQUINARIA, HERRAMIENTAS, INSTRUMENTOS Y DEMÁS ACTIVOS INSTITUCIONALES DE LOS DIFERENTES AMBIENTES DE FORMACIÓN DEL CENTRO AGROECOLÓGICO Y EMPRESARIAL, DE ACUERDO CON LAS ESPECIFI",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "43000000",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'mantenimiento preventivo y correctivo'"
-    },
-    {
-      "referencia": "FDLSC-LP-009-2026 (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
-      "titulo": "NODOS DIGITALES (Presentación de oferta)",
-      "objeto": "PRESTAR LOS SERVICIOS PARA LA IMPLEMENTACIÓN Y PUESTA EN OPERACIÓN DE CINCO (5) CENTROS DE EXPERIENCIAS TIC EN SAN CRISTÓBAL, MEDIANTE LA ADECUACIÓN DE ESPACIOS, DOTACIÓN TECNOLÓGICA Y MOBILIARIO, DESARROLLO DE PROCESOS DE FORMACIÓN Y PRESTACIÓN DE SERVICIOS TECNOLÓGICOS, ORIENTADOS A FORTALECER LAS COMPETENCIAS Y HABILIDADES DIGITALES DE LA CIUDADANÍA, PROMOVER LA APROPIACIÓN, ACCESO Y USO EFECTIVO DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES (TIC), Y CONTRIBUIR A LA INCLUSIÓN, TRA",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1175010049",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
-    },
-    {
-      "referencia": "USM-SA-SI-003-2026",
-      "entidad": "INSTITUCION UNIVERSITARIA DE SANTA MARTA",
-      "titulo": "SELEECION ABREVIADA  - SUBASTA INVERSA",
-      "objeto": "Adquisición de equipos tecnológicos a monto agotable para el fortalecimiento de los procesos académicos, administrativos y de formación de la comunidad estudiantil de la Institución Universitaria de Santa Marta USM.",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "644600472",
-      "cierre": "2026-12-11",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
     },
     {
       "referencia": "MIC-084-2026",
@@ -525,18 +215,18 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
-      "referencia": "SI-SG-009-2026",
-      "entidad": "MUNICIPIO DE PUERTO GAITAN",
-      "titulo": "DOTACION EJERCITO-POLICIA FONSET",
-      "objeto": "ADQUISICIÓN DE SISTEMAS AÉREOS NO TRIPULADOS (DRONES) CON CAPACITACIÓN, LLANTAS PARA VEHÍCULOS Y MOTOCICLETAS Y DOTACIÓN PARA LAS INSTALACIONES Y EL PERSONAL DE LA POLICÍA NACIONAL, CON EL FIN DE FORTALECER LA CAPACIDAD OPERATIVA, LOGISTICA Y DE REACCIÓN DE LA FUERZA PÚBLICA (EJÉRCITO NACIONAL - BAACA7 Y POLICÍA NACIONAL - DISTRITO DE POLICÍA PUERTO GAITÁN), PARA EL DESPLIEGUE EFECTIVO DE LAS\nESTRATEGIAS DEL PLAN INTEGRAL DE SEGURIDAD Y CONVIVENCIA CIUDADANA (PISCC 2024-2027) EN EL MUNICIPIO DE",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "1428321280",
+      "referencia": "MC-PM-125-2026",
+      "entidad": "ALCALDIA ORITO",
+      "titulo": "MC-PM-125-2026",
+      "objeto": "CAPACITACIÓN A LOS INTEGRANTES DE LA MESA MUNICIPAL DE PARTICIPACIÓN EFECTIVA DE VICTIMAS DEL MUNICIPIO DE ORITO  PUTUMAYO",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "13932000",
       "cierre": "2026-12-14",
       "palabras_clave": [
         "capacitacion"
       ],
       "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
+      "motivo_descarte": "Presupuesto $13,932,000 COP < $100M COP (Regla imperativa)"
     },
     {
       "referencia": "DC-SED-SASI-003-2026",
@@ -553,20 +243,6 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'alimentos'"
     },
     {
-      "referencia": "SASI-021-2026",
-      "entidad": "MUNICIPIO DE CALIMA EL DARIEN VALLE",
-      "titulo": "ADQUISICIÓN DE INSUMOS AGROPECUARIOS; MATERIAL BIOLÓGICO; SEMILLAS; HERRAMIENTAS MANUALES MENORES; MATERIALES Y ELEMENTOS DE FERRETERÍA",
-      "objeto": "ADQUISICIÓN DE INSUMOS AGROPECUARIOS, MATERIAL BIOLÓGICO, SEMILLAS, HERRAMIENTAS MANUALES MENORES, MATERIALES Y ELEMENTOS DE FERRETERÍA PARA EL FORTALECIMIENTO Y DESARROLLO DE LOS PROGRAMAS Y PROYECTOS DE INVERSIÓN EN MATERIA AGROPECUARIA, EDUCACIÓN AMBIENTAL, GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS Y ABASTECIMIENTO COMUNITARIO DE AGUA, A CARGO DE LA SECRETARÍA DE DESARROLLO RURAL Y LA SECRETARÍA DE PLANEACIÓN Y DESARROLLO TERRITORIAL DEL MUNICIPIO DE CALIMA EL DARIÉN",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "491006175",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion de insumos'"
-    },
-    {
       "referencia": "S.A.014-2026",
       "entidad": "MUNICIPIO EL RETIRO",
       "titulo": "PRESTACIÓN DE SERVICIOS DE SALUD PARA LA EJECUCIÓN DEL PLAN INTERVENCIONES COLECTIVAS (PIC) EN EL MUNICIPIO DE EL RETIRO.",
@@ -581,7 +257,7 @@
       "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
     },
     {
-      "referencia": "S.A.M.C 016 DE 2026 (Manifestación de interés (Menor Cuantía))",
+      "referencia": "S.A.M.C 016 DE 2026 (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
       "entidad": "ALCALDIA MUNICIPIO DE JARDÍN",
       "titulo": "Suministro; transporte; instalación; puesta en funcionamiento y capacitación para la operación de sistemas sépticos individuales para el tratamiento de aguas residuales domésticas en la zona rural del",
       "objeto": "Suministro, transporte, instalación, puesta en funcionamiento y capacitación para la operación de sistemas sépticos individuales para el tratamiento de aguas residuales domésticas en la zona rural del Municipio de Jardín, en el marco del Convenio Interadministrativo No. 040-COV2610-7 suscrito con CORANTIOQUIA",
@@ -593,6 +269,20 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro'"
+    },
+    {
+      "referencia": "PN DIASE MIC 014 2026",
+      "entidad": "DIRECCIÓN ANTISECUESTRO Y ANTIEXTORSIÓN",
+      "titulo": "SERVICIO DE ALIMENTACIÓN; REFRIGERIOS Y PLATO CALIENTE A NIVEL PAÍS; PARA EL PERSONAL POLICIAL QUE APOYA O ADSCRITOS A LA DIRECCIÓN ANTISECUESTRO.",
+      "objeto": "SERVICIO DE ALIMENTACIÓN, REFRIGERIOS Y PLATO CALIENTE A NIVEL PAÍS, PARA EL PERSONAL POLICIAL QUE APOYA Y/O PRESTA LOS DIFERENTES SERVICIOS EN EL DESARROLLO DE LAS ACTIVIDADES ADMINISTRATIVAS, PREVENTIVAS, CAPACITACIONES, DE APOYO Y OPERATIVAS LIDERADAS POR PARTE DE LA DIRECCIÓN DE ANTISECUESTRO Y ANTIEXTORSIÓN Y LAS UNIDADES GAULA.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "100000000",
+      "cierre": "2026-12-15",
+      "palabras_clave": [
+        "capacitaciones"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
     },
     {
       "referencia": "FDLSF-LP-011-2026",
@@ -635,20 +325,6 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
-    },
-    {
-      "referencia": "FDLBAUN-SAMC-006-2026 (168933)",
-      "entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
-      "titulo": "PRESTAR SERVICIOS LOGÍSTICOS Y OPERATIVOS PARA FORTALECER LAS CAPACIDADES COMUNITARIAS MEDIANTE UN PROCESO DE FORMACIÓN EN PREVENCION DE RIESGOS; MITIGACIÓN Y ATENCIÓN DE EMERGENCIAS Y DESASTRES EN LA",
-      "objeto": "PRESTAR SERVICIOS LOGÍSTICOS Y OPERATIVOS PARA FORTALECER LAS CAPACIDADES COMUNITARIAS MEDIANTE UN PROCESO DE FORMACIÓN EN PREVENCION DE RIESGOS, MITIGACIÓN Y ATENCIÓN DE EMERGENCIAS Y DESASTRES EN LA LOCALIDAD DE BARRIOS UNIDOS",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "92537200",
-      "cierre": "2026-12-16",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Presupuesto $92,537,200 COP < $100M COP (Regla imperativa)"
     },
     {
       "referencia": "SAMC-018-2026",
@@ -702,6 +378,20 @@
       "cierre": "2026-12-17",
       "palabras_clave": [
         "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
+    },
+    {
+      "referencia": "SASI-006-2026",
+      "entidad": "ALCALDIA DISTRITO DE RIOHACHA",
+      "titulo": "DOTACIÓN DE MOBILIARIO ESCOLAR PARA LAS AULAS DE EDUCACIÓN INICIAL; BÁSICA Y MEDIA DE LOS ESTABLECIMIENTOS EDUCATIVOS OFICIALES DURANTE LA VIGENCIA 2026 DEL DISTRITO DE RIOHACHA",
+      "objeto": "DOTACIÓN DE MOBILIARIO ESCOLAR PARA LAS AULAS\nDE EDUCACIÓN INICIAL, BÁSICA Y MEDIA DE LOS ESTABLECIMIENTOS\nEDUCATIVOS OFICIALES DURANTE LA VIGENCIA 2026 DEL DISTRITO DE\nRIOHACHA",
+      "modalidad": "Selección abreviada subasta inversa",
+      "presupuesto": "1074082500",
+      "cierre": "2026-12-18",
+      "palabras_clave": [
+        "educacion"
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
