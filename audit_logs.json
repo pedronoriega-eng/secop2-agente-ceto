@@ -5050,6 +5050,14 @@
       "total_viables": 16,
       "prioritarias_100m": 16,
       "message_id": "<ceto-mapek-ecc3e302edc19bfa@tecnologicadeloriente.edu.co>"
+    },
+    {
+      "timestamp": "2026-12-15 11:40:41",
+      "status": "SKIPPED_NO_NEW_CONVOCATORIAS",
+      "mode": "HOURLY_SCAN",
+      "total_active_viables": 16,
+      "new_processes_count": 0,
+      "info": "Barrido hourly realizado sin novedad. Correo omitido según regla."
     }
   ],
   "indicators_cache": {
