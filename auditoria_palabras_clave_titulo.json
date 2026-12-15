@@ -1,50 +1,8 @@
 {
-  "generado": "2026-12-14 22:18:29",
-  "total_con_palabra_clave": 32,
-  "notificables": 12,
+  "generado": "2026-12-15 09:58:04",
+  "total_con_palabra_clave": 24,
+  "notificables": 9,
   "procesos": [
-    {
-      "referencia": "FDLRUU-LP-008-2026 (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-      "titulo": "CONTRATAR EL DESARROLLO DE ACCIONES DE PROMOCIÓN; PREVENCIÓN; FORMACIÓN Y FORTALECIMIENTO DE CAPACIDADES ORIENTADAS A LA PROMOCIÓN DE LA SALUD SEXUAL Y REPRODUCTIVA CONSCIENTE Y A LA PREVENCIÓN DE LAS",
-      "objeto": "CONTRATAR EL DESARROLLO DE ACCIONES DE PROMOCIÓN, PREVENCIÓN, FORMACIÓN Y FORTALECIMIENTO DE CAPACIDADES ORIENTADAS A LA PROMOCIÓN DE LA SALUD SEXUAL Y REPRODUCTIVA CONSCIENTE Y A LA PREVENCIÓN DE LAS VIOLENCIAS EN EL CONTEXTO FAMILIAR Y/O VIOLENCIA SEXUAL, DIRIGIDAS A LA POBLACIÓN DE LA LOCALIDAD DE RAFAEL URIBE URIBE, EN EL MARCO DE LOS PROYECTOS DE INVERSIÓN 2557  RAFAEL URIBE URIBE SALUDABLE Y CON BIENESTAR  Y 2268  RAFAEL URIBE URIBE CUIDA LA VIDA",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1561823887",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "SAMC-015-2026",
-      "entidad": "INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL - UNIESPINAL",
-      "titulo": "Licenciamiento Microsft",
-      "objeto": "CONTRATAR EL LICENCIAMIENTO DE MICROSOFT 365 A5 EDUCATIÓN PARA DOCENTES Y PERSONAL ADMINISTRATIVO DE LA INSTITUCIÓN UNIVERSITARIA DE EL ESPINAL UNIESPINAL, INCLUYENDO LOS SERVICIOS DE IMPLEMENTACIÓN, CAPACITACIÓN, ADOPCIÓN Y TRANSFERENCIA DE CONOCIMIENTO EN SEGURIDAD, ADMINISTRACIÓN DEL PORTAL, GOBERNANZA Y PROTECCIÓN DEL CORREO",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "256273000",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "CAS-OAJ-SAM-0023-2026",
-      "entidad": "GOBERNACION DEL CASANARE",
-      "titulo": "IMPLEMENTAR ESTRATEGIAS DE PROMOCIÓN DE LOS DERECHOS; LIDERAZGO; PARTICIPACIÓN Y PREVENCIÓN DE LAS VIOLENCIAS BASADAS EN GÉNERO; DIRIGIDAS A LAS MUJERES Y POBLACIÓN DIVERSA DEL DEPARTAMENTO DE CASANAR",
-      "objeto": "IMPLEMENTAR ESTRATEGIAS DE PROMOCIÓN DE LOS DERECHOS, LIDERAZGO, PARTICIPACIÓN Y PREVENCIÓN DE LAS VIOLENCIAS BASADAS EN GÉNERO, DIRIGIDAS A LAS MUJERES Y POBLACIÓN DIVERSA DEL DEPARTAMENTO DE CASANARE, MEDIANTE LA REALIZACIÓN DE LA  CARRERA DE LA MUJER , PROCESOS DE FORMACIÓN EN LIDERAZGO Y PARTICIPACIÓN POLÍTICA, Y ESPACIOS DE PROMOCIÓN, RECONOCIMIENTO E INCLUSIÓN SOCIAL",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "447264890",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
     {
       "referencia": "FDLFLP-004-2026 (167956) (Presentación de oferta)",
       "entidad": "ALCALDIA LOCAL DE FONTIBON",
@@ -171,76 +129,6 @@
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
-    },
-    {
-      "referencia": "SOLICITUD DE INFORMACION 062 2026",
-      "entidad": "Escuela Internacional de Entrenamiento de la Policía de Colombia Brigadier General Jaime Ramírez Gómez",
-      "titulo": "SUMINISTRO DE ALIMENTACION Y REFRIGERIOS PARA LAS ACTIVIDADES ADMINISTRATIVAS; DE CAPACITACION Y LAS DIFERENTES EVENTUALIDADES QUE SURJAN EN EL TRANSCURSO DE LA VIGENCIA DE LA ESCUELA INTERNACIONAL DE",
-      "objeto": "SUMINISTRO DE ALIMENTACION Y REFRIGERIOS PARA LAS ACTIVIDADES ADMINISTRATIVAS, DE CAPACITACION Y LAS DIFERENTES EVENTUALIDADES QUE SURJAN EN EL TRANSCURSO DE LA VIGENCIA DE LA ESCUELA INTERNACIONAL DE ENTRENAMIENTO DE LA POLICIA DE COLOMBIA  BRIGADIER GENERAL JAIME RAMÍREZ GÓMEZ  (CENOP).",
-      "modalidad": "Solicitud de información a los Proveedores",
-      "presupuesto": "0",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "MIC-084-2026",
-      "entidad": "MUNICIPIO DE MANIZALES",
-      "titulo": "RENOVACIÓN; SOPORTE Y MANTENIMIENTO LICENCIAS SOFTWARE DE VIRTUALIZACIÓN",
-      "objeto": "RENOVACIÓN, SOPORTE Y MANTENIMIENTO LICENCIAS SOFTWARE DE VIRTUALIZACIÓN",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "59332666",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "virtualizacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
-    },
-    {
-      "referencia": "FDLRUU-LP-013-2026  (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-      "titulo": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA LA EJECUCIÓN DE LAS  METAS DE LOS PROYECTOS DE INVERSIÓN No. 2635 REVERDECIENDO RAFAEL  URIBE URIBE y 2700 RESTAURACIÓN ECOLÓGICA INTEGRAL EN RAFAEL URIBE (Pr",
-      "objeto": "PRESTAR LOS SERVICIOS DE FORMACIÓN, ASISTENCIA TÉCNICA, PROMOCIÓN Y DOTACIÓN NECESARIOS PARA APOYAR MIPYMES Y/O EMPRENDIMIENTOS ORIENTADOS AL FORTALECIMIENTO DE LAS \nCAPACIDADES LOCALES PARA LA GESTIÓN Y EL DESARROLLO TURÍSTICO, MEDIANTE LA EJECUCIÓN ARTICULADA DE LAS INICIATIVAS CIUDADANAS PRIORIZADAS EN RAFAEL URIBE URIBE",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1055775730",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
-    },
-    {
-      "referencia": "MC-PM-125-2026",
-      "entidad": "ALCALDIA ORITO",
-      "titulo": "MC-PM-125-2026",
-      "objeto": "CAPACITACIÓN A LOS INTEGRANTES DE LA MESA MUNICIPAL DE PARTICIPACIÓN EFECTIVA DE VICTIMAS DEL MUNICIPIO DE ORITO  PUTUMAYO",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "13932000",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Presupuesto $13,932,000 COP < $100M COP (Regla imperativa)"
-    },
-    {
-      "referencia": "DC-SED-SASI-003-2026",
-      "entidad": "GOBERNACIÓN DEL CAUCA",
-      "titulo": "ADQUIRIR A TÍTULO DE COMPRAVENTA MENAJE; UTENSILIOS Y ELEMENTOS DE DOTACIÓN PARA LAS ÁREAS DE MANIPULACIÓN; PREPARACIÓN Y SERVICIO DE ALIMENTOS DE LOS RESTAURANTES ESCOLARES DE LAS INSTITUCIONES EDUCA",
-      "objeto": "ADQUIRIR A TÍTULO DE COMPRAVENTA MENAJE, UTENSILIOS Y ELEMENTOS DE DOTACIÓN PARA LAS ÁREAS DE MANIPULACIÓN, PREPARACIÓN Y SERVICIO DE ALIMENTOS DE LOS RESTAURANTES ESCOLARES DE LAS INSTITUCIONES EDUCATIVAS OFICIALES PRIORIZADAS POR LA SECRETARÍA DE EDUCACIÓN Y CULTURA DEL DEPARTAMENTO DEL CAUCA, EN EL MARCO DEL PROYECTO DENOMINADO  DOTACIÓN DE MOBILIARIO ESCOLAR Y DE COCINA A ESTABLECIMIENTOS EDUCATIVOS OFICIALES DE LOS MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO DEL CAUCA .",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "1999520800",
-      "cierre": "2026-12-14",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'alimentos'"
     },
     {
       "referencia": "S.A.014-2026",
