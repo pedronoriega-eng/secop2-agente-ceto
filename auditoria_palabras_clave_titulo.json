@@ -1,50 +1,8 @@
 {
-  "generado": "2026-12-15 16:40:46",
-  "total_con_palabra_clave": 24,
-  "notificables": 9,
+  "generado": "2026-12-16 05:51:06",
+  "total_con_palabra_clave": 17,
+  "notificables": 6,
   "procesos": [
-    {
-      "referencia": "FDLFLP-004-2026 (167956) (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL DE FONTIBON",
-      "titulo": "DESARROLLO ECONOMICO (Presentación de oferta)",
-      "objeto": "PRESTAR LOS SERVICIOS PARA APOYAR Y FORTALECER LAS CAPACIDADES DE EMPRENDIMIENTOS, MIPYMES Y ACTORES DE LA ECONOMÍA INFORMAL DE FONTIBÓN, MEDIANTE CAPACITACIÓN, ASISTENCIA TÉCNICA, CAPITALIZACIÓN EN ESPECIE, PROMOCIÓN COMERCIAL, ACCIONES PARA EL APROVECHAMIENTO  RESPONSABLE DEL ESPACIO PÚBLICO Y EL DESARROLLO DE ACCIONES PUNTUALES DE FORTALECIMIENTO DE HABILIDADES PARA LA EMPLEABILIDAD",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1180000000",
-      "cierre": "2026-12-15",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLBAUN-LP-009-2026 (167094) (Presentación de oferta)",
-      "entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
-      "titulo": "PRESTAR SERVICIOS PARA DESARROLLAR ACTIVIDADES DE FORMACIÓN; SENSIBILIZACIÓN Y BIENESTAR DIRIGIDAS A LA COMUNIDAD DE LA LOCALIDAD DE BARRIOS UNIDOS; EN ESPECIAL A MUJERES; MUJERES CUIDADORAS Y FAMILIA",
-      "objeto": "PRESTAR SERVICIOS PARA DESARROLLAR ACTIVIDADES DE FORMACIÓN, SENSIBILIZACIÓN Y BIENESTAR DIRIGIDAS A LA COMUNIDAD DE LA LOCALIDAD DE BARRIOS UNIDOS, EN ESPECIAL A MUJERES, MUJERES CUIDADORAS Y FAMILIAS, EN CUMPLIMIENTO DE LAS METAS DE PREVENCIÓN DE VIOLENCIAS, CUIDADO Y AUTONOMÍA ECONÓMICA DE LOS PROYECTOS DE INVERSIÓN 2371 Y 2738",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1221824054",
-      "cierre": "2026-12-15",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLUSMELIC-014-2026",
-      "entidad": "ALCALDIA LOCAL DE USME",
-      "titulo": "MUJERES",
-      "objeto": "IMPLEMENTAR ACCIONES INTEGRALES DE FORMACIÓN, SENSIBILIZACIÓN, FORTALECIMIENTO DE CAPACIDADES Y ARTICULACIÓN COMUNITARIA E INSTITUCIONAL PARA PREVENIR LAS VIOLENCIAS BASADAS EN GÉNERO, CONTRIBUIR A SU DISMINUCIÓN Y PROMOVER LA PROTECCIÓN, EL EMPODERAMIENTO, LA AUTONOMÍA Y EL EJERCICIO DE LOS DERECHOS DE LAS MUJERES DE LA LOCALIDAD",
-      "modalidad": "Licitación pública",
-      "presupuesto": "2449537451",
-      "cierre": "2026-12-15",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
     {
       "referencia": "FDLRUU-SAMC-006-2026 _2",
       "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
@@ -129,62 +87,6 @@
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
-    },
-    {
-      "referencia": "S.A.014-2026",
-      "entidad": "MUNICIPIO EL RETIRO",
-      "titulo": "PRESTACIÓN DE SERVICIOS DE SALUD PARA LA EJECUCIÓN DEL PLAN INTERVENCIONES COLECTIVAS (PIC) EN EL MUNICIPIO DE EL RETIRO.",
-      "objeto": "PRESTACIÓN DE SERVICIOS DE SALUD PARA LA EJECUCIÓN DEL PLAN INTERVENCIONES COLECTIVAS (PIC) EN EL MUNICIPIO DE EL RETIRO.",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "280309479",
-      "cierre": "2026-12-15",
-      "palabras_clave": [
-        "pic"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
-    },
-    {
-      "referencia": "S.A.M.C 016 DE 2026 (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
-      "entidad": "ALCALDIA MUNICIPIO DE JARDÍN",
-      "titulo": "Suministro; transporte; instalación; puesta en funcionamiento y capacitación para la operación de sistemas sépticos individuales para el tratamiento de aguas residuales domésticas en la zona rural del",
-      "objeto": "Suministro, transporte, instalación, puesta en funcionamiento y capacitación para la operación de sistemas sépticos individuales para el tratamiento de aguas residuales domésticas en la zona rural del Municipio de Jardín, en el marco del Convenio Interadministrativo No. 040-COV2610-7 suscrito con CORANTIOQUIA",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "456048539",
-      "cierre": "2026-12-15",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro'"
-    },
-    {
-      "referencia": "PN DIASE MIC 014 2026",
-      "entidad": "DIRECCIÓN ANTISECUESTRO Y ANTIEXTORSIÓN",
-      "titulo": "SERVICIO DE ALIMENTACIÓN; REFRIGERIOS Y PLATO CALIENTE A NIVEL PAÍS; PARA EL PERSONAL POLICIAL QUE APOYA O ADSCRITOS A LA DIRECCIÓN ANTISECUESTRO.",
-      "objeto": "SERVICIO DE ALIMENTACIÓN, REFRIGERIOS Y PLATO CALIENTE A NIVEL PAÍS, PARA EL PERSONAL POLICIAL QUE APOYA Y/O PRESTA LOS DIFERENTES SERVICIOS EN EL DESARROLLO DE LAS ACTIVIDADES ADMINISTRATIVAS, PREVENTIVAS, CAPACITACIONES, DE APOYO Y OPERATIVAS LIDERADAS POR PARTE DE LA DIRECCIÓN DE ANTISECUESTRO Y ANTIEXTORSIÓN Y LAS UNIDADES GAULA.",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "100000000",
-      "cierre": "2026-12-15",
-      "palabras_clave": [
-        "capacitaciones"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
-    },
-    {
-      "referencia": "FDLSF-LP-011-2026",
-      "entidad": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
-      "titulo": "PRESTACIÓN DE SERVICIOS PARA LA ORGANIZACIÓN Y EJECUCIÓN DE EVENTOS ARTÍSTICOS; CULTURALES Y PATRIMONIALES; PROCESOS DE FORMACIÓN CULTURAL",
-      "objeto": "CONTRATAR, A MONTO AGOTABLE, LA PRESTACIÓN DE SERVICIOS PARA LA ORGANIZACIÓN Y EJECUCIÓN DE EVENTOS ARTÍSTICOS, CULTURALES Y PATRIMONIALES ASÍ COMO LOS PROCESOS DE FORMACIÓN CULTURAL, Y LA DOTACIÓN DE EQUIPAMIENTOS CULTURALES EN LA LOCALIDAD DE SANTA FE",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1269405372",
-      "cierre": "2026-12-15",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
       "referencia": "SASI-003-2026",
