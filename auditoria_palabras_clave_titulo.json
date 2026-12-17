@@ -1,64 +1,8 @@
 {
-  "generado": "2026-12-16 20:58:54",
-  "total_con_palabra_clave": 17,
-  "notificables": 6,
+  "generado": "2026-12-17 00:52:11",
+  "total_con_palabra_clave": 11,
+  "notificables": 2,
   "procesos": [
-    {
-      "referencia": "FDLRUU-SAMC-006-2026 _2",
-      "entidad": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
-      "titulo": "FDLRUU-SAMC-006-2026 _2",
-      "objeto": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA LA EJECUCION DE LAS  METAS DE LOS PROYECTOS DE INVERSIÓN No. 2635 REVERDECIENDO RAFAEL URIBE URIBE y 2700 RESTAURACIÓN ECOLOGICA INTEGRAL EN RAFAEL URIBE URIBE, A TRAVES DEL DESARROLLO DE ACCIONES DE RESTAURACIÓN ECOLOGICA, \nEDUCACIÓN AMBIENTAL, AGRICULTURA URBANA, JARDINERÍA, ARBOLADO URBANO Y GESTION INTEGRAL DE RESIDUOS SÓLIDOS EN LA LOCALIDAD DE RAFAEL URIBE URIBE",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "2900398835",
-      "cierre": "2026-12-16",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLT-LP-445-2026 (168105) (Presentación de oferta)",
-      "entidad": "ALCALDIA LOCAL DE TUNJUELITO",
-      "titulo": "PROMOCIÓN DEL EJERCICIO DE DERECHOS; LA AUTONOMÍA ECONÓMICA DE LAS MUJERES DE TUNJUELITO (Presentación de oferta)",
-      "objeto": "PRESTACIÓN DE SERVICIOS PARA IMPLEMENTAR UNA ESTRATEGIA INTEGRAL PARA LA PREVENCIÓN DE LAS VIOLENCIAS CONTRA LAS MUJERES Y EL FEMINICIDIO, LA PROMOCIÓN DEL EJERCICIO DE DERECHOS, LA\nAUTONOMÍA ECONÓMICA DE LAS MUJERES DE TUNJUELITO, POR MEDIO DE LA EJECUCIÓN DE ACCIONES DE SENSIBILIZACIÓN, FORMACIÓN, RESPIRO, AFIANZAMIENTO DE REDES Y CUIDADO, ARTICULADAS A LOS PROYECTOS DE INVERSIÓN 2816 TUNJUELITO LIBRE DE VIOLENCIA Y FEMINICIDIO Y 2819 CUIDANDO CUIDADORAS",
-      "modalidad": "Licitación pública",
-      "presupuesto": "1862421333",
-      "cierre": "2026-12-16",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLSC-SAMC-009-2026(168970).",
-      "entidad": "ALCALDIA LOCAL DE SAN CRISTOBAL",
-      "titulo": "TURISMO LOCAL.",
-      "objeto": "PRESTAR LOS SERVICIOS DE APOYO TÉCNICO Y OPERATIVO PARA LA EJECUCION DE SAN CRISTÓBAL UN DESTINO CON ALTURA 2026, ORIENTADOS AL FORTALECIMIENTO DE LA CADENA DE VALOR DEL TURISMO, MEDIANTE EL DESARROLLO ARTICULADO EN FORMACIÓN DE SEGUNDA LENGUA; LA CAPITALIZACIÓN EMPRESARIAL DE UNIDADES PRODUCTIVAS; EL FORTALECIMIENTO DE LA OFERTA GASTRONÓMICA; Y EL DISEÑO, ESTRUCTURACIÓN Y DESARROLLO DE RUTAS TURÍSTICAS, CON ENFOQUE DE GÉNERO, DIFERENCIAL, POBLACIONAL Y TERRITORIAL.",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "418592045",
-      "cierre": "2026-12-16",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
-    {
-      "referencia": "FDLBAUN-SAMC-005-2026 (168934)",
-      "entidad": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
-      "titulo": "PRESTAR LOS SERVICIOS PARA IMPLEMENTAR UN PROYECTO COMUNITARIO DE FORMACIÓN; SENSIBILIZACIÓN Y APROPIACIÓN DEL CÓDIGO NACIONAL DE SE-GURIDAD Y CONVIVENCIA CIUDADANA EN BARRIOS UNIDOS; EN EL MARCO DEL",
-      "objeto": "PRESTAR LOS SERVICIOS PARA IMPLEMENTAR UN PROYECTO COMUNITARIO DE FORMACIÓN, SENSIBILIZACIÓN Y APROPIACIÓN DEL CÓDIGO NACIONAL DE SE-GURIDAD Y CONVIVENCIA CIUDADANA EN BARRIOS UNIDOS, EN EL MARCO DEL PROYECTO DE INVERSIÓN 2378",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "303328833",
-      "cierre": "2026-12-16",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
     {
       "referencia": "CAS-OAJ-SAS-0016-2026",
       "entidad": "GOBERNACION DEL CASANARE",
@@ -87,34 +31,6 @@
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
-    },
-    {
-      "referencia": "SASI-003-2026",
-      "entidad": "INSTITUTO MUNICIPAL DE DEPORTE, RECREACIÓN, CULTURA Y TURISMO, IMDER",
-      "titulo": "CONTRATO DE SUMIINISTRO",
-      "objeto": "SUMINISTRO DE ALIMENTOS, REFRIGERIOS E HIDRATACIÓN PARA PARTICIPANTES DE REUNIONES, CAPACITACIONES, EVENTOS DEPORTIVOS Y CULTURALES, COMITÉS INSTITUCIONALES Y COMUNITARIOS EJECUTADOS POR EL INSTITUTO MUNICIPAL DE DEPORTE, RECREACIÓN, CULTURA Y TURISMO - IMDER DE SANTA ROSA DEL SUR",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "124246136",
-      "cierre": "2026-12-16",
-      "palabras_clave": [
-        "capacitaciones"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'alimentos'"
-    },
-    {
-      "referencia": "015-SAMC-26",
-      "entidad": "INSTITUTO DEPARTAMENTAL DE CULTURA, DEPORTE Y TURISMO DEL CAQUETA",
-      "titulo": "SELECCION ABREVIADA MENOR CUANTIA",
-      "objeto": "CONTRATAR LA PRESTACION DE SERVICIOS LOGISTICOS PARA LA FORMACION Y DOTACION  DE UNA ESCULA DE FORMACION MUSICAL DEL DEPARTAMENTO DEL CAQUETÁ Y ADQUISICION DE STAND PARA LOS EVENTOS DE BIBLIOTECAS DEL DEPARTAMENTO.",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "210600000",
-      "cierre": "2026-12-16",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
       "referencia": "SAMC-018-2026",
