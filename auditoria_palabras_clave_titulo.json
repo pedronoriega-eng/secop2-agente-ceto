@@ -1,22 +1,8 @@
 {
-  "generado": "2026-12-17 23:31:22",
-  "total_con_palabra_clave": 11,
-  "notificables": 2,
+  "generado": "2026-12-18 05:03:08",
+  "total_con_palabra_clave": 7,
+  "notificables": 1,
   "procesos": [
-    {
-      "referencia": "CAS-OAJ-SAS-0016-2026",
-      "entidad": "GOBERNACION DEL CASANARE",
-      "titulo": "PRESTAR LOS SERVICIOS PARA EL DESARROLLO DE LAS ACTIVIDADES ADMINISTRATIVAS DE SERVICIOS ASISTENCIALES; GRANJEROS; CUIDADORES DE INTERNOS Y COORDINADOR DE SEGUIMIENTO EN LAS INSTITUCIONES EDUCATIVAS O",
-      "objeto": "PRESTAR LOS SERVICIOS PARA EL DESARROLLO DE LAS ACTIVIDADES ADMINISTRATIVAS DE SERVICIOS ASISTENCIALES, GRANJEROS, CUIDADORES DE INTERNOS Y COORDINADOR DE SEGUIMIENTO EN LAS INSTITUCIONES EDUCATIVAS OFICIALES DE LOS 18 MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO DE CASANARE.",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "6567804148",
-      "cierre": "2026-12-17",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "NOTIFICABLE",
-      "motivo_descarte": null
-    },
     {
       "referencia": "FDLK-SAMC-008-2026",
       "entidad": "ALCALDIA LOCAL DE KENNEDY",
@@ -31,62 +17,6 @@
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
-    },
-    {
-      "referencia": "SAMC-018-2026",
-      "entidad": "MUNICIPIO DE ASTREA",
-      "titulo": "CAPACITACIÓN; ASESORÍA Y SUMINISTRO DE SALES MINERALIZADA Y SUPLEMENTO PARA LA ALIMENTACIÓN BOVINA COMO APOYO A LOS PEQUEÑOS Y MEDIANOS PRODUCTORES GANADEROS QUE HAN SIDO AFECTADOR POR LA CONTINGENCIA",
-      "objeto": "CAPACITACIÓN, ASESORÍA Y SUMINISTRO DE SALES MINERALIZADA Y SUPLEMENTO PARA LA ALIMENTACIÓN BOVINA COMO APOYO A LOS PEQUEÑOS Y MEDIANOS PRODUCTORES GANADEROS QUE HAN SIDO AFECTADOR POR LA CONTINGENCIA DEL FENÓMENO DEL NIÑO 2026 EN EL MUNICIPIO DE ASTREA - DEPARTAMENTO DEL CESAR.",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "120000000",
-      "cierre": "2026-12-17",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "FDLFSAMC-010-2026 (169042)",
-      "entidad": "ALCALDIA LOCAL DE FONTIBON",
-      "titulo": "041-PYBA ANIMALES",
-      "objeto": "041-AMB. PRESTAR LOS SERVICIOS DE PROTECCIÓN Y BIENESTAR ANIMAL MEDIANTE ESTERILIZACIÓN QUIRÚRGICA Y ATENCIÓN DE URGENCIAS MÉDICOVETERINARIAS DE CANINOS Y FELINOS EN CONDICIÓN DE VULNERABILIDAD, FORTALECIMIENTO DE HOGARES DE PASO, FOMENTO DE LA ADOPCIÓN RESPONSABLE Y DESARROLLO DE ESTRATEGIAS DE EDUCACIÓN CIUDADANA EN TENENCIA RESPONSABLE EN LA LOCALIDAD DE FONTIBÓN",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "381000000",
-      "cierre": "2026-12-17",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'urgencias'"
-    },
-    {
-      "referencia": "FDLFSASI-005-2026",
-      "entidad": "ALCALDIA LOCAL DE FONTIBON",
-      "titulo": "015-CUL CONTRATAR; A MONTO AGOTABLE; EL SUMINISTRO DE INSTRUMENTOS MUSICALES; EQUIPOS TECNOLÓGICOS; ELEMENTOS PEDAGÓGICOS; ARTÍSTICOS; DE SONIDO; ILUMINACIÓN; VESTUARIO Y DEMÁS BIENES DE CARACTERÍSTIC",
-      "objeto": "015-CUL CONTRATAR, A MONTO AGOTABLE, EL SUMINISTRO DE INSTRUMENTOS MUSICALES, EQUIPOS TECNOLÓGICOS, ELEMENTOS PEDAGÓGICOS, ARTÍSTICOS, DE SONIDO, ILUMINACIÓN, VESTUARIO Y DEMÁS BIENES DE CARACTERÍSTICAS TÉCNICAS UNIFORMES Y DE COMÚN UTILIZACIÓN REQUERIDOS PARA EL FORTALECIMIENTO DE LAS ESCUELAS DE FORMACIÓN MUSICAL, CASAS CULTURALES COMUNITARIAS Y DEL EQUIPAMIENTO CULTURAL DE LA LOCALIDAD CORRESPONDIENTE A LA CASA DE LA CULTURA DE FONTIBÓN CACIQUE HYNTIBA, EN EL MARCO DE LOS PROYECTOS DE INVERSI",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "385000000",
-      "cierre": "2026-12-17",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "SASI-010-2026",
-      "entidad": "ALCALDIA MUNICIPAL TAUSA",
-      "titulo": "DOTACION ESCUELAS",
-      "objeto": "ADQUISICIÓN DE ELEMENTOS E INSUMOS NECESARIOS PARA LA DOTACIÓN DE LAS ESCUELAS DE FORMACIÓN CULTURALES DEL MUNICIPIO DE TAUSA 2026",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "93400958",
-      "cierre": "2026-12-17",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
       "referencia": "SASI-006-2026",
@@ -157,6 +87,20 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'servidores'"
+    },
+    {
+      "referencia": "LP-003-2026",
+      "entidad": "MUNICIPIO DE BARBOSA",
+      "titulo": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR PAE; PARA LOS NIÑOS; NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE BARBOSA ANTIOQUIA; NO CERTIFICADO EN EDUCAC",
+      "objeto": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR PAE, PARA LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE BARBOSA ANTIOQUIA, NO CERTIFICADO EN EDUCACIÓN, PARA LA VIGENCIA 2027.",
+      "modalidad": "Licitación pública",
+      "presupuesto": "4945501041",
+      "cierre": "2027-01-04",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
     }
   ]
 }
