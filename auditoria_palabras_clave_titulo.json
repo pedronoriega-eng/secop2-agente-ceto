@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-19 22:00:17",
-  "total_con_palabra_clave": 18,
+  "generado": "2026-12-20 00:46:39",
+  "total_con_palabra_clave": 17,
   "notificables": 1,
   "procesos": [
     {
@@ -16,20 +16,6 @@
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
-    },
-    {
-      "referencia": "SIP-0027-2026",
-      "entidad": "HOSPITAL UNIVERSITARIO DEPARTAMENTAL DE NARIÑO",
-      "titulo": "Contratar la prestación de servicios de Curso de natación o acceso libre a piscina para los servidores públicos y/o su grupo familiar; conforme a lo establecido en el Programa de Bienestar Social; est",
-      "objeto": "Contratar la prestación de servicios de Curso de natación o acceso libre a piscina para los servidores públicos y/o su grupo familiar, conforme a lo establecido en el Programa de Bienestar Social, estímulos e incentivos 2026 del Hospital Universitario Departamental de Nariño ESE.",
-      "modalidad": "Solicitud de información a los Proveedores",
-      "presupuesto": "0",
-      "cierre": "2026-12-19",
-      "palabras_clave": [
-        "curso"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'servidores'"
     },
     {
       "referencia": "INVITACIÓN No. DHMA-SG-IMC-049 DE 2026",
