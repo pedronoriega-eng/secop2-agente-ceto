@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-21 20:59:48",
-  "total_con_palabra_clave": 17,
+  "generado": "2026-12-22 01:17:47",
+  "total_con_palabra_clave": 10,
   "notificables": 1,
   "procesos": [
     {
@@ -16,104 +16,6 @@
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
-    },
-    {
-      "referencia": "INVITACIÓN No. DHMA-SG-IMC-049 DE 2026",
-      "entidad": "ALCALDIA MUNICIPAL DE EL AGRADO HUILA",
-      "titulo": "SUMINISTRO DE INSUMOS; SEMILLAS; HERRAMIENTAS Y ELEMENTOS NECESARIOS PARA LA IMPLEMENTACIÓN DE HUERTAS CASERAS; INCLUYENDO ACTIVIDADES DE CAPACITACIÓN Y ASISTENCIA TÉCNICA; COMO ESTRATEGIA DE SEGURID",
-      "objeto": "SUMINISTRO DE INSUMOS, SEMILLAS, HERRAMIENTAS Y ELEMENTOS NECESARIOS\nPARA LA IMPLEMENTACIÓN DE HUERTAS CASERAS, INCLUYENDO ACTIVIDADES DE\nCAPACITACIÓN Y ASISTENCIA TÉCNICA, COMO ESTRATEGIA DE SEGURIDAD\nALIMENTARIA, AUTOCONSUMO Y FORTALECIMIENTO DE LAS CAPACIDADES\nPRODUCTIVAS DE LOS HOGARES EN CONDICIÓN DE VULNERABILIDAD SOCIAL DEL\nMUNICIPIO DE EL AGRADO, HUILA ,",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "29568000",
-      "cierre": "2026-12-21",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "FDLANTN-MC-015-2026 (169518)",
-      "entidad": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
-      "titulo": "Adquisición de equipos de emergencia médica; básculas industriales y registradores de temperatura y humedad",
-      "objeto": "Adquirir, mediante compraventa, equipos de emergencia médica desfibriladores externos automáticos DEA con gabinete, botiquines de primeros auxilios, sillas de ruedas y collarines cervicales, básculas electrónicas industriales inalámbricas y registradores de temperatura y humedad data loggers. El suministro comprende la entrega de los bienes, así como su instalación, puesta en funcionamiento y la capacitación para su uso, conforme a las especificaciones del anexo técnico.",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "42473944",
-      "cierre": "2026-12-21",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'sillas de ruedas'"
-    },
-    {
-      "referencia": "SESASICV0015-26 (Presentación de oferta)",
-      "entidad": "GOBERNACION DEL HUILA*",
-      "titulo": "ADQUISICIÓN DE KITS ESCOLARES PARA LOS ESTUDIANTES VICTIMAS DEL CONFLICTO ARMANDO DE LAS INSTITUCIONES EDUCATIVAS PRIORIZADAS EN LOS MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO DEL HUILA",
-      "objeto": "ADQUISICIÓN DE KITS ESCOLARES PARA LOS ESTUDIANTES VICTIMAS DEL\nCONFLICTO ARMANDO DE LAS INSTITUCIONES EDUCATIVAS PRIORIZADAS EN\nLOS MUNICIPIOS NO CERTIFICADOS EN EDUCACIÓN DEL DEPARTAMENTO DEL\nHUILA",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "199921293",
-      "cierre": "2026-12-21",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
-    },
-    {
-      "referencia": "SMC-014-2026",
-      "entidad": "INSTITUTO PARA LA EDUCACION FISICA LA RECREACION Y EL DEPORTE DE DUITAMA",
-      "titulo": "ADQUISICION DE DOTACION DE UNIFORMES (calzado-vestido) PARA UNA FUNCIONARIA DEL INSTITUTO PARA LA EDUCACION FISICA; LA RECREACION Y EL DEPORTE DE DUITAMA",
-      "objeto": "ADQUISICION DE DOTACION DE UNIFORMES (calzado-vestido) PARA UNA FUNCIONARIA DEL INSTITUTO PARA LA EDUCACION FISICA, LA RECREACION Y EL DEPORTE DE DUITAMA",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "3000000",
-      "cierre": "2026-12-21",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
-    },
-    {
-      "referencia": "MC-CMC-0034-2026",
-      "entidad": "SENA REGIONAL CUNDINAMARCA Grupo Administrativo CBA",
-      "titulo": "ADQUIRIR MATERIALES DE FORMACIÓN PARA LAS DIFERENTE ESTRATEGIAS DE FORMACIÓN DEL CENTRO DE BIOTECNOLOGÍA AGROPECUARIA DE MOSQUERA SENA REG. CUNDINAMARCA .",
-      "objeto": "ADQUIRIR MATERIALES DE FORMACIÓN PARA LAS DIFERENTE\nESTRATEGIAS DE FORMACIÓN DEL CENTRO DE BIOTECNOLOGÍA\nAGROPECUARIA DE MOSQUERA SENA REG. CUNDINAMARCA .",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "38603121",
-      "cierre": "2026-12-21",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquirir'"
-    },
-    {
-      "referencia": "LP-SP-046-2026 (Presentación de oferta)",
-      "entidad": "GOBERNACIÓN DE BOLÍVAR//",
-      "titulo": "FORTALECIMIENTO PRODUCTIVO DEL SECTOR PISCÍCOLA (Presentación de oferta)",
-      "objeto": "PRESTACIÓN DE SERVICIOS PARA EL FORTALECIMIENTO PRODUCTIVO DEL SECTOR PISCÍCOLA, MEDIANTE LA RECUPERACIÓN Y PROMOCIÓN DE ESPECIES NATIVAS, LA FORMACIÓN TÉCNICA Y PRODUCTIVA, Y EL SUMINISTRO DE INSUMOS A ASOCIACIONES DE PESCADORES ARTESANALES DE MUNICIPIOS PRIORIZADOS DEL DEPARTAMENTO DE BOLÍVAR",
-      "modalidad": "Licitación pública",
-      "presupuesto": "4411764698",
-      "cierre": "2026-12-21",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
-    {
-      "referencia": "CONVOCATORIA PUBLICA CP.09-2026",
-      "entidad": "ESE HMEP",
-      "titulo": "CONVOCATORIA PUBLICA CP.09-2026",
-      "objeto": "Prestación de servicios logísticos y suministro de apoyos operativos para la realización de los talleres presenciales, híbridos y comunitarios de formación en salud mental y cuidadores de vida en el departamento de Bolívar, en el marco del Proyecto de Fortalecimiento de la Red Integrada e Integral Territorial y Servicios de Salud del Programa para Mejorar el Acceso a los Servicios de Salud Mental en Colombia, a través de los Centros de Referencia en Salud Mental, aprobado mediante la Resolución",
-      "modalidad": "Contratación régimen especial (con ofertas)",
-      "presupuesto": "130500000",
-      "cierre": "2026-12-21",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
     },
     {
       "referencia": "ALMAG_SP_No.2026_001",
