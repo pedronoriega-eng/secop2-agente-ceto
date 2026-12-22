@@ -1,24 +1,152 @@
 {
-  "generado": "2026-12-22 12:00:33",
-  "total_con_palabra_clave": 10,
+  "generado": "2026-12-22 16:38:06",
+  "total_con_palabra_clave": 40,
   "notificables": 1,
   "procesos": [
     {
-      "referencia": "FDLBOSA SAMC 012-2026 (169432)",
-      "entidad": "FONDO DE DESARROLLO LOCAL DE BOSA",
-      "titulo": "PRESTAR SERVICIOS TÉCNICOS; ADMINISTRATIVOS Y LOGÍSTICOS PARA LA FORMACIÓN DE MUJERES DE LA LOCALIDAD DE BOSA; ORIENTADO AL FORTALECIMIENTO DE SUS HABILIDADES EN CONDUCCIÓN Y LA PROMOCIÓN DE LOS DEREC",
-      "objeto": "PRESTAR SERVICIOS TÉCNICOS, ADMINISTRATIVOS Y LOGÍSTICOS PARA LA FORMACIÓN DE MUJERES DE LA LOCALIDAD DE BOSA, ORIENTADO AL FORTALECIMIENTO DE SUS HABILIDADES EN CONDUCCIÓN Y LA PROMOCIÓN DE LOS DERECHOS Y SU AUTONOMÍA ECONÓMICA",
+      "referencia": "DC-ED-SAMC-039-2026 (Manifestación de interés (Menor Cuantía))",
+      "entidad": "GOBERNACION DEL CAQUETA**",
+      "titulo": "CONTRATAR LA PRESTACIÓN DE SERVICIOS PARA REALIZACIÓN DE DIPLOMADO DE FORMACIÓN DOCENTE PARA EL USO PEDAGÓGICO DE LOS RECURSOS DIGITALES EN EL MARCO DE LOS PROYECTOS  IMPLEMENTACIÓN DE TECNOLOGÍAS DIG",
+      "objeto": "DIPLOMADO DE FORMACIÓN DOCENTE PARA EL USO PEDAGÓGICO DE LOS RECURSOS DIGITALES - SGR - BPIN 20241301010173 Y 20251301010719",
       "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "780000000",
+      "presupuesto": "227230000",
       "cierre": "2026-12-23",
       "palabras_clave": [
+        "diplomado",
         "formacion"
       ],
       "resultado": "NOTIFICABLE",
       "motivo_descarte": null
     },
     {
-      "referencia": "ALMAG_SP_No.2026_001",
+      "referencia": "SMC-MHC-0042-2026",
+      "entidad": "ALCALDIA MUNICIPIO HATO COROZAL",
+      "titulo": "CONTRATAR LOS SERVICIOS DE APOYO LOGÍSTICO Y PEDAGÓGICO PARA LA EJECUCIÓN DE JORNADAS; CAMPAÑAS Y ACTIVIDADES DE EDUCACIÓN Y SENSIBILIZACIÓN EN SEGURIDAD VIAL EN EL MUNICIPIO DE HATO COROZAL; CASANARE",
+      "objeto": "CONTRATAR LOS SERVICIOS DE APOYO LOGÍSTICO Y PEDAGÓGICO PARA LA EJECUCIÓN DE JORNADAS, CAMPAÑAS Y ACTIVIDADES DE EDUCACIÓN Y SENSIBILIZACIÓN EN SEGURIDAD VIAL EN EL MUNICIPIO DE HATO COROZAL, CASANARE",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "29494769",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'vial'"
+    },
+    {
+      "referencia": "PBR-26-CMC-080",
+      "entidad": "MUNICIPIO DE PUERTO BERRIO",
+      "titulo": "RESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DE ESTRATEGIAS DE EDUCACIÓN Y SENSIBILIZACIÓN AMBIENTAL FRENTE AL CAMBIO CLIMÁTICO; PREVENCIÓN DEL TRABAJO INFANTIL Y FORTALECIMIENTO DE ENTORNOS PROTECTO",
+      "objeto": "PRESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DE ESTRATEGIAS DE EDUCACIÓN Y SENSIBILIZACIÓN AMBIENTAL FRENTE AL CAMBIO CLIMÁTICO, PREVENCIÓN DEL TRABAJO INFANTIL Y FORTALECIMIENTO DE ENTORNOS PROTECTORES PARA NIÑOS, NIÑAS Y ADOLESCENTES, ASÍ COMO EL SUMINISTRO DE KITS DE ALIMENTACIÓN Y ASEO PARA LA PREPARACIÓN Y ATENCIÓN DE EMERGENCIAS EN EL MARCO DE LA GESTIÓN DEL RIESGO DE DESASTRES DEL MUNICIPIO DE PUERTO BERRÍO, ANTIOQUIA",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "47949304",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "MC-MIN-054-2026",
+      "entidad": "ALCALDIA MUNICIPAL DE COPER",
+      "titulo": "PRESTACIÓN DE SERVICIOS DE APOYO LOGÍSTICO Y SUMINISTRO DE BIENES Y ELEMENTOS NECESARIOS PARA LA ORGANIZACIÓN Y REALIZACIÓN DEL CAMPAMENTO JUVENIL; LIDERADO POR EL CONSEJO MUNICIPAL DE JUVENTUD DEL MU",
+      "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO LOGÍSTICO Y SUMINISTRO DE BIENES Y ELEMENTOS NECESARIOS PARA LA ORGANIZACIÓN Y REALIZACIÓN DEL CAMPAMENTO JUVENIL, LIDERADO POR EL CONSEJO MUNICIPAL DE JUVENTUD DEL MUNICIPIO DE COPER, BOYACÁ, COMO ESPACIO DE INTEGRACIÓN, PARTICIPACIÓN, FORMACIÓN Y FORTALECIMIENTO DE LOS PROCESOS JUVENILES",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "5050000",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "MYCA-SDS-MC-065-2026",
+      "entidad": "MUNICIPIO DE YOPAL...",
+      "titulo": "ADQUISICIÓN DE TRESCIENTOS TREINTA (330) KITS DE ASEO PERSONAL Y ELEMENTOS DE HIGIENE PARA LOS ADULTOS MAYORES BENEFICIARIOS DE LOS SEIS (6) CENTROS VIDA DEL MUNICIPIO DE YOPAL; INCLUYENDO EL DESARROL",
+      "objeto": "ADQUISICIÓN DE TRESCIENTOS TREINTA (330) KITS DE ASEO PERSONAL Y ELEMENTOS DE HIGIENE PARA LOS ADULTOS MAYORES BENEFICIARIOS DE LOS SEIS (6) CENTROS VIDA DEL MUNICIPIO DE YOPAL, INCLUYENDO EL DESARROLLO DE JORNADAS DE CAPACITACIÓN Y ORIENTACIÓN EN PROMOCIÓN Y PREVENCIÓN, BIOSEGURIDAD, HÁBITOS SALUDABLES, AUTOCUIDADO Y GESTIÓN DEL RIESGO.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "73443925",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "SASI-012-2026 (Presentación de oferta)",
+      "entidad": "MUNICIPIO DE COGUA",
+      "titulo": "SUMINISTRO (Presentación de oferta)",
+      "objeto": "SUMINISTRO DE IMPLEMENTOS Y ELEMENTOS CULTURALES PARA EL FORTALECIMIENTO DE LAS ESCUELAS DE FORMACIÓN DEL MUNICIPIO DE COGUA",
+      "modalidad": "Selección abreviada subasta inversa",
+      "presupuesto": "120000000",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "OCA-MC-019-2026",
+      "entidad": "ALCALDIA DEL MUNICIPIO DE ACACIAS",
+      "titulo": "FORTALECIMIENTO DE LAS CAPACIDADES; COMPETENCIAS Y CONOCIMIENTOS DE LOS DIGNATARIOS DE LOS ORGANISMOS DE ACCIÓN COMUNAL; MEDIANTE PROCESOS DE CAPACITACIÓN Y FORMACIÓN QUE PERMITAN SU CERTIFICACIÓN; I",
+      "objeto": "FORTALECIMIENTO DE LAS CAPACIDADES, COMPETENCIAS Y CONOCIMIENTOS DE LOS DIGNATARIOS DE LOS ORGANISMOS DE ACCIÓN COMUNAL, MEDIANTE PROCESOS DE CAPACITACIÓN Y FORMACIÓN QUE PERMITAN SU CERTIFICACIÓN, INCLUYENDO EL APOYO LOGÍSTICO NECESARIO PARA EL DESARROLLO DE LAS ACTIVIDADES PROGRAMADAS.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "78720118",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "capacitacion",
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $78,720,118 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "MS- MC-043- 2026",
+      "entidad": "MUNICIPIO DE SOTAQUIRA",
+      "titulo": "SUMINISTRO DE EQUIPOS DE CÓMPUTO DESTINADOS   RECONOCER Y FORTALECER EL DESEMPEÑO ACADÉMICO DE LOS ESTUDIANTES DEL MUNICIPIO DE SOTAQUIRA QUE OBTUVIERON LOS MEJORES RESULTADOS EN LAS PRUEBAS 11 (ICFE",
+      "objeto": "SUMINISTRO DE EQUIPOS DE CÓMPUTO DESTINADOS   RECONOCER Y FORTALECER EL DESEMPEÑO ACADÉMICO DE LOS ESTUDIANTES DEL MUNICIPIO DE SOTAQUIRA QUE OBTUVIERON LOS MEJORES RESULTADOS EN LAS PRUEBAS 11 (ICFES), MEDIANTE LA ENTREGA DE HERRAMIENTAS TECNOLÓGICAS QUE CONTRIBUYAN A LA CONTINUIDAD DE SU FORMALIZACIÓN ACADÉMICA Y AL ACCESO A LA EDUCACIÓN SUPERIOR",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "12500000",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "CMIN 060-2026",
+      "entidad": "MUNICIPIO DE SAMACA",
+      "titulo": "INTERVENTORIA TECNICA; ADMINISTRATIVA Y FINANCIERA A LA IMPLEMENTACIÓN DE ACCIONES DE RESTAURACIÓN ECOLÓGICA EN PREDIOS DE INTERÉS HÍDRICO Y EDUCACIÓN AMBIENTAL PARA LA PROTECCIÓN DEL PÁRAMO EL RABANA",
+      "objeto": "No definido",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "47762664",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $47,762,664 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "EDU-COT. 001 MT 2026",
+      "entidad": "MUNICIPIO DE TOCANCIPA",
+      "titulo": "BILINGUISMO TOCANCIPÁ",
+      "objeto": "AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS Y FINANCIEROS PARA FORTALECER LE ENSEÑANZA DEL IDIOMA INGLES EN LA COMUNIDAD EDUCATIVA DEL MUNICIPIO DE TOCANCIPA EN EJECUCION DEL PROGRAMA EDUCACION PARA EL PROGRESO",
+      "modalidad": "Solicitud de información a los Proveedores",
+      "presupuesto": "0",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $0 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "ALMAG_SP_No.2026_001 (Presentación de oferta)",
       "entidad": "MUNICIPIO DE ALGECIRAS",
       "titulo": "ADQUISICIÓN DE EQUIPOS TECNOLÓGICOS; INFORMÁTICOS; AUDIOVISUALES; DE COMUNICACIÓN Y DIGITALIZACIÓN; INCLUYENDO TELEVISORES; AMPLIFIÇADORES DE SONIDO; EQUIPOS DE MEDICIÓN; COMPUTADORES; IMPRESORAS; ESC",
       "objeto": "ADQUISICIÓN DE EQUIPOS TECNOLÓGICOS, INFORMÁTICOS, AUDIOVISUALES, DE COMUNICACIÓN Y DIGITALIZACIÓN, INCLUYENDO TELEVISORES, AMPLIFIÇADORES DE SONIDO, EQUIPOS DE MEDICIÓN, COMPUTADORES, IMPRESORAS, ESCANERES, CAMARAS FOTOGRÁFICAS, DRONES Y PERIFÉRICOS, DESTINADOS AL FORTALECIMIENTO DE LOS PROCESOS DE FORMACIÓN EDUCATIVA, EL DESARROLLO DE COMPETENCIAS EN SEGUNDA LENGUA, LOS AMBIENTES DE APRENDIZAJE, EL ACCESO Y PERMANENCIA E LA EDUCACIÓN SUPERIOR, ASI COMO AL MEJORAMIENTO DE LA CAPACIDAD OPERATIVA",
@@ -33,7 +161,162 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
     },
     {
-      "referencia": "SAMC-IUB-013-2026 (Manifestación de interés (Menor Cuantía))",
+      "referencia": "CRC-MC-0058-2026",
+      "entidad": "CORPORACION AUTONOMA REGIONAL DEL CAUCA  12",
+      "titulo": "ADQUISICIÓN DE EQUIPOS Y ELEMENTOS INFORMÁTICOS Y DE COMUNICACIONES; QUE CONTRIBUYAN AL FORTALECIMIENTO Y LA IMPLEMENTACIÓN DE LAS EXPERIENCIAS EDUCATIVO AMBIENTALES SIGNIFICATIVAS; PRIORIZADAS E IDEN",
+      "objeto": "ADQUISICIÓN DE EQUIPOS Y ELEMENTOS INFORMÁTICOS Y DE COMUNICACIONES, QUE CONTRIBUYAN AL FORTALECIMIENTO Y LA IMPLEMENTACIÓN DE LAS EXPERIENCIAS EDUCATIVO AMBIENTALES SIGNIFICATIVAS, PRIORIZADAS E IDENTIFICADAS EN EL DEPARTAMENTO DEL CAUCA, EN EL MARCO DE LA IMPLEMENTACIÓN DEL PROYECTO 24045  FORTALECIMIENTO DE LA EDUCACIÓN AMBIENTAL EN EL DEPARTAMENTO DEL CAUCA",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "14445000",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "MC-055-2026",
+      "entidad": "ALCALDÍA MUNICIPAL DE PATÍA",
+      "titulo": "CONTRATAR LA COMPRAVENTA DE ELEMENTOS DE MENAJE PARA EL FUNCIONAMIENTO DE LOS RESTAURANTES ESCOLARES",
+      "objeto": "CONTRATAR LA COMPRAVENTA DE ELEMENTOS DE MENAJE PARA EL FUNCIONAMIENTO DE LOS\nRESTAURANTES ESCOLARES EN EL MUNICIPIO DE PATIA EN EL MARCO DEL PROYECTO FORTALECIMIENTO INTEGRAL DE LA EDUCACION INICIAL, PREESCOLAR, BASICA Y MEDIA MEDIANTE EL MEJORAMIENTO DE LA INFRAESTRUCTURA LA CALIDAD Y EL BIENESTAR EN EL MUNICIPIO D EPATIA CAUCA.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "49000000",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'compraventa'"
+    },
+    {
+      "referencia": "IPMC No 55 DE 2026",
+      "entidad": "ALCALDÍA EL PITAL",
+      "titulo": "ELEMENTOS PARA APRENDIZAJE EN SEDES EDUCATIVAS",
+      "objeto": "ADQUISICIÓN A TODO COSTO DE VENTILADORES, TABLEROS Y DEMÁS ELEMENTOS NECESARIOS QUE GARANTIZAR AMBIENTES DE APRENDIZAJE PARA LA EDUCACIÓN INICIAL PREESCOLAR, BÁSICA Y MEDIA DE LA DIFERENTES SEDES EDUCATIVAS, EN CUMPLIMIENTO DEL PLAN MUNICIPAL DE DESARROLLO  UNIDOS SI PODEMOS 2024  2027",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "18675000",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "MINC-120-2026",
+      "entidad": "MUNICIPIO DE SAN MIGUEL PUTUMAYO",
+      "titulo": "SUMINISTRO DE DOTACIÓN E IMPLEMENTOS DEPORTIVOS PARA EL FORTALECIMIENTO DE LAS ESCUELAS DE FORMACIÓN DEPORTIVA Y EL DESARROLLO DE LOS PROCESOS DE ENSEÑANZA Y ENTRENAMIENTO DEPORTIVO EN EL MUNICIPIO DE",
+      "objeto": "MINC-120-2026",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "49000000",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "MC - 066 - 2026",
+      "entidad": "ALCALDÍA MUNICIPAL DE CHAPARRAL",
+      "titulo": "ADQUISICIÓN DE IMPLEMENTOS DEPORTIVOS Y UNIFORMES DESTINADOS AL FORTALECIMIENTO Y DESARROLLO DE LAS ACTIVIDADES DEPORTIVAS Y RECREATIVAS DE LAS ESCUELAS DE FORMACIÓN DEL MUNICIPIO DE CHAPARRAL; TOLIMA",
+      "objeto": "ADQUISICIÓN DE IMPLEMENTOS DEPORTIVOS Y UNIFORMES DESTINADOS AL FORTALECIMIENTO Y DESARROLLO DE LAS ACTIVIDADES DEPORTIVAS Y RECREATIVAS DE LAS ESCUELAS DE FORMACIÓN DEL MUNICIPIO DE CHAPARRAL, TOLIMA",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "48945000",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "IPMC No 56 DE 2026",
+      "entidad": "ALCALDÍA EL PITAL",
+      "titulo": "ELEMENTOS DEPORTIVOS",
+      "objeto": "ADQUISICIÓN A TODO COSTO DE ELEMENTOS DEPORTIVOS DIRIGIDOS A LAS ESCUELAS DE FORMACION DEPORTIVA Y RECREATIVA, GARANTIZANDO EL APOYO DE LA ACTIVIDAD FISICA Y EL APROVECHAMIENTO DEL TIEMPO LIBRE, EN CUMPLIMIENTO AL PLAN DE DESARROLLO  UNIDOS SI PODEMOS 2024-2027 Y LAS RESOLUCIONES No.174 y 178 DE 2025, EMITIDO POR EL INDERHUILA 2026",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "23709573",
+      "cierre": "2026-12-22",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "SIP-263-2026",
+      "entidad": "PATRIMONIO AUTÓNOMO FONDO NACIONAL DEL TURISMO FONTUR",
+      "titulo": "Prestar los servicios logísticos; técnicos y operativos requeridos para la organización y desarrollo de las actividades académicas y de formación del evento Festival Gastronómico Siembra; Negro Pacif",
+      "objeto": "Prestar los servicios logísticos, técnicos y operativos requeridos para la organización y desarrollo de las actividades académicas y de formación del evento Festival Gastronómico Siembra, Negro Pacifico, en el marco del proyecto FNTP-2025-246.",
+      "modalidad": "Solicitud de información a los Proveedores",
+      "presupuesto": "0",
+      "cierre": "2026-12-23",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $0 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "PN ECSAN EMC 098 2026",
+      "entidad": "ESCUELA DE CADETES DE POLICIA GENERAL FRANCISCO DE PAULA SANTANDER",
+      "titulo": "PRESTACIÓN DE SERVICIOS PROFESIONALES DE CAPACITACIÓN PARA EL DESARROLLO DE EVENTOS ACADÉMICOS; ENFOCADOS AL FORTALECIMIENTO DEL PERSONAL QUE INTEGRA LA ESCUELA DE CADETES DE POLICÍA",
+      "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES DE CAPACITACIÓN PARA EL DESARROLLO DE EVENTOS ACADÉMICOS, ENFOCADOS AL FORTALECIMIENTO DEL PERSONAL QUE INTEGRA LA ESCUELA DE CADETES DE POLICÍA GENERAL FRANCISCO DE PAULA SANTANDER",
+      "modalidad": "Solicitud de información a los Proveedores",
+      "presupuesto": "0",
+      "cierre": "2026-12-23",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $0 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "SGD-MC-083-2026",
+      "entidad": "GOBERNACIÓN DEPARTAMENTO DEL PUTUMAYO",
+      "titulo": "SUMINISTRO DE BIENES Y SERVICIOS LOGÍSTICOS PARA CAPACITACIONES DEL PROGRAMA FORMADOR DE FORMADORES A LOS ORGANISMOS DE ACCIÓN COMUNAL DE VILLAGARZÓN.",
+      "objeto": "SUMINSITRO DE BIENES Y  SERVICIOS LOGISTICOS PARA DESARROLLAR LAS JORNADAS DE CAPACITACION DEL PROGRAMA FORMADOR DE FORMADORES A LOS ORGANISMOS DE ACCION COMUNAL DEL MUNICIPIO DE VILLAGARZON DEPARTAMENTO DEL PUTUMAYO",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "30000000",
+      "cierre": "2026-12-23",
+      "palabras_clave": [
+        "capacitacion",
+        "capacitaciones"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "MC-025-2026",
+      "entidad": "INSTITUTO DEPARTAMENTAL DE TRANSITO DEL QUINDIO",
+      "titulo": "ADQUISICIÓN DE ELEMENTOS DE SEÑALIZACIÓN; CONTROL; VISIBILIDAD Y PROTECCIÓN VIAL",
+      "objeto": "ADQUISICIÓN DE ELEMENTOS DE SEÑALIZACIÓN, CONTROL, VISIBILIDAD Y PROTECCIÓN VIAL, CONSISTENTES EN VALLAS PLÁSTICAS TIPO RETÉN, CONOS REFLECTIVOS, BASTONES LUMINOSOS RECARGABLES, FLASHERS LUMINOSOS SOLARES, CHALECOS REFLECTIVOS PARA CICLISTAS, LUCES LED RECARGABLES PARA BICICLETAS Y DUMMY INFLABLE INSTITUCIONAL TIPO AGENTE DE TRÁNSITO, PARA EL FORTALECIMIENTO DE LAS ACTIVIDADES DE EDUCACIÓN, PREVENCIÓN Y SEGURIDAD VIAL DEL INSTITUTO DEPARTAMENTAL DE TRÁNSITO DEL QUINDÍO",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "48950000",
+      "cierre": "2026-12-23",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'transito'"
+    },
+    {
+      "referencia": "MC-067-2026",
+      "entidad": "ALCALDÍA MUNICIPAL DE CHAPARRAL",
+      "titulo": "ADQUISICION DE INSUMOS AGRICOLAS PARA HUERTAS ESCOLARES COMO ESTRATEGIA PEDAGÓGICA DE EDUCACIÓN AMBIENTAL; EN EL MARCO DEL PLAN DE ACCIÓN DEL COMITÉ INTERINSTITUCIONAL DE EDUCACIÓN AMBIENTAL - CIDEA D",
+      "objeto": "ADQUISICION DE INSUMOS AGRICOLAS PARA HUERTAS ESCOLARES COMO ESTRATEGIA PEDAGÓGICA DE EDUCACIÓN AMBIENTAL, EN EL MARCO DEL PLAN DE ACCIÓN DEL COMITÉ INTERINSTITUCIONAL DE EDUCACIÓN AMBIENTAL - CIDEA DEL MUNICIPIO DE CHAPARRAL, TOLIMA",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "30000000",
+      "cierre": "2026-12-23",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion de insumos'"
+    },
+    {
+      "referencia": "SAMC-IUB-013-2026 (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
       "entidad": "INSTITUCION UNIVERSITARIA DE BARRANQUILLA-IUB",
       "titulo": "ADECUACIÓN Y DOTACIÓN DE OFICINA ATENCIÓN AL USUARIO CAMPUS BARRANQUILLA DE LA INSTITUCIÓN UNIVERSITARIA DE BARRANQUILLA IUB ANTERIORMENTE ITSA; QUE CONTRIBUYA AL ÓPTIMO DESARROLLO DE LAS FUNCIONES SU",
       "objeto": "ADECUACIÓN Y DOTACIÓN DE OFICINA ATENCIÓN AL USUARIO CAMPUS BARRANQUILLA DE LA INSTITUCIÓN UNIVERSITARIA DE BARRANQUILLA IUB ANTERIORMENTE ITSA, QUE CONTRIBUYA AL ÓPTIMO DESARROLLO DE LAS FUNCIONES SUSTANTIVAS DE LA EDUCACIÓN SUPERIOR Y AL BIENESTAR DE LA COMUNIDAD INSTITUCIONAL, PROYECTO DE PFC 2022.",
@@ -47,7 +330,77 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
-      "referencia": "SASIP-004-2026",
+      "referencia": "MNSSCMCSM0128-2026",
+      "entidad": "MUNICIPIO DE NEIVA",
+      "titulo": "ADQUISICION DE MATERIAL IMPRESO; EDUCATIVO; INFORMATIVO; COMUNICATIVO Y DEMÁS ELEMENTOS DE APOYO REQUERIDOS PARA LA IMPLEMENTACIÓN DE LAS ESTRATEGIAS DE INFORMACIÓN; EDUCACIÓN Y COMUNICACIÓN  IEC Y E",
+      "objeto": "ADQUISICION DE MATERIAL IMPRESO, EDUCATIVO, INFORMATIVO, COMUNICATIVO Y DEMÁS ELEMENTOS DE APOYO REQUERIDOS PARA LA IMPLEMENTACIÓN DE LAS ESTRATEGIAS DE INFORMACIÓN, EDUCACIÓN Y COMUNICACIÓN  IEC Y EL DESARROLLO DE LAS ACCIONES MISIONALES DE SALUD PUBLICA A CARGO DE LA SECRETARIA DE SALUD MUNICIPAL DE NEIVA",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "112939828",
+      "cierre": "2026-12-23",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "PROCESO COMPETITIVO N° 002 DE 2026",
+      "entidad": "ALCALDIA DE SAN JUAN DE URABA",
+      "titulo": "INTEGRAR ESFUERZOS PARA LA EJECUCION DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR -PAE; PARA LOS NIÑOS; NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE SAN JUAN DE URABÁ NO CERTIFICADO EN EDUCAC",
+      "objeto": "INTEGRAR ESFUERZOS PARA LA EJECUCION DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR -PAE, PARA LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE SAN JUAN DE URABÁ NO CERTIFICADO EN EDUCACION - ANTIOQUIA, EN LA VIGENCIA 2027 - CONVENIO N°27AS151F3096",
+      "modalidad": "Contratación régimen especial (con ofertas)",
+      "presupuesto": "6161462563",
+      "cierre": "2026-12-23",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
+    },
+    {
+      "referencia": "UAESP-MC-023-2026",
+      "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
+      "titulo": "TIC-033 Adquisición de servidor empresarial de alto desempeño para virtualización e inteligencia artificial",
+      "objeto": "TIC-033 Adquisición de servidor empresarial de alto desempeño para virtualización e inteligencia artificial, de conformidad con el Anexo 3 - Anexo Técnico.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "60000000",
+      "cierre": "2026-12-23",
+      "palabras_clave": [
+        "virtualizacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "UAESP-MC-024-2026",
+      "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
+      "titulo": "SAF-118 Fortalecer las competencias del recurso humano a través de las actividades a ejecutar desde el Plan Institucional de Capacitación de la Unidad Administrativa Especial de Servicios Públicos - U",
+      "objeto": "TIC-015 Renovar suscripción del licenciamiento AutoCAD para renderización y requerimientos de diseño de las áreas misionales de la Unidad Administrativa Especial de Servicios Públicos -UAESP.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "44000000",
+      "cierre": "2026-12-24",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $44,000,000 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "SMC-GB-118-2026",
+      "entidad": "GOBERNACIÓN DE BOYACÁ",
+      "titulo": "CONTRATO DE COMPRAVENTA",
+      "objeto": "GC6 -ADQUISICION DE EQUIPOS ELECTRODOMESTICOS, MENAJE, ROPA DE CAMA PARA DOTAR INTERNADO DE LA INSTITUCION EDUCATIVA GUICAN PARA EL FORTALECIMIENTO DE LA EDUCACIÓN DE LA COMUNIDAD UWA EN EL DEPARTAMENTO DE BOYACÁ",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "79950000",
+      "cierre": "2026-12-24",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "SASIP-004-2026 (Presentación de oferta)",
       "entidad": "MUNICIPIO DE ALBAN",
       "titulo": "ADQUISICIÓN DE INSTRUMENTOS MUSICALES DESTINADOS AL FORTALECIMIENTO Y DESARROLLO DE LOS PROCESOS DE FORMACIÓN ARTÍSTICA Y MUSICAL DE LAS ESCUELAS DE FORMACIÓN CULTURAL DEL MUNICIPIO DE ALBÁN; CUNDINAM",
       "objeto": "ADQUISICIÓN DE INSTRUMENTOS MUSICALES DESTINADOS AL FORTALECIMIENTO Y DESARROLLO DE LOS PROCESOS DE FORMACIÓN ARTÍSTICA Y MUSICAL DE LAS ESCUELAS DE FORMACIÓN CULTURAL DEL MUNICIPIO DE ALBÁN, CUNDINAMARCA",
@@ -59,6 +412,20 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "PC-SED-CONVASOL-001-2026",
+      "entidad": "ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS",
+      "titulo": "PC-SED-CONVASOL-001-2026",
+      "objeto": "AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS, OPERATIVOS Y FINANCIEROS  PARA FORTALECER LAS CAPACIDADES DIGITALES, LA APROPIACIÓN DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES - TIC, LA  INNOVACIÓN PEDAGÓGICA Y LA TRANSFORMACIÓN DIGITAL DE LAS  INSTITUCIONES EDUCATIVAS OFICIALES DEL DISTRITO DE CARTAGENA DE INDIAS,  MEDIANTE LA IMPLEMENTACIÓN DE ESTRATEGIAS INTEGRALES DE FORMACIÓN, ACOMPAÑAMIENTO, DOTACIÓN TECNOLÓGICA, PROVISIÓN DE HERRAMIENTAS Y  DISPOSITIVOS TECNOLÓGICOS ASOCIADOS A",
+      "modalidad": "Contratación régimen especial (con ofertas)",
+      "presupuesto": "4365273600",
+      "cierre": "2026-12-24",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
     },
     {
       "referencia": "EM-ATL-CCS-034-2026",
@@ -75,18 +442,19 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
     },
     {
-      "referencia": "2026.10.02.02.875",
-      "entidad": "MUNICIPIO DE LA CEJA",
-      "titulo": "PRESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DEL PROGRAMA ESCUELAS SOSTENIBLES; ARTICULADO A LOS PROYECTOS AMBIENTALES ESCOLARES (PRAE); INCLUYENDO JORNADAS DE EDUCACIÓN AMBIENTAL; ELABORACIÓN DE MU",
-      "objeto": "PRESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DEL PROGRAMA ESCUELAS SOSTENIBLES, ARTICULADO A LOS PROYECTOS AMBIENTALES ESCOLARES (PRAE), INCLUYENDO JORNADAS DE EDUCACIÓN AMBIENTAL, ELABORACIÓN DE MURALES Y SUMINISTRO E INSTALACIÓN DE ELEMENTOS PARA AMBIENTES DE APRENDIZAJE EN TRES CENTROS EDUCATIVOS RURALES DEL MUNICIPIO DE LA CEJA DEL TAMBO, EN DESARROLLO DEL CONVENIO INTERADMINISTRATIVO No. S-CI-440-2026.",
-      "modalidad": "Selección Abreviada de Menor Cuantía",
-      "presupuesto": "83205795",
+      "referencia": "PN ESJIM ARACA SIP 071 2026",
+      "entidad": "ESCUELA DE SUBOFICIALES Y NIVEL EJECUTIVO  GONZALO JIMENEZ DE QUESADA",
+      "titulo": "PRESTACIÓN DE SERVICIOS PROFESIONALES  SEMINARIO EN DIRECCIONAMIENTO Y COMUNICACION ESTRATEGICA PARA UNOS FUNCIONARIOS DEL NIVEL EJECUTIVO DE LA POLICÍA NACIONAL QUE ASCIENDEN AL GRADO SUPERIOR",
+      "objeto": "PRESTACIÓN DE SERVICIOS PROFESIONALES  SEMINARIO EN DIRECCIONAMIENTO Y COMUNICACIÓN ESTRATEGICA PARA UNOS FUNCIONARIOS DEL NIVEL EJECUTIVO DE LA POLICIA NACIONAL QUE ASCIENDEN AL GRADO INMEDIATAMENTE SUPERIOR Y DIPLOMADO EN INTELIGENCIA ARTIFICIAL PARA LA INNOVACION EDUCATIVA PARA UN PERSONAL DE LA PLANA MAYOR DE LA ESCUELA DE SUBOFICIALES Y NIVEL EJECUTIVO GONZALO JIMENEZ DE QUESADA",
+      "modalidad": "Solicitud de información a los Proveedores",
+      "presupuesto": "0",
       "cierre": "2026-12-28",
       "palabras_clave": [
-        "educacion"
+        "diplomado",
+        "seminario"
       ],
       "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro'"
+      "motivo_descarte": "Presupuesto $0 COP < $100M COP (Regla imperativa)"
     },
     {
       "referencia": "SASI-005-2026",
@@ -117,7 +485,21 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'transporte'"
     },
     {
-      "referencia": "LP-003-2026",
+      "referencia": "SAMC 02 2026",
+      "entidad": "INSTITUTO DE LA JUVENTUD, EL DEPORTE, LA RECREACION, EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACION EXTRAESCOLAR DEL MUNICIPIO DE TUNJA",
+      "titulo": "CANCHA MULTIFUNCIONAL Y SUS ÁREAS RECREATIVAS",
+      "objeto": "CONTRATAR LAS OBRAS DE CONSTRUCCIÓN DE UNA CANCHA MULTIFUNCIONAL Y SUS ÁREAS RECREATIVAS COMPLEMENTARIAS, INCLUIDO EL EQUIPAMIENTO DE RECREACIÓN, EN LOS ESCENARIOS DEPORTIVOS A CARGO DEL INSTITUTO DE LA JUVENTUD, EL DEPORTE, LA RECREACIÓN, EL APROVECHAMIENTO DEL TIEMPO LIBRE Y LA EDUCACIÓN EXTRAESCOLAR (IRDET), UBICADOS EN EL ÁREA URBANA DEL MUNICIPIO DE TUNJA - BOYACÁ",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "presupuesto": "490251649",
+      "cierre": "2026-12-31",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'construccion'"
+    },
+    {
+      "referencia": "LP-003-2026 (Presentación de oferta)",
       "entidad": "MUNICIPIO DE BARBOSA",
       "titulo": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR PAE; PARA LOS NIÑOS; NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE BARBOSA ANTIOQUIA; NO CERTIFICADO EN EDUCAC",
       "objeto": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR PAE, PARA LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE BARBOSA ANTIOQUIA, NO CERTIFICADO EN EDUCACIÓN, PARA LA VIGENCIA 2027.",
@@ -143,6 +525,48 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
+    },
+    {
+      "referencia": "LO-06-IN-007-2026",
+      "entidad": "DEPARTAMENTO DEL ARAUCA",
+      "titulo": "AMPLIACIÓN DE LA INFRAESTRUCTURA FÍSICA PARA EL FORTALECIMIENTO DE LA EDUCACIÓN SUPERIOR EN LA SEDE ORINOQUÍA DE LA UNIVERSIDAD NACIONAL DE COLOMBIA EN EL DEPARTAMENTO DE ARAUCA",
+      "objeto": "AMPLIACIÓN DE LA INFRAESTRUCTURA FÍSICA PARA EL FORTALECIMIENTO DE LA EDUCACIÓN SUPERIOR EN LA SEDE ORINOQUÍA DE LA UNIVERSIDAD NACIONAL DE COLOMBIA EN EL DEPARTAMENTO DE ARAUCA",
+      "modalidad": "Licitación pública Obra Publica",
+      "presupuesto": "9987296778",
+      "cierre": "2027-01-13",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'infraestructura fisica'"
+    },
+    {
+      "referencia": "LP 012-2026",
+      "entidad": "ALCALDIA MUNICIPAL DE MELGAR",
+      "titulo": "CONTRATAR LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE ESCOLAR A LOS ESTUDIANTES DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE MELGAR; COMO ESTRATEGIA PARA FAVORECER EL ACCESO Y LA PERMANENCI",
+      "objeto": "CONTRATAR LA PRESTACIÓN DEL SERVICIO DE TRANSPORTE ESCOLAR A LOS ESTUDIANTES DE LAS INSTITUCIONES EDUCATIVAS OFICIALES DEL MUNICIPIO DE MELGAR, COMO ESTRATEGIA PARA FAVORECER EL ACCESO Y LA PERMANENCIA, FORTALECER LA COBERTURA Y CONTRIBUIR AL MEJORAMIENTO DE LA CALIDAD EDUCATIVA EN LOS NIVELES DE EDUCACIÓN INICIAL, PREESCOLAR, BÁSICA Y MEDIA, EN DESARROLLO DEL PLAN DE DESARROLLO MUNICIPAL  MELGAR, BIENESTAR Y DESARROLLO PARA TODOS 2025-2027 .",
+      "modalidad": "Licitación pública",
+      "presupuesto": "1625538600",
+      "cierre": "2027-01-14",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'transporte'"
+    },
+    {
+      "referencia": "SDHT-LP-006-2026",
+      "entidad": "SECRETARIA DISTRITAL DEL HABITAT-",
+      "titulo": "ADQUISICIÓN DE SISTEMAS MODULARES DE APROVECHAMIENTO DE AGUAS LLUVIAS; INCLUYENDO LA EVALUACIÓN Y EMISIÓN DEL CONCEPTO TÉCNICO DE VIABILIDAD; SU INSTALACIÓN; PUESTA EN FUNCIONAMIENTO Y CAPACITACIÓN PA",
+      "objeto": "ADQUISICIÓN DE SISTEMAS MODULARES DE APROVECHAMIENTO DE AGUAS LLUVIAS, INCLUYENDO LA EVALUACIÓN Y EMISIÓN DEL CONCEPTO TÉCNICO DE VIABILIDAD, SU INSTALACIÓN, PUESTA EN FUNCIONAMIENTO Y CAPACITACIÓN PARA EL USO Y MANTENIMIENTO, DE ACUERDO CON LAS CONDICIONES TÉCNICAS PARTICULARES DE LAS VIVIENDAS UNIFAMILIARES Y EDIFICACIONES DE PROPIEDAD HORIZONTAL PRIORIZADAS POR LA SECRETARÍA DISTRITAL DEL HÁBITAT, EN EL MARCO DE LOS PROGRAMAS DE MEJORAMIENTO DE VIVIENDA QUE ADELANTA LA ENTIDAD",
+      "modalidad": "Licitación pública",
+      "presupuesto": "2965691099",
+      "cierre": "2027-01-22",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'edificaciones'"
     }
   ]
 }
