@@ -1,8 +1,120 @@
 {
-  "generado": "2026-12-25 12:00:27",
-  "total_con_palabra_clave": 9,
-  "notificables": 0,
+  "generado": "2026-12-25 13:31:05",
+  "total_con_palabra_clave": 26,
+  "notificables": 1,
   "procesos": [
+    {
+      "referencia": "CMA 006-2026 (Presentación de oferta)",
+      "entidad": "CORPORACION AUTONOMA REGIONAL DE LA GUAJIRA",
+      "titulo": "CONTRATO DE CONSULTORÍA (Presentación de oferta)",
+      "objeto": "IMPLEMENTAR ACCIONES DE EDUCACIÓN AMBIENTAL Y LA PARTICIPACIÓN COMUNITARIA EN LA COMUNA 4 DEL DISTRITO DE RIOHACHA MEDIANTE ACCIONES PEDAGÓGICAS, PARTICIPATIVAS Y DEMOSTRATIVAS ORIENTADAS A LA CONSERVACIÓN DE LOS RECURSOS NATURALES, EL RECONOCIMIENTO DE LOS SERVICIOS ECOSISTÉMICOS Y EL CUIDADO DE LAS ESPECIES FORESTALES",
+      "modalidad": "Concurso de méritos abierto",
+      "presupuesto": "120000000",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "NOTIFICABLE",
+      "motivo_descarte": null
+    },
+    {
+      "referencia": "P.C. ESAL -002 de 2026",
+      "entidad": "ALCALDIA MUNICIPIO DE SOPETRAN",
+      "titulo": "AUNAR ESFUERZOS ENTRE UNA ENTIDAD SIN ANIMO DE LUCRO Y DE RECONOCIDA IDONEIDAD Y LA ADMINISTRACION MUNICIPAL DE SOPETRÁN PARA EL DESARROLLO DEL PROGRAMA 2201 - CALIDAD; COBERTURA Y FORTALECIMIENTO DE",
+      "objeto": "AUNAR ESFUERZOS ENTRE UNA ENTIDAD SIN ANIMO DE LUCRO Y DE RECONOCIDA IDONEIDAD Y LA ADMINISTRACION MUNICIPAL DE SOPETRÁN PARA EL DESARROLLO DEL PROGRAMA 2201 - CALIDAD, COBERTURA Y FORTALECIMIENTO DE LA EDUCACIÓN INICIAL, PRESCOLAR, BÁSICA Y MEDIA,  PROGRAMA DE ALIMENTACIÓN ESCOLAR  DEL PLAN DE DESARROLLO MUNICIPAL  VIVE SOPETRAN 2024 - 2027",
+      "modalidad": "Contratación régimen especial (con ofertas)",
+      "presupuesto": "1656759018",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'programa de alimentacion escolar'"
+    },
+    {
+      "referencia": "MC-CN-106-2026",
+      "entidad": "ALCALDIA MUNICIPIO DE CRAVO NORTE",
+      "titulo": "PRESTACIÓN DE SERVICIOS PARA DESARROLLAR JORNADAS DE CAPACITACIÓN MEDIANTE TALLERES PRÁCTICOS PSICOSOCIALES DIRIGIDOS A LOS CONCEJALES Y A LA SECRETARIA DEL HONORABLE CONCEJO MUNICIPAL DE CRAVO NORTE",
+      "objeto": "PRESTACIÓN DE SERVICIOS PARA DESARROLLAR JORNADAS\nDE CAPACITACIÓN MEDIANTE TALLERES PRÁCTICOS\nPSICOSOCIALES DIRIGIDOS A LOS CONCEJALES Y A LA\nSECRETARIA DEL HONORABLE CONCEJO MUNICIPAL DE CRAVO\nNORTE - ARAUCA, CONFORME A LOS LINEAMIENTOS DEL PLAN\nDE SALUD MENTAL",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "10448000",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $10,448,000 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "SSBS-306-2026",
+      "entidad": "MUNICIPIO DE REMEDIOS",
+      "titulo": "CONVENIO INTERADMINISTRATIVO PARA LA EJECUCIÓN DEL PLAN DE INTERVENCIONES COLECTIVAS - PIC - 2027; EN EL MUNICIPIO DE REMEDIOS.",
+      "objeto": "CONVENIO INTERADMINISTRATIVO PARA LA EJECUCIÓN DEL PLAN DE INTERVENCIONES COLECTIVAS - PIC - 2027, EN EL MUNICIPIO DE REMEDIOS.",
+      "modalidad": "Contratación Directa (con ofertas)",
+      "presupuesto": "522000000",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "pic"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Modalidad no suscribible: Contratación Directa (con ofertas) (Reglas 1/13)"
+    },
+    {
+      "referencia": "SMC-GB-119-2026",
+      "entidad": "GOBERNACIÓN DE BOYACÁ",
+      "titulo": "CONTRATO DE PRESTACIÓN DE SERVICIOS",
+      "objeto": "PRESTACIÓN DE SERVICIOS DE APOYO LOGÍSTICO PARA EL DESARROLLO DE ACTIVIDADES INSTITUCIONALES ORIENTADAS AL RECONOCIMIENTO Y FORTALECIMIENTO DE LOS MEDIOS DE COMUNICACIÓN CIUDADANOS Y COMUNITARIOS, ASÍ COMO A LA PROMOCIÓN DE LA FORMACIÓN Y PROFESIONALIZACIÓN DE LOS PERIODISTAS DEL DEPARTAMENTO DE BOYACÁ",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "22355500",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $22,355,500 COP < $100M COP (Regla imperativa)"
+    },
+    {
+      "referencia": "PN ESPOL SIP 098 2026",
+      "entidad": "Escuela de Postgrados de Policía",
+      "titulo": "DESARROLLO DEL CURSO ESTRATÉGICO EN SEGURIDAD PÚBLICA (CESEP 2027) DIRIGIDO A UN GRUPO DE SEÑORES CORONELES LLAMADOS ADELANTAR CURSO DE ASCENSO PARA EL GRADO DE BRIGADIER GENERAL.",
+      "objeto": "DESARROLLO DEL CURSO ESTRATÉGICO EN SEGURIDAD PÚBLICA (CESEP 2027) DIRIGIDO A UN GRUPO DE SEÑORES CORONELES LLAMADOS ADELANTAR CURSO DE ASCENSO PARA EL GRADO DE BRIGADIER GENERAL.",
+      "modalidad": "Solicitud de información a los Proveedores",
+      "presupuesto": "0",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "curso"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
+    },
+    {
+      "referencia": "2026.10.02.02.875 (Manifestación de interés (Menor Cuantía)) (Presentación de oferta)",
+      "entidad": "MUNICIPIO DE LA CEJA",
+      "titulo": "PRESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DEL PROGRAMA ESCUELAS SOSTENIBLES; ARTICULADO A LOS PROYECTOS AMBIENTALES ESCOLARES (PRAE); INCLUYENDO JORNADAS DE EDUCACIÓN AMBIENTAL; ELABORACIÓN DE MU",
+      "objeto": "PRESTACIÓN DE SERVICIOS PARA LA IMPLEMENTACIÓN DEL PROGRAMA ESCUELAS SOSTENIBLES, ARTICULADO A LOS PROYECTOS AMBIENTALES ESCOLARES (PRAE), INCLUYENDO JORNADAS DE EDUCACIÓN AMBIENTAL, ELABORACIÓN DE MURALES Y SUMINISTRO E INSTALACIÓN DE ELEMENTOS PARA AMBIENTES DE APRENDIZAJE EN TRES CENTROS EDUCATIVOS RURALES DEL MUNICIPIO DE LA CEJA DEL TAMBO, EN DESARROLLO DEL CONVENIO INTERADMINISTRATIVO No. S-CI-440-2026.",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "presupuesto": "83205795",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro'"
+    },
+    {
+      "referencia": "UAESP-MC-024-2026",
+      "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
+      "titulo": "SAF-118 Fortalecer las competencias del recurso humano a través de las actividades a ejecutar desde el Plan Institucional de Capacitación de la Unidad Administrativa Especial de Servicios Públicos - U",
+      "objeto": "TIC-015 Renovar suscripción del licenciamiento AutoCAD para renderización y requerimientos de diseño de las áreas misionales de la Unidad Administrativa Especial de Servicios Públicos -UAESP.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "44000000",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $44,000,000 COP < $100M COP (Regla imperativa)"
+    },
     {
       "referencia": "PN ESJIM ARACA SIP 071 2026",
       "entidad": "ESCUELA DE SUBOFICIALES Y NIVEL EJECUTIVO  GONZALO JIMENEZ DE QUESADA",
@@ -19,7 +131,49 @@
       "motivo_descarte": "Presupuesto $0 COP < $100M COP (Regla imperativa)"
     },
     {
-      "referencia": "SASI-005-2026",
+      "referencia": "MC-C/V-056-2026",
+      "entidad": "ALCALDIA MUNICIPAL DE SANTA BARBARA",
+      "titulo": "ADQUISICIÓN DE EQUIPOS DE SONIDO; INSTRUMENTOS MUSICALES; MOBILIARIO Y MATERIALES PEDAGÓGICOS; Y PRESTACIÓN DEL SERVICIO DE TRANSPORTE TERRESTRE AUTOMOTOR ESPECIAL; PARA EL FORTALECIMIENTO DE LOS PROC",
+      "objeto": "ADQUISICIÓN DE EQUIPOS DE SONIDO, INSTRUMENTOS MUSICALES, MOBILIARIO Y MATERIALES PEDAGÓGICOS, Y PRESTACIÓN DEL SERVICIO DE TRANSPORTE TERRESTRE AUTOMOTOR ESPECIAL, PARA EL FORTALECIMIENTO DE LOS PROCESOS DE FORMACIÓN CULTURAL Y CIRCULACIÓN ARTÍSTICA DE LOS GRUPOS DE DANZA Y MÚSICA DE LA CASA DE LA CULTURA DEL MUNICIPIO DE SANTA BÁRBARA, ANTIOQUIA",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "44771339",
+      "cierre": "2026-12-28",
+      "palabras_clave": [
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "PN ESPOL SIP 097 2026",
+      "entidad": "Escuela de Postgrados de Policía",
+      "titulo": "DESARROLLO DEL CURSO EN GESTIÓN ESTRATÉGICA DEL SERVICIO DE POLICÍA (GESEP 2027) DIRIGIDO A UN GRUPO DE SEÑORES TENIENTES CORONELES LLAMADOS A ADELANTAR CURSO DE ASCENSO PARA EL GRADO DE CORONEL",
+      "objeto": "DESARROLLO DEL CURSO EN GESTIÓN ESTRATÉGICA DEL SERVICIO DE POLICÍA (GESEP 2027) DIRIGIDO A UN GRUPO DE SEÑORES TENIENTES CORONELES LLAMADOS A ADELANTAR CURSO DE ASCENSO PARA EL GRADO DE CORONEL",
+      "modalidad": "Solicitud de información a los Proveedores",
+      "presupuesto": "0",
+      "cierre": "2026-12-29",
+      "palabras_clave": [
+        "curso"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
+    },
+    {
+      "referencia": "PSMC-083-2026",
+      "entidad": "MUNICIPIO DE CARTAGO",
+      "titulo": "Adquisición de material pedagógico y didáctico para el fortalecimiento de los procesos de apoyo pedagógico; educación inclusiva; valoración de pedagógica.",
+      "objeto": "Adquisición de material pedagógico y didáctico para el fortalecimiento de los procesos de apoyo pedagógico, educación inclusiva, valoración de pedagógica. implementación ajustes razonables y acompañamiento a estudiantes con barreras para el aprendizaje y la participación en las instituciones educativas oficiales del municipio de Cartago, Valle del Cauca.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "58042556",
+      "cierre": "2026-12-29",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
+    },
+    {
+      "referencia": "SASI-005-2026 (Presentación de oferta)",
       "entidad": "MUNICIPIO DE EL SANTUARIO ANTIOQUIA",
       "titulo": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE; PARA LOS NIÑOS; NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE EL SANTUARIO - ANTIOQUIA; NO CERTIFICADO",
       "objeto": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE, PARA LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE EL SANTUARIO - ANTIOQUIA, NO CERTIFICADO EN EDUCACIÓN, PARA LA VIGENCIA 2027",
@@ -31,6 +185,20 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
+    },
+    {
+      "referencia": "FDLPA-IPMC-048-2026",
+      "entidad": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+      "titulo": "PROCEDA",
+      "objeto": "Implementar un proceso comunitario de educación ambiental orientado al fortalecimiento de prácticas sostenibles en establecimientos comerciales y ciudadanía de la localidad de Puente Aranda, mediante acciones de sensibilización, asistencia técnica, comunicación ambiental, producción audiovisual y reconocimiento de iniciativas que contribuyan a la sostenibilidad ambiental.",
+      "modalidad": "Mínima cuantía",
+      "presupuesto": "49000000",
+      "cierre": "2026-12-29",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'audiovisual'"
     },
     {
       "referencia": "ATENEA-SIP-019-2026",
@@ -75,13 +243,55 @@
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
     },
     {
-      "referencia": "SASI-010-2026",
+      "referencia": "SASI-010-2026 (Presentación de oferta)",
       "entidad": "MUNICIPIO DE AMAGA",
       "titulo": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE; PARA LOS NIÑOS; NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE AMAGÁ - ANTIOQUIA; NO CERTIFICADO EN EDUC",
       "objeto": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE, PARA LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE AMAGÁ - ANTIOQUIA, NO CERTIFICADO EN EDUCACIÓN, PARA LA VIGENCIA 2027",
       "modalidad": "Selección abreviada subasta inversa",
       "presupuesto": "2578533529",
       "cierre": "2027-01-04",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
+    },
+    {
+      "referencia": "PN METIB SA MC 001 2027",
+      "entidad": "POLICIA METROPOLITANA DE IBAGUE",
+      "titulo": "SUMINISTRO DE ALIMENTACIÓN Y REFRIGERIOS 2027",
+      "objeto": "SUMINISTRO DE ALIMENTACIÓN Y REFRIGERIOS, PARA EL PERSONAL ADSCRITO Y DE APOYO A LA POLICÍA METROPOLITANA DE IBAGUÉ  METIB , DEPARTAMENTO DE POLICIA TOLIMA Y LAS DEMAS UNIDADES ADSCRITAS BAJO LA ORDENACION DEL GASTO DE LA METIB, EN OCASIÓN A LAS ACTIVIDADES ADMINISTRATIVAS, DE CAPACITACIÓN, PREVENTIVAS, OPERATIVAS, CALENDARIO ELECTORAL Y DEMÁS EVENTUALIDADES QUE SURJAN EN EL TRANSCURSO DE LA VIGENCIA 2027",
+      "modalidad": "Selección Abreviada de Menor Cuantía",
+      "presupuesto": "300000000",
+      "cierre": "2027-01-06",
+      "palabras_clave": [
+        "capacitacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
+    },
+    {
+      "referencia": "CM-06-IN-009-2026",
+      "entidad": "DEPARTAMENTO DEL ARAUCA",
+      "titulo": "INTERVENTORÍA TÉCNICA; ADMINISTRATIVA; FINANCIERA Y AMBIENTAL PARA LA AMPLIACIÓN DE LA INFRAESTRUCTURA FÍSICA PARA EL FORTALECIMIENTO DE LA EDUCACIÓN SUPERIOR EN LA SEDE ORINOQUÍA DE LA UNIVERSIDAD NA",
+      "objeto": "INTERVENTORÍA TÉCNICA, ADMINISTRATIVA, FINANCIERA Y AMBIENTAL PARA LA AMPLIACIÓN DE LA INFRAESTRUCTURA FÍSICA PARA EL FORTALECIMIENTO DE LA EDUCACIÓN SUPERIOR EN LA SEDE ORINOQUÍA DE LA UNIVERSIDAD NACIONAL DE COLOMBIA EN EL DEPARTAMENTO DE ARAUCA",
+      "modalidad": "Concurso de méritos abierto",
+      "presupuesto": "773561736",
+      "cierre": "2027-01-07",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'infraestructura fisica'"
+    },
+    {
+      "referencia": "SI11-2026",
+      "entidad": "ALCALDÍA MUNICIPAL DE COCORNÁ",
+      "titulo": ". Integrar esfuerzos para la ejecución del Programa de Alimentación Escolar - PAE; para los niños; niñas y adolescentes de la matrícula oficial del municipio de COCORNÁ no certificado en educación - A",
+      "objeto": "No definido",
+      "modalidad": "Selección abreviada subasta inversa",
+      "presupuesto": "3107804572",
+      "cierre": "2027-01-08",
       "palabras_clave": [
         "educacion"
       ],
@@ -115,6 +325,35 @@
       ],
       "resultado": "DESCARTADO",
       "motivo_descarte": "Exclusión sectorial por objeto no misional: 'transporte'"
+    },
+    {
+      "referencia": "CHQ-LP-006-2026",
+      "entidad": "MUNICIPIO DE CHIQUINQUIRA+",
+      "titulo": "PRESTAR EL SERVICIO DE TRANSPORTE ESCOLAR A LOS ESTUDIANTES DE LA POBLACIÓN RURAL; FACILITANDO SU TRASLADO DESDE LAS DISTINTAS VEREDAS HASTA LAS INSTITUCIONES DE EDUCACIÓN BÁSICA Y MEDIA PÚBLICAS; UBI",
+      "objeto": "PRESTAR EL SERVICIO DE TRANSPORTE ESCOLAR A LOS ESTUDIANTES DE LA POBLACIÓN RURAL, FACILITANDO SU TRASLADO DESDE LAS DISTINTAS VEREDAS HASTA LAS INSTITUCIONES DE EDUCACIÓN BÁSICA Y MEDIA PÚBLICAS, UBICADAS EN EL MUNICIPIO DE CHIQUINQUIRÁ, PARA EL AÑO 2027",
+      "modalidad": "Licitación pública",
+      "presupuesto": "850133928",
+      "cierre": "2027-01-18",
+      "palabras_clave": [
+        "educacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'transporte'"
+    },
+    {
+      "referencia": "FNGRD-SIP-046-2026",
+      "entidad": "FONDO NACIONAL DE GESTIÓN DEL RIESGO DE DESASTRES - FNGRD",
+      "titulo": "MATERIAL PEDAGOGICO",
+      "objeto": "Prestar servicios para el diseño y elaboración de material pedagógico y de comunicación en gestión del riesgo de desastres, así como el apoyo en iniciativas de comunicación del riesgo, con fines de percepción y toma de conciencia frente al riesgo en cumplimiento del Plan Nacional de Capacitación y Formación de Gestión del Riesgo de Desastres, el Plan Nacional de Gestión del Riesgo de Desastres y los objetivos del Sistema Nacional de Gestión del Riesgo de Desastres SNGRD",
+      "modalidad": "Solicitud de información a los Proveedores",
+      "presupuesto": "0",
+      "cierre": "2027-01-22",
+      "palabras_clave": [
+        "capacitacion",
+        "formacion"
+      ],
+      "resultado": "DESCARTADO",
+      "motivo_descarte": "Presupuesto $0 COP < $100M COP (Regla imperativa)"
     },
     {
       "referencia": "SDHT-LP-006-2026",
