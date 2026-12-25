@@ -1,78 +1,8 @@
 {
-  "generado": "2026-12-24 23:25:10",
-  "total_con_palabra_clave": 14,
+  "generado": "2026-12-25 05:44:29",
+  "total_con_palabra_clave": 9,
   "notificables": 0,
   "procesos": [
-    {
-      "referencia": "UAESP-MC-024-2026",
-      "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
-      "titulo": "SAF-118 Fortalecer las competencias del recurso humano a través de las actividades a ejecutar desde el Plan Institucional de Capacitación de la Unidad Administrativa Especial de Servicios Públicos - U",
-      "objeto": "TIC-015 Renovar suscripción del licenciamiento AutoCAD para renderización y requerimientos de diseño de las áreas misionales de la Unidad Administrativa Especial de Servicios Públicos -UAESP.",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "44000000",
-      "cierre": "2026-12-24",
-      "palabras_clave": [
-        "capacitacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Presupuesto $44,000,000 COP < $100M COP (Regla imperativa)"
-    },
-    {
-      "referencia": "SMC-GB-118-2026",
-      "entidad": "GOBERNACIÓN DE BOYACÁ",
-      "titulo": "CONTRATO DE COMPRAVENTA",
-      "objeto": "GC6 -ADQUISICION DE EQUIPOS ELECTRODOMESTICOS, MENAJE, ROPA DE CAMA PARA DOTAR INTERNADO DE LA INSTITUCION EDUCATIVA GUICAN PARA EL FORTALECIMIENTO DE LA EDUCACIÓN DE LA COMUNIDAD UWA EN EL DEPARTAMENTO DE BOYACÁ",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "79950000",
-      "cierre": "2026-12-24",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
-    },
-    {
-      "referencia": "SASIP-004-2026 (Presentación de oferta)",
-      "entidad": "MUNICIPIO DE ALBAN",
-      "titulo": "ADQUISICIÓN DE INSTRUMENTOS MUSICALES DESTINADOS AL FORTALECIMIENTO Y DESARROLLO DE LOS PROCESOS DE FORMACIÓN ARTÍSTICA Y MUSICAL DE LAS ESCUELAS DE FORMACIÓN CULTURAL DEL MUNICIPIO DE ALBÁN; CUNDINAM",
-      "objeto": "ADQUISICIÓN DE INSTRUMENTOS MUSICALES DESTINADOS AL FORTALECIMIENTO Y DESARROLLO DE LOS PROCESOS DE FORMACIÓN ARTÍSTICA Y MUSICAL DE LAS ESCUELAS DE FORMACIÓN CULTURAL DEL MUNICIPIO DE ALBÁN, CUNDINAMARCA",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "129873863",
-      "cierre": "2026-12-24",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
-    },
-    {
-      "referencia": "PC-SED-CONVASOL-001-2026",
-      "entidad": "ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS",
-      "titulo": "PC-SED-CONVASOL-001-2026",
-      "objeto": "AUNAR ESFUERZOS TÉCNICOS, ADMINISTRATIVOS, OPERATIVOS Y FINANCIEROS  PARA FORTALECER LAS CAPACIDADES DIGITALES, LA APROPIACIÓN DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES - TIC, LA  INNOVACIÓN PEDAGÓGICA Y LA TRANSFORMACIÓN DIGITAL DE LAS  INSTITUCIONES EDUCATIVAS OFICIALES DEL DISTRITO DE CARTAGENA DE INDIAS,  MEDIANTE LA IMPLEMENTACIÓN DE ESTRATEGIAS INTEGRALES DE FORMACIÓN, ACOMPAÑAMIENTO, DOTACIÓN TECNOLÓGICA, PROVISIÓN DE HERRAMIENTAS Y  DISPOSITIVOS TECNOLÓGICOS ASOCIADOS A",
-      "modalidad": "Contratación régimen especial (con ofertas)",
-      "presupuesto": "4365273600",
-      "cierre": "2026-12-24",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'dotacion'"
-    },
-    {
-      "referencia": "EM-ATL-CCS-034-2026",
-      "entidad": "SENA REGIONAL ATLANTICO",
-      "titulo": "EPP 2027",
-      "objeto": "Contratar el suministro de elementos de protección personal y seguridad industrial para aprendices del Centro de Comercio y Servicios, garantizando el desarrollo de la formación impartida y cumpliendo con lo estipulado en los diseños curriculares y el sistema de gestión de seguridad y salud en el trabajo, vigencia 2027.",
-      "modalidad": "Solicitud de información a los Proveedores",
-      "presupuesto": "0",
-      "cierre": "2026-12-24",
-      "palabras_clave": [
-        "formacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'suministro de'"
-    },
     {
       "referencia": "PN ESJIM ARACA SIP 071 2026",
       "entidad": "ESCUELA DE SUBOFICIALES Y NIVEL EJECUTIVO  GONZALO JIMENEZ DE QUESADA",
