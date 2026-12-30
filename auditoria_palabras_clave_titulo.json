@@ -1,64 +1,8 @@
 {
-  "generado": "2026-12-29 19:51:28",
-  "total_con_palabra_clave": 16,
+  "generado": "2026-12-30 00:24:10",
+  "total_con_palabra_clave": 12,
   "notificables": 0,
   "procesos": [
-    {
-      "referencia": "PN ESPOL SIP 097 2026",
-      "entidad": "Escuela de Postgrados de Policía",
-      "titulo": "DESARROLLO DEL CURSO EN GESTIÓN ESTRATÉGICA DEL SERVICIO DE POLICÍA (GESEP 2027) DIRIGIDO A UN GRUPO DE SEÑORES TENIENTES CORONELES LLAMADOS A ADELANTAR CURSO DE ASCENSO PARA EL GRADO DE CORONEL",
-      "objeto": "DESARROLLO DEL CURSO EN GESTIÓN ESTRATÉGICA DEL SERVICIO DE POLICÍA (GESEP 2027) DIRIGIDO A UN GRUPO DE SEÑORES TENIENTES CORONELES LLAMADOS A ADELANTAR CURSO DE ASCENSO PARA EL GRADO DE CORONEL",
-      "modalidad": "Solicitud de información a los Proveedores",
-      "presupuesto": "0",
-      "cierre": "2026-12-29",
-      "palabras_clave": [
-        "curso"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Sin coincidencia misional CETO (No pertenece a oferta académica ni licencias CETO)"
-    },
-    {
-      "referencia": "PSMC-083-2026",
-      "entidad": "MUNICIPIO DE CARTAGO",
-      "titulo": "Adquisición de material pedagógico y didáctico para el fortalecimiento de los procesos de apoyo pedagógico; educación inclusiva; valoración de pedagógica.",
-      "objeto": "Adquisición de material pedagógico y didáctico para el fortalecimiento de los procesos de apoyo pedagógico, educación inclusiva, valoración de pedagógica. implementación ajustes razonables y acompañamiento a estudiantes con barreras para el aprendizaje y la participación en las instituciones educativas oficiales del municipio de Cartago, Valle del Cauca.",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "58042556",
-      "cierre": "2026-12-29",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'adquisicion'"
-    },
-    {
-      "referencia": "SASI-005-2026 (Presentación de oferta)",
-      "entidad": "MUNICIPIO DE EL SANTUARIO ANTIOQUIA",
-      "titulo": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE; PARA LOS NIÑOS; NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE EL SANTUARIO - ANTIOQUIA; NO CERTIFICADO",
-      "objeto": "INTEGRAR ESFUERZOS PARA LA EJECUCIÓN DEL PROGRAMA DE ALIMENTACIÓN ESCOLAR - PAE, PARA LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA MATRÍCULA OFICIAL DEL MUNICIPIO DE EL SANTUARIO - ANTIOQUIA, NO CERTIFICADO EN EDUCACIÓN, PARA LA VIGENCIA 2027",
-      "modalidad": "Selección abreviada subasta inversa",
-      "presupuesto": "3500595745",
-      "cierre": "2026-12-29",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'pae'"
-    },
-    {
-      "referencia": "FDLPA-IPMC-048-2026",
-      "entidad": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
-      "titulo": "PROCEDA",
-      "objeto": "Implementar un proceso comunitario de educación ambiental orientado al fortalecimiento de prácticas sostenibles en establecimientos comerciales y ciudadanía de la localidad de Puente Aranda, mediante acciones de sensibilización, asistencia técnica, comunicación ambiental, producción audiovisual y reconocimiento de iniciativas que contribuyan a la sostenibilidad ambiental.",
-      "modalidad": "Mínima cuantía",
-      "presupuesto": "49000000",
-      "cierre": "2026-12-29",
-      "palabras_clave": [
-        "educacion"
-      ],
-      "resultado": "DESCARTADO",
-      "motivo_descarte": "Exclusión sectorial por objeto no misional: 'audiovisual'"
-    },
     {
       "referencia": "ATENEA-SIP-019-2026",
       "entidad": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
