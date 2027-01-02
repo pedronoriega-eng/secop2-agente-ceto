@@ -5975,6 +5975,14 @@
       "total_active_viables": 1,
       "new_processes_count": 0,
       "info": "Barrido hourly realizado sin novedad. Correo omitido según regla."
+    },
+    {
+      "timestamp": "2027-01-01 22:18:33",
+      "status": "SKIPPED_NO_NEW_CONVOCATORIAS",
+      "mode": "HOURLY_SCAN",
+      "total_active_viables": 1,
+      "new_processes_count": 0,
+      "info": "Barrido hourly realizado sin novedad. Correo omitido según regla."
     }
   ],
   "indicators_cache": {
